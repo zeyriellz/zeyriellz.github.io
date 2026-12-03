@@ -227,6 +227,8 @@ p, span, li, label {
   cursor: pointer;
   transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
   text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .btn-connect-neon:hover,
@@ -259,6 +261,8 @@ p, span, li, label {
   cursor: pointer;
   transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
   text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .btn-secondary-glow:hover,
@@ -288,6 +292,8 @@ p, span, li, label {
   transition: all 0.2s ease;
   -webkit-user-select: none;
   user-select: none;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .toggle-control-btn:hover {
@@ -320,11 +326,19 @@ p, span, li, label {
   color: var(--text-secondary);
   font-size: 0.75rem;
   font-weight: 600;
-  letter-spacing: 0.04em;
-  padding: 0.4rem 0.85rem;
+  letter-spacing: 0.03em;
+  padding: 0.375rem 0.65rem;
   border-radius: 9999px;
   transition: all 0.2s ease;
   text-decoration: none;
+  white-space: nowrap;
+}
+
+@media (min-width: 1280px) {
+  .nav-link {
+    padding: 0.4rem 0.85rem;
+    letter-spacing: 0.04em;
+  }
 }
 
 .nav-link:hover {

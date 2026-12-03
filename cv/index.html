@@ -1,17 +1,827 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id" data-theme="light">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="refresh" content="0; url=/assets/cv/CV_NETY_SULISTYORINI.pdf">
-  <title>Redirecting to CV — Nety Sulistyorini</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV — Nety Sulistyorini</title>
+  <meta name="description" content="Preview, Unduh PDF, dan Cetak CV Resmi Nety Sulistyorini (Bahasa Indonesia & English) — Auditor TI, Analis Sistem & Analis Data.">
+
+  <link rel="icon" type="image/jpeg" href="../assets/logo-n.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    window.location.href = "/assets/cv/CV_NETY_SULISTYORINI.pdf";
+    tailwind.config = {
+      darkMode: ['class', '[data-theme="dark"]'],
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    }
   </script>
+
+  <style>
+    :root {
+      --bg-page: #F5F6F3;
+      --bg-nav: rgba(245, 246, 243, 0.94);
+      --bg-card: #FFFFFF;
+      --bg-surface: #E7E2DE;
+      --text-main: #2F3A55;
+      --text-secondary: #6E6F73;
+      --accent-berry: #5C6B8A;
+      --border-subtle: #E5E7EB;
+    }
+
+    [data-theme="dark"] {
+      --bg-page: #1A202C;
+      --bg-nav: rgba(26, 32, 44, 0.94);
+      --bg-card: #2D3748;
+      --bg-surface: #242C3C;
+      --text-main: #F5F6F3;
+      --text-secondary: #CBD5E1;
+      --accent-berry: #7182A4;
+      --border-subtle: #3D4A60;
+    }
+
+    body {
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    /* A4 ATS Paper Container */
+    .cv-sheet {
+      background-color: #FFFFFF;
+      color: #1F2937;
+      border: 1px solid #E5E7EB;
+      box-shadow: 0 12px 36px -6px rgba(47, 58, 85, 0.14);
+      max-width: 210mm;
+      margin: 0 auto;
+      padding: 16mm 18mm;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    [data-theme="dark"] .cv-sheet {
+      box-shadow: 0 16px 42px -6px rgba(0, 0, 0, 0.55);
+      border-color: #3D4A60;
+    }
+
+    .cv-header {
+      text-align: center;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+      border-bottom: 1.5px solid #D1D5DB;
+    }
+
+    .cv-name {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: #2F3A55;
+      margin: 0;
+    }
+
+    .cv-role {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 600;
+      color: #5C6B8A;
+      margin-top: 3px;
+    }
+
+    .cv-contacts {
+      margin-top: 6px;
+      font-size: 11.5px;
+      color: #374151;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 6px 10px;
+    }
+
+    .cv-location {
+      font-size: 11.5px;
+      color: #4B5563;
+      margin-top: 3px;
+    }
+
+    .cv-section {
+      margin-bottom: 14px;
+    }
+
+    .cv-section-title {
+      color: #2F3A55;
+      border-bottom: 1.5px solid #2F3A55;
+      padding-bottom: 3px;
+      margin-bottom: 8px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .cv-item {
+      margin-bottom: 10px;
+    }
+
+    .cv-row-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .cv-item-title {
+      font-weight: 700;
+      color: #1F2937;
+      font-size: 13px;
+      margin: 0;
+    }
+
+    .cv-item-meta {
+      font-size: 11.5px;
+      color: #4B5563;
+      font-style: italic;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .cv-item-org {
+      font-size: 12px;
+      font-weight: 600;
+      color: #5C6B8A;
+      margin: 1px 0 3px 0;
+    }
+
+    .cv-list {
+      list-style-type: disc;
+      padding-left: 18px;
+      margin: 3px 0 0 0;
+      color: #1F2937;
+    }
+
+    .cv-list li {
+      margin-bottom: 2px;
+      text-align: justify;
+    }
+
+    .cv-summary-text {
+      color: #1F2937;
+      text-align: justify;
+      margin: 0;
+    }
+
+    .cv-link {
+      color: #2F3A55;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .cv-link:hover {
+      color: #5C6B8A;
+    }
+
+    .toolbar-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: all 0.2s ease;
+    }
+
+    @media (max-width: 640px) {
+      .cv-sheet {
+        padding: 20px 18px;
+        font-size: 12.5px;
+      }
+      .cv-item-meta {
+        white-space: normal;
+      }
+    }
+
+    /* Clean A4 PDF Print Styles */
+    @page {
+      size: A4 portrait;
+      margin: 11mm 13mm;
+    }
+
+    @media print {
+      html, body {
+        background: #FFFFFF !important;
+        color: #111827 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .no-print {
+        display: none !important;
+      }
+      main {
+        padding: 0 !important;
+        margin: 0 !important;
+        max-width: 100% !important;
+        width: 100% !important;
+      }
+      .cv-sheet {
+        box-shadow: none !important;
+        border: none !important;
+        border-radius: 0 !important;
+        max-width: 100% !important;
+        width: 100% !important;
+        /* Safe internal padding so even if user picks Margin: None it stays neat */
+        padding: 5mm 7mm !important;
+        font-size: 9.7pt !important;
+        line-height: 1.38 !important;
+      }
+      .cv-header {
+        padding-bottom: 7px !important;
+        margin-bottom: 9px !important;
+      }
+      .cv-name {
+        font-size: 16pt !important;
+        color: #1E293B !important;
+      }
+      .cv-role {
+        font-size: 9pt !important;
+      }
+      .cv-contacts, .cv-location {
+        font-size: 8.8pt !important;
+      }
+      .cv-section {
+        margin-bottom: 9px !important;
+      }
+      .cv-section-title {
+        font-size: 9.8pt !important;
+        margin-bottom: 5px !important;
+        padding-bottom: 2px !important;
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+      .cv-item {
+        margin-bottom: 6px !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      .cv-row-head {
+        flex-wrap: nowrap !important;
+      }
+      .cv-item-title {
+        font-size: 9.8pt !important;
+      }
+      .cv-item-meta {
+        font-size: 8.8pt !important;
+      }
+      .cv-item-org {
+        font-size: 9pt !important;
+      }
+      .cv-list {
+        padding-left: 15px !important;
+      }
+      .cv-list li {
+        margin-bottom: 1.5px !important;
+      }
+      a.cv-link {
+        text-decoration: none !important;
+        color: #1F2937 !important;
+      }
+    }
+  </style>
 </head>
-<body style="background:#F5F6F3; font-family:sans-serif; display:flex; align-items:center; justify-center; height:100vh; margin:0; color:#2F3A55;">
-  <div style="text-align:center;">
-    <p style="font-size:1.1rem; font-weight:600;">Opening CV / Resume of Nety Sulistyorini...</p>
-    <p style="font-size:0.9rem; color:#6E6F73;">If you are not redirected automatically, <a href="/assets/cv/CV_NETY_SULISTYORINI.pdf" style="color:#5C6B8A; font-weight:bold;">click here</a>.</p>
+<body class="min-h-screen antialiased">
+
+  <!-- Sticky Top Toolbar -->
+  <header class="no-print sticky top-0 z-40 border-b border-[var(--border-subtle)] backdrop-blur-md" style="background-color: var(--bg-nav);">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      
+      <!-- Back to Portfolio -->
+      <a href="../index.html" class="toolbar-btn px-3.5 py-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-card)] text-[var(--text-main)] hover:border-[var(--accent-berry)] text-xs font-semibold">
+        <i class="fa-solid fa-arrow-left text-[11px]"></i>
+        <span id="ui-back">Kembali ke Portofolio</span>
+      </a>
+
+      <!-- Right Action Controls -->
+      <div class="flex flex-wrap items-center gap-2">
+        <!-- Language Switcher (Default: ID) -->
+        <button id="cv-lang-btn" type="button" class="toolbar-btn h-9 px-3 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-card)] text-xs font-mono font-semibold text-[var(--text-main)] hover:border-[var(--accent-berry)] cursor-pointer" title="Ganti Bahasa CV (ID / EN)">
+          <span id="badge-id" class="font-bold text-[#5C6B8A]">ID</span>
+          <span class="opacity-30">|</span>
+          <span id="badge-en" class="opacity-60">EN</span>
+        </button>
+
+        <!-- Theme Toggle -->
+        <button id="cv-theme-btn" type="button" class="toolbar-btn w-9 h-9 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-card)] text-xs text-[var(--text-main)] hover:border-[var(--accent-berry)] cursor-pointer" title="Ganti Tema Terang/Gelap" aria-label="Toggle theme">
+          <i id="cv-theme-icon" class="fa-solid fa-moon"></i>
+        </button>
+
+        <!-- Direct PDF Download matching selected language -->
+        <a id="cv-download-btn" href="../assets/cv/CV_NETY_SULISTYORINI_Widatra_ID.pdf" download="CV_Nety_Sulistyorini_ID.pdf" class="toolbar-btn h-9 px-4 rounded-xl bg-[#2F3A55] hover:bg-[#485570] text-white text-xs font-bold shadow-sm">
+          <i class="fa-solid fa-download"></i>
+          <span id="ui-download">Unduh PDF (ID)</span>
+        </a>
+
+        <!-- Print Button -->
+        <button id="cv-print-btn" type="button" class="toolbar-btn h-9 px-3.5 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-card)] text-[var(--text-main)] hover:border-[var(--accent-berry)] text-xs font-semibold cursor-pointer">
+          <i class="fa-solid fa-print text-[#5C6B8A]"></i>
+          <span id="ui-print">Cetak</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Helper Hint Bar -->
+  <div class="no-print max-w-5xl mx-auto px-4 sm:px-6 pt-5">
+    <div class="rounded-xl px-4 py-2.5 text-xs flex flex-wrap items-center justify-between gap-2 border border-[var(--border-subtle)] bg-[var(--bg-card)] text-[var(--text-secondary)]">
+      <div class="flex items-center gap-2">
+        <i class="fa-solid fa-circle-info text-[#5C6B8A]"></i>
+        <span id="ui-hint">Pilih bahasa (ID / EN), lalu klik "Unduh PDF" untuk mengunduh file PDF sesuai bahasa pilihan atau klik "Cetak" (gunakan Margin: Default).</span>
+      </div>
+      <span class="font-mono text-[11px] font-semibold text-[#5C6B8A]" id="ui-lang-status">Bahasa: Indonesia</span>
+    </div>
   </div>
+
+  <!-- A4 CV Sheet Preview -->
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-8">
+    <article id="cv-sheet" class="cv-sheet rounded-2xl">
+      <!-- Dynamic bilingual CV content injected via JS -->
+    </article>
+  </main>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Theme Sync
+      const themeBtn = document.getElementById('cv-theme-btn');
+      const themeIcon = document.getElementById('cv-theme-icon');
+      const applyTheme = (theme) => {
+        const isDark = theme === 'dark';
+        document.documentElement.setAttribute('data-theme', theme);
+        document.documentElement.classList.toggle('dark', isDark);
+        if (themeIcon) {
+          themeIcon.classList.toggle('fa-moon', !isDark);
+          themeIcon.classList.toggle('fa-sun', isDark);
+        }
+        localStorage.setItem('portfolio-theme', theme);
+      };
+      applyTheme(localStorage.getItem('portfolio-theme') || 'light');
+      if (themeBtn) {
+        themeBtn.addEventListener('click', () => {
+          const cur = document.documentElement.getAttribute('data-theme') || 'light';
+          applyTheme(cur === 'dark' ? 'light' : 'dark');
+        });
+      }
+
+      // 2. Bilingual CV Data (Default: 'id')
+      const cvContent = {
+        id: {
+          ui: {
+            back: 'Kembali ke Portofolio',
+            downloadLabel: 'Unduh PDF (ID)',
+            downloadHref: '../assets/cv/CV_NETY_SULISTYORINI_Widatra_ID.pdf',
+            downloadFile: 'CV_Nety_Sulistyorini_ID.pdf',
+            printLabel: 'Cetak',
+            hint: 'Pilih bahasa (ID / EN), lalu klik "Unduh PDF" untuk mengunduh file PDF sesuai bahasa pilihan atau klik "Cetak" (disarankan Margin: Default).',
+            langStatus: 'Bahasa: Indonesia',
+            docTitle: 'CV — Nety Sulistyorini (Bahasa Indonesia)'
+          },
+          role: 'Auditor TI • Analis Sistem • Analis Data',
+          location: 'Kediri & Malang, Jawa Timur, Indonesia',
+          summaryTitle: 'Ringkasan Profesional',
+          summaryText: 'Mahasiswa semester 5 Politeknik Negeri Malang, Jurusan Teknologi Informasi, Program Studi D-IV Sistem Informasi Bisnis (IPK 3,76/4,00). Berpengalaman memimpin kegiatan orientasi Jurusan Teknologi Informasi sebagai Koordinator Utama Pendamping Kelompok Mahasiswa Baru lintas 3 program studi, serta menjadi Semifinalis Lomba Rencana Bisnis Nasional KATULISTIWA ke-18. Menguasai Business Intelligence, Data Warehouse, Data Mining, Statistika, Analisis dan Perancangan Sistem Informasi, Enterprise Resource Planning (ERP), Manajemen Rantai Pasok, Audit TI (COBIT 2019), serta dasar Keselamatan dan Kesehatan Kerja (K3).',
+          expTitle: 'Pengalaman Organisasi & Proyek',
+          experiences: [
+            {
+              title: 'Simulasi Audit TI Bank BCA (Proyek Kelompok Akademik)',
+              org: 'Mata Kuliah Audit Sistem Informasi — Politeknik Negeri Malang',
+              period: '2026',
+              loc: 'Malang, Jawa Timur',
+              bullets: [
+                'Mensimulasikan proses audit TI menyeluruh di Bank Central Asia (BCA) menggunakan kerangka tata kelola COBIT 2019 (EDM, APO, BAI, DSS).',
+                'Menyusun matriks penilaian risiko, mengevaluasi efektivitas kontrol keamanan informasi, serta menyusun laporan temuan dan rekomendasi audit formal.'
+              ]
+            },
+            {
+              title: 'Organizing Committee Departemen Eksternal',
+              org: 'Himpunan Mahasiswa Teknologi Informasi (HMTI), Politeknik Negeri Malang',
+              period: '2024 – 2025',
+              loc: 'Malang, Jawa Timur',
+              bullets: [
+                'Mengelola komunikasi dengan pihak eksternal dan berkoordinasi dengan 5 departemen berbeda dalam organisasi untuk melaksanakan acara tingkat departemen.',
+                'Melaksanakan program organisasi dengan menyusun linimasa acara yang terperinci sehingga seluruh kegiatan berjalan sesuai jadwal.'
+              ]
+            },
+            {
+              title: 'Koordinator Utama Pendamping Kelompok Mahasiswa Baru',
+              org: 'Jurusan Teknologi Informasi / LDK JTI, Politeknik Negeri Malang',
+              period: '2025',
+              loc: 'Malang, Jawa Timur',
+              bullets: [
+                'Memimpin tim pendamping lintas 3 program studi berbeda, mengatur pembagian tugas dan koordinasi harian.',
+                'Mengendalikan jadwal program orientasi seluruh mahasiswa baru sehingga 90% kegiatan yang direncanakan terlaksana tepat waktu.'
+              ]
+            },
+            {
+              title: 'Aplikasi Web Manajemen Acara Evento',
+              org: 'Project Based Learning',
+              period: '2026 – sekarang',
+              loc: 'Malang, Jawa Timur',
+              bullets: [
+                'Mengembangkan platform web yang berfokus pada verifikasi pembayaran manual untuk transaksi acara.',
+                'Membangun logika backend menggunakan Laravel untuk pelacakan status pembayaran dan menerapkan sistem unggah bukti pembayaran yang aman.'
+              ],
+              tech: 'React (Frontend), Laravel (Backend), MySQL, PostgreSQL',
+              github: 'https://github.com/PraNAtaP/evento-webapp'
+            },
+            {
+              title: 'Sistem Bank Sampah ReWorth',
+              org: 'Project Based Learning',
+              period: '2026',
+              loc: 'Malang, Jawa Timur',
+              bullets: [
+                'Mengembangkan sistem pengelolaan sampah terintegrasi yang terdiri dari situs web utama, aplikasi seluler, dan platform khusus penjual sampah.',
+                'Merancang struktur basis data relasional dan membangun logika backend PHP untuk mengelola data transaksi pengguna.'
+              ],
+              tech: 'Dart (Flutter), PHP (Web), MySQL, PostgreSQL',
+              github: 'https://github.com/jsofiah/ReWorth'
+            },
+            {
+              title: 'Sistem Informasi Laboratorium Teknologi Data',
+              org: 'Project Based Learning',
+              period: '2025',
+              loc: 'Malang, Jawa Timur',
+              bullets: [
+                'Membangun sistem berbasis web untuk mengelola data Laboratorium Teknologi Data Polinema (anggota, fasilitas, publikasi, dan galeri).',
+                'Mengembangkan backend menggunakan PHP Native dan mengoptimalkan basis data MySQL dengan Stored Procedure dan View untuk efisiensi pengambilan data.'
+              ],
+              tech: 'PHP Native, MySQL (Stored Procedure & View), PostgreSQL',
+              github: 'https://github.com/pembunuhGila/PBL'
+            },
+            {
+              title: 'Materi K3 Perusahaan Listrik (K3-PowerGrid)',
+              org: 'Project Based Learning',
+              period: '2026',
+              loc: 'Malang, Jawa Timur',
+              bullets: [
+                'Menyusun materi Keselamatan dan Kesehatan Kerja (K3) berbasis studi kasus perusahaan listrik sebagai proyek akhir mata kuliah wajib K3.',
+                'Menyajikan hasil penyusunan K3 dalam bentuk situs web interaktif yang dipublikasikan di GitHub.'
+              ],
+              tech: 'HTML, CSS, JavaScript',
+              github: 'https://github.com/jsofiah/K3-PowerGrid'
+            },
+            {
+              title: 'Wakil Komandan',
+              org: 'Pasukan Komando Siswa (PKS), MAN 1 Kota Kediri',
+              period: '2021 – 2024',
+              loc: 'Kediri, Jawa Timur',
+              bullets: [
+                'Memimpin tim beranggotakan 30 orang dalam menegakkan tata tertib sekolah dan pemeriksaan kedisiplinan harian.',
+                'Mengoordinasikan latihan fisik mingguan dan tugas organisasi, berkembang dari anggota biasa hingga menjadi Wakil Komandan.'
+              ]
+            },
+            {
+              title: 'Anggota Divisi Kaderisasi',
+              org: 'Kelompok Ilmiah Remaja (KIR An-Nur), MAN 1 Kota Kediri',
+              period: '2021 – 2023',
+              loc: 'Kediri, Jawa Timur',
+              bullets: [
+                'Melaksanakan proyek penelitian sains dan teknologi bersama tim beranggotakan 3 siswa.',
+                'Mempresentasikan hasil penelitian dan menyelesaikan pelatihan organisasi untuk memperkuat kemampuan berpikir analitis.'
+              ]
+            }
+          ],
+          eduTitle: 'Pendidikan',
+          educations: [
+            {
+              school: 'Politeknik Negeri Malang',
+              degree: 'Jurusan Teknologi Informasi / D-IV Sistem Informasi Bisnis',
+              period: '2024 – 2028 (Perkiraan)',
+              details: [
+                '<strong>IPK:</strong> 3,76 / 4,00 hingga Semester 4 (Aktif Semester 5)',
+                '<strong>Mata Kuliah Relevan:</strong> Business Intelligence, Data Warehouse, Data Mining, Analisis dan Perancangan Sistem Informasi, Enterprise Resource Planning, Manajemen Rantai Pasok, Basis Data, Basis Data Lanjut, Statistika, Audit TI (COBIT 2019), Keselamatan dan Kesehatan Kerja (K3).',
+                '<strong>Sorotan Perkuliahan:</strong> Mempraktikkan proses Extract, Transform, Load (ETL) pada Data Warehouse (Pentaho), mempelajari tahapan CRISP-DM dan algoritma K-Nearest Neighbors (KNN) pada Data Mining (RapidMiner), serta menyelesaikan proyek akhir K3 studi kasus perusahaan listrik.'
+              ]
+            },
+            {
+              school: 'MAN 1 Kota Kediri',
+              degree: 'Matematika dan Ilmu Pengetahuan Alam (MIPA)',
+              period: '2021 – 2024',
+              details: [
+                '<strong>Nilai Rata-rata Akhir:</strong> 88,85 / 100',
+                '<strong>Mata Pelajaran Dominan:</strong> Matematika, Fisika, Kimia.',
+                '<strong>Prestasi:</strong> Medali Emas Olimpiade Bahasa Inggris oleh Lembaga Kompetisi Indonesia (2023).',
+                '<strong>Pengenalan IoT:</strong> Mempelajari dasar Internet of Things menggunakan Arduino Uno pada alat sensor peringatan parkir mobil.'
+              ]
+            }
+          ],
+          skillsTitle: 'Keahlian & Sertifikasi',
+          techSkillsLabel: 'Keahlian Teknis:',
+          techSkillsValue: 'Manajemen Basis Data (MySQL, PostgreSQL, Stored Procedure), ETL & Pengolahan Data (Pentaho, Google Colab), Data Mining (RapidMiner, CRISP-DM, KNN), Visualisasi Data (Power BI, Excel), Audit TI (COBIT 2019), Analisis Sistem, Pemodelan Proses Bisnis, Python Dasar, IoT Dasar (Arduino Uno), Keselamatan dan Kesehatan Kerja (K3) Dasar.',
+          softSkillsLabel: 'Keahlian Non-Teknis:',
+          softSkillsValue: 'Kepemimpinan, Ketelitian, Kerja Sama Tim, Pemecahan Masalah, Public Speaking.',
+          certsLabel: 'Sertifikasi & Pelatihan:',
+          certs: [
+            'Samsung Innovation Campus Batch 3 | Design Thinking & Python Dasar | PT Samsung Electronics Indonesia | 2022',
+            'Medali Emas Olimpiade Bahasa Inggris | Lembaga Kompetisi Indonesia | 2023',
+            'Semifinalis Lomba Rencana Bisnis Nasional KATULISTIWA ke-18 | FEB Universitas Brawijaya | 2026',
+            'Panitia Departemen Eksternal | HMTI Politeknik Negeri Malang | 2026',
+            'Wakil Komandan | Pasukan Komando Siswa MAN 1 Kota Kediri | 2024',
+            'Anggota Pengurus | Kelompok Ilmiah Remaja An-Nur MAN 1 Kota Kediri | 2023'
+          ],
+          techLabel: 'Teknologi:'
+        },
+        en: {
+          ui: {
+            back: 'Back to Portfolio',
+            downloadLabel: 'Download PDF (EN)',
+            downloadHref: '../assets/cv/CV_NETY_SULISTYORINI_EN.pdf',
+            downloadFile: 'CV_Nety_Sulistyorini_EN.pdf',
+            printLabel: 'Print',
+            hint: 'Select language (ID / EN), then click "Download PDF" to download the matching PDF file, or click "Print" (recommended Margin: Default).',
+            langStatus: 'Language: English',
+            docTitle: 'CV / Resume — Nety Sulistyorini (English)'
+          },
+          role: 'IT Auditor • System Analyst • Data Analyst',
+          location: 'Kediri & Malang, East Java, Indonesia',
+          summaryTitle: 'Professional Summary',
+          summaryText: '5th-semester Applied Bachelor (D-IV) student in Information Systems Business at State Polytechnic of Malang (GPA 3.76/4.00). Experienced leading IT Department orientation as Head Coordinator of New Student Mentors across 3 study programs and achieved Semifinalist in the 18th KATULISTIWA National Business Plan Competition. Equipped with strong coursework in Business Intelligence, Data Warehouse, Data Mining, Statistics, Systems Analysis & Design, Enterprise Resource Planning (ERP), Supply Chain Management, IT Audit (COBIT 2019), and Occupational Health & Safety (OHS/K3) fundamentals.',
+          expTitle: 'Organizational & Project Experience',
+          experiences: [
+            {
+              title: 'BCA Bank IT Audit Simulation (Academic Team Project)',
+              org: 'Information Systems Audit Course — State Polytechnic of Malang',
+              period: '2026',
+              loc: 'Malang, East Java',
+              bullets: [
+                'Simulated an end-to-end IT Audit engagement at Bank Central Asia (BCA) using the COBIT 2019 governance framework (EDM, APO, BAI, DSS).',
+                'Developed risk assessment matrices, evaluated information security control effectiveness, and compiled formal audit findings and remediation reports.'
+              ]
+            },
+            {
+              title: 'External Relations Organizing Committee',
+              org: 'Information Technology Student Association (HMTI), State Polytechnic of Malang',
+              period: '2024 – 2025',
+              loc: 'Malang, East Java',
+              bullets: [
+                'Managed external stakeholder communications and coordinated across 5 different internal departments to execute department-wide events.',
+                'Delivered organizational programs by structuring detailed event timelines so all activities stayed on schedule.'
+              ]
+            },
+            {
+              title: 'Head Coordinator of New Student Mentors',
+              org: 'Department of Information Technology / LDK JTI, State Polytechnic of Malang',
+              period: '2025',
+              loc: 'Malang, East Java',
+              bullets: [
+                'Led a mentoring team across 3 different study programs, overseeing task allocation and daily coordination.',
+                'Controlled the orientation schedule for incoming students, achieving 90% on-time execution across planned activities.'
+              ]
+            },
+            {
+              title: 'Evento Event Management Web Application',
+              org: 'Project Based Learning',
+              period: '2026 – present',
+              loc: 'Malang, East Java',
+              bullets: [
+                'Developed a web platform focused on manual payment verification workflows for event transactions.',
+                'Built Laravel backend logic to track payment statuses and implemented a secure file-upload system for participant payment receipts.'
+              ],
+              tech: 'React (Frontend), Laravel (Backend), MySQL, PostgreSQL',
+              github: 'https://github.com/PraNAtaP/evento-webapp'
+            },
+            {
+              title: 'ReWorth Digital Waste Bank System',
+              org: 'Project Based Learning',
+              period: '2026',
+              loc: 'Malang, East Java',
+              bullets: [
+                'Built an integrated waste management platform comprising a main website, mobile application, and dedicated waste-seller portal.',
+                'Designed the relational database schema and developed PHP backend logic to manage user transaction records.'
+              ],
+              tech: 'Dart (Flutter), PHP (Web), MySQL, PostgreSQL',
+              github: 'https://github.com/jsofiah/ReWorth'
+            },
+            {
+              title: 'Data Technology Laboratory Information System',
+              org: 'Project Based Learning',
+              period: '2025',
+              loc: 'Malang, East Java',
+              bullets: [
+                'Built a web-based portal managing the Data Technology Laboratory at Polinema (member profiles, facilities, research publications, and gallery).',
+                'Engineered the backend with PHP Native and optimized MySQL databases using Stored Procedures and Views for efficient data retrieval.'
+              ],
+              tech: 'PHP Native, MySQL (Stored Procedures & Views), PostgreSQL',
+              github: 'https://github.com/pembunuhGila/PBL'
+            },
+            {
+              title: 'Electricity Utility OHS Portal (K3-PowerGrid)',
+              org: 'Project Based Learning',
+              period: '2026',
+              loc: 'Malang, East Java',
+              bullets: [
+                'Compiled Occupational Health & Safety (OHS/K3) guidelines based on an electricity company case study as the mandatory K3 final course project.',
+                'Published the structured OHS materials as an interactive static web portal on GitHub.'
+              ],
+              tech: 'HTML, CSS, JavaScript',
+              github: 'https://github.com/jsofiah/K3-PowerGrid'
+            },
+            {
+              title: 'Vice Commander',
+              org: 'Student Command Corps (Pasukan Komando Siswa), MAN 1 Kota Kediri',
+              period: '2021 – 2024',
+              loc: 'Kediri, East Java',
+              bullets: [
+                'Led a 30-member team in enforcing school regulations and conducting daily discipline inspections.',
+                'Coordinated weekly physical drills and organizational duties, progressing from regular member to Vice Commander.'
+              ]
+            },
+            {
+              title: 'Cadre Development Division Member',
+              org: 'Youth Scientific Club (KIR An-Nur), MAN 1 Kota Kediri',
+              period: '2021 – 2023',
+              loc: 'Kediri, East Java',
+              bullets: [
+                'Executed science and technology research projects collaboratively within a 3-student team.',
+                'Presented research outcomes and completed organizational training to sharpen analytical thinking.'
+              ]
+            }
+          ],
+          eduTitle: 'Education',
+          educations: [
+            {
+              school: 'State Polytechnic of Malang (Polinema)',
+              degree: 'Department of Information Technology / Applied Bachelor (D-IV) — Information Systems Business',
+              period: '2024 – 2028 (Expected)',
+              details: [
+                '<strong>Cumulative GPA:</strong> 3.76 / 4.00 through Semester 4 (Active Semester 5)',
+                '<strong>Relevant Coursework:</strong> Business Intelligence, Data Warehouse, Data Mining, Systems Analysis & Design, Enterprise Resource Planning (ERP), Supply Chain Management, Databases, Advanced Databases, Statistics, IT Audit (COBIT 2019), Occupational Health & Safety (K3).',
+                '<strong>Academic Highlights:</strong> Practiced Extract, Transform, Load (ETL) workflows in Data Warehouse (Pentaho), applied CRISP-DM stages and K-Nearest Neighbors (KNN) in Data Mining (RapidMiner), and completed an Electricity Utility OHS (K3) case study project.'
+              ]
+            },
+            {
+              school: 'MAN 1 Kota Kediri',
+              degree: 'Mathematics & Natural Sciences (MIPA)',
+              period: '2021 – 2024',
+              details: [
+                '<strong>Final Graduation Score:</strong> 88.85 / 100',
+                '<strong>Core Subjects:</strong> Mathematics, Physics, Chemistry.',
+                '<strong>Achievement:</strong> Gold Medal in English Olympiad by Lembaga Kompetisi Indonesia (2023).',
+                '<strong>IoT Exposure:</strong> Learned Internet of Things fundamentals using Arduino Uno to build a car parking warning sensor prototype.'
+              ]
+            }
+          ],
+          skillsTitle: 'Skills & Certifications',
+          techSkillsLabel: 'Technical Skills:',
+          techSkillsValue: 'Database Management (MySQL, PostgreSQL, Stored Procedures), ETL & Data Processing (Pentaho, Google Colab), Data Mining (RapidMiner, CRISP-DM, KNN), Data Visualization (Power BI, Excel), IT Audit (COBIT 2019), Systems Analysis, Business Process Modeling, Basic Python, Basic IoT (Arduino Uno), OHS / K3 Fundamentals.',
+          softSkillsLabel: 'Soft Skills:',
+          softSkillsValue: 'Leadership, Attention to Detail, Teamwork, Problem Solving, Public Speaking.',
+          certsLabel: 'Certifications & Training:',
+          certs: [
+            'Samsung Innovation Campus Batch 3 | Design Thinking & Basic Python | PT Samsung Electronics Indonesia | 2022',
+            'Gold Medal English Olympiad | Lembaga Kompetisi Indonesia | 2023',
+            'Semifinalist — 18th KATULISTIWA National Business Plan Competition | FEB Universitas Brawijaya | 2026',
+            'External Department Committee | HMTI State Polytechnic of Malang | 2026',
+            'Vice Commander | Student Command Corps (PKS) MAN 1 Kota Kediri | 2024',
+            'Board Member | Youth Scientific Club (KIR An-Nur) MAN 1 Kota Kediri | 2023'
+          ],
+          techLabel: 'Tech Stack:'
+        }
+      };
+
+      const renderCV = (lang) => {
+        const d = cvContent[lang] || cvContent.id;
+        document.documentElement.setAttribute('lang', lang);
+        document.title = d.ui.docTitle;
+
+        document.getElementById('ui-back').textContent = d.ui.back;
+        document.getElementById('ui-download').textContent = d.ui.downloadLabel;
+        document.getElementById('ui-print').textContent = d.ui.printLabel;
+        document.getElementById('ui-hint').textContent = d.ui.hint;
+        document.getElementById('ui-lang-status').textContent = d.ui.langStatus;
+
+        const dlBtn = document.getElementById('cv-download-btn');
+        if (dlBtn) {
+          dlBtn.setAttribute('href', d.ui.downloadHref);
+          dlBtn.setAttribute('download', d.ui.downloadFile);
+        }
+
+        const badgeId = document.getElementById('badge-id');
+        const badgeEn = document.getElementById('badge-en');
+        if (lang === 'en') {
+          badgeEn.classList.add('font-bold', 'text-[#5C6B8A]');
+          badgeEn.classList.remove('opacity-60');
+          badgeId.classList.remove('font-bold', 'text-[#5C6B8A]');
+          badgeId.classList.add('opacity-60');
+        } else {
+          badgeId.classList.add('font-bold', 'text-[#5C6B8A]');
+          badgeId.classList.remove('opacity-60');
+          badgeEn.classList.remove('font-bold', 'text-[#5C6B8A]');
+          badgeEn.classList.add('opacity-60');
+        }
+
+        const sheet = document.getElementById('cv-sheet');
+        sheet.innerHTML = `
+          <header class="cv-header">
+            <h1 class="cv-name">NETY SULISTYORINI</h1>
+            <p class="cv-role">${d.role}</p>
+            <div class="cv-contacts">
+              <a href="mailto:netysulistyorini.edu@gmail.com" class="cv-link">netysulistyorini.edu@gmail.com</a>
+              <span>|</span>
+              <a href="https://linkedin.com/in/nety-sulistyorini" target="_blank" rel="noopener noreferrer" class="cv-link">linkedin.com/in/nety-sulistyorini</a>
+              <span>|</span>
+              <a href="https://github.com/zeyriellz" target="_blank" rel="noopener noreferrer" class="cv-link">github.com/zeyriellz</a>
+            </div>
+            <p class="cv-location">${d.location}</p>
+          </header>
+
+          <section class="cv-section">
+            <h2 class="cv-section-title">${d.summaryTitle}</h2>
+            <p class="cv-summary-text">${d.summaryText}</p>
+          </section>
+
+          <section class="cv-section">
+            <h2 class="cv-section-title">${d.expTitle}</h2>
+            ${d.experiences.map(item => `
+              <div class="cv-item">
+                <div class="cv-row-head">
+                  <h3 class="cv-item-title">${item.title}</h3>
+                  <span class="cv-item-meta">${item.period} | ${item.loc}</span>
+                </div>
+                <p class="cv-item-org">${item.org}</p>
+                <ul class="cv-list">
+                  ${item.bullets.map(b => `<li>${b}</li>`).join('')}
+                  ${item.tech ? `<li><strong>${d.techLabel}</strong> ${item.tech}</li>` : ''}
+                  ${item.github ? `<li><strong>GitHub:</strong> <a href="${item.github}" target="_blank" rel="noopener noreferrer" class="cv-link">${item.github}</a></li>` : ''}
+                </ul>
+              </div>
+            `).join('')}
+          </section>
+
+          <section class="cv-section">
+            <h2 class="cv-section-title">${d.eduTitle}</h2>
+            ${d.educations.map(edu => `
+              <div class="cv-item">
+                <div class="cv-row-head">
+                  <h3 class="cv-item-title">${edu.school}</h3>
+                  <span class="cv-item-meta">${edu.period}</span>
+                </div>
+                <p class="cv-item-org">${edu.degree}</p>
+                <ul class="cv-list">
+                  ${edu.details.map(det => `<li>${det}</li>`).join('')}
+                </ul>
+              </div>
+            `).join('')}
+          </section>
+
+          <section class="cv-section cv-item" style="margin-bottom:0;">
+            <h2 class="cv-section-title">${d.skillsTitle}</h2>
+            <div style="color:#1F2937;">
+              <p style="margin:0 0 4px 0; text-align:justify;"><strong>${d.techSkillsLabel}</strong> ${d.techSkillsValue}</p>
+              <p style="margin:0 0 4px 0;"><strong>${d.softSkillsLabel}</strong> ${d.softSkillsValue}</p>
+              <p style="margin:0 0 2px 0; font-weight:700;">${d.certsLabel}</p>
+              <ul class="cv-list">
+                ${d.certs.map(c => `<li>${c}</li>`).join('')}
+              </ul>
+            </div>
+          </section>
+        `;
+
+        localStorage.setItem('portfolio-lang', lang);
+      };
+
+      // Support ?lang=en override if needed for automated PDF export, default 'id'
+      const params = new URLSearchParams(window.location.search);
+      const paramLang = params.get('lang');
+      let currentLang = (paramLang === 'en' || paramLang === 'id') ? paramLang : (localStorage.getItem('portfolio-lang') || 'id');
+      renderCV(currentLang);
+
+      const langBtn = document.getElementById('cv-lang-btn');
+      if (langBtn) {
+        langBtn.addEventListener('click', () => {
+          currentLang = currentLang === 'id' ? 'en' : 'id';
+          renderCV(currentLang);
+        });
+      }
+
+      const printBtn = document.getElementById('cv-print-btn');
+      if (printBtn) {
+        printBtn.addEventListener('click', () => {
+          window.print();
+        });
+      }
+    });
+  </script>
 </body>
 </html>

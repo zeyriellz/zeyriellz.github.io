@@ -64,14 +64,15 @@ document.addEventListener('DOMContentLoaded', () => {
       mobile_profile_sub: 'Polinema D-IV SIB • GPA 3.76',
 
       // Hero
-      hero_badge: 'Available for Business & System Analyst Roles',
+      hero_badge: 'Available for IT Audit, System & Data Analyst Roles',
       hero_greeting: 'Hello, I am',
-      hero_role: 'Business & System Analyst Candidate',
+      nav_role: 'Information Systems Business',
+      hero_role: 'IT Auditor, System & Data Analyst',
       hero_subrole: 'Information Systems Business Student',
       hero_tag_auditor: 'IT Auditor',
       hero_tag_sa: 'System Analyst',
       hero_tag_da: 'Data Analyst',
-      hero_bio: 'A <strong>5th-semester student</strong> at <strong>State Polytechnic of Malang</strong> (D-IV Information Systems Business, GPA 3.76). Experienced as <strong>Head Coordinator of Mentors</strong> across 3 study programs and <strong>Semifinalist in 18th KATULISTIWA National Business Plan Competition</strong>. Specializing in Business Intelligence, Data Warehouse, Systems Analysis & Design (SAD), and IT Audit (COBIT 2019) — actively seeking a <strong>Business Analyst internship</strong> to deliver data-driven solutions.',
+      hero_bio: 'A <strong>5th-semester student</strong> at <strong>State Polytechnic of Malang</strong> (D-IV Information Systems Business, GPA 3.76). Experienced as <strong>Head Coordinator of Mentors</strong> across 3 study programs and <strong>Semifinalist in 18th KATULISTIWA National Business Plan Competition</strong>. Interested in Business Intelligence, Data Warehouse, Data Mining, Statistics, Systems Analysis &amp; Design, ERP, Supply Chain Management, IT Audit (COBIT 2019), and OHS (K3) fundamentals.',
       hero_stat_gpa: 'Cumulative GPA',
       hero_stat_projects: 'Core Projects',
       hero_stat_audit: 'IT Audit Focus',
@@ -141,6 +142,13 @@ document.addEventListener('DOMContentLoaded', () => {
       skill_gov_1: 'IT Governance (COBIT 2019 Framework)',
       skill_gov_2: 'IT Audit Methodology & Controls',
       skill_gov_3: 'Agile / Scrum Backlog Management',
+      skill_soft_title: 'Soft Skills & Professional Strengths',
+      skill_soft_sub: 'Interpersonal & analytical work ethic across team environments',
+      soft_1: 'Leadership',
+      soft_2: 'Attention to Detail',
+      soft_3: 'Teamwork',
+      soft_4: 'Problem Solving',
+      soft_5: 'Public Speaking',
 
       // Projects
       projects_tag: 'PORTFOLIO HIGHLIGHTS',
@@ -177,11 +185,17 @@ document.addEventListener('DOMContentLoaded', () => {
       proj4_desc: 'A collaborative academic project simulating an IT Audit engagement at Bank Central Asia (BCA). Assessed IT governance, security controls, and operational risks using the COBIT 2019 framework.',
       proj4_contrib1: 'Defined audit scope, risk matrix, and COBIT 2019 domains',
       proj4_contrib2: 'Produced formal audit finding & recommendation reports',
+      proj5_badge: 'OHS / K3 Web Portal',
+      proj5_title: 'K3-PowerGrid',
+      proj5_sub: 'Electricity Company OHS Portal',
+      proj5_desc: 'Compiled Occupational Health & Safety (K3) guidelines based on an electricity utility company case study as a final Project Based Learning deliverable, published as an interactive web portal.',
+      proj5_contrib1: 'Structured OHS (K3) procedures for power utility operations',
+      proj5_contrib2: 'Developed & published static web portal on GitHub',
 
       // Education
       edu_tag: 'ACADEMIC FOUNDATION',
       edu_title: 'Formal Education & Specialization',
-      edu_period1: '2023 — Present',
+      edu_period1: '2024 — 2028 (Expected)',
       edu_status1: 'Active • 5th Semester',
       edu_degree: 'Applied Bachelor (D-IV) — Information Systems Business',
       edu_institution: 'State Polytechnic of Malang (Polinema)',
@@ -193,26 +207,40 @@ document.addEventListener('DOMContentLoaded', () => {
       course_audit: 'IT Audit (COBIT 2019)',
       course_erp: 'Enterprise Resource Planning (ERP)',
       course_dm: 'Data Mining',
+      course_scm: 'Supply Chain Management',
+      course_stats: 'Statistics',
+      course_advdb: 'Advanced Databases',
+      course_k3: 'OHS / K3',
       course_agile: 'Agile Software Project',
-      edu_period2: 'Graduated 2023',
+      edu_polinema_highlights: 'Practiced ETL pipelines (Pentaho) in Data Warehouse, CRISP-DM & K-Nearest Neighbors (KNN) in Data Mining, and completed an Electricity Utility OHS (K3) case study project.',
+      edu_period2: '2021 — 2024',
       edu_status2: 'Secondary Education',
-      edu_hs_degree: 'Social Sciences (IPS) Concentration',
+      edu_hs_degree: 'Mathematics & Natural Sciences (MIPA)',
       edu_hs_institution: 'MAN 1 Kota Kediri',
       edu_hs_score: 'Final Graduation Score:',
-      edu_hs_desc: 'Built a solid foundation in social dynamics, organizational behavior, business economics, and structured analysis. Active in leadership activities and student mentoring.',
+      edu_hs_desc: 'Strong foundation in Mathematics, Physics, and Chemistry. Awarded Gold Medal in the 2023 English Olympiad (LKI), introduced to IoT with Arduino Uno for a car parking sensor prototype, and active in student leadership.',
 
       // Experience
       exp_tag: 'LEADERSHIP & COLLABORATION',
       exp_title: 'Organizational Leadership',
-      exp_badge1: 'Leadership • 2024',
+      exp_badge1: 'Leadership • 2025',
       exp_role1: 'Head Coordinator of Mentors',
-      exp_desc1: 'Led and aligned 30+ mentors across D-IV Information Systems Business, D-IV Informatics Engineering, and D-III Informatics Engineering.',
-      exp_badge2: 'Departmental • 2024',
-      exp_role2: 'External Relations Staff',
-      exp_desc2: 'Facilitated cross-institutional diplomacy, industry partnerships, and academic visits. Handled institutional correspondence.',
+      exp_org1: 'IT Department / LDK JTI Polinema',
+      exp_desc1: 'Led 30+ mentors across 3 study programs (D-IV SIB, D-IV TI, D-III MI/TI), managing daily task distribution and schedules to achieve 90% on-time orientation execution.',
+      exp_badge2: 'Departmental • 2024 — 2025',
+      exp_role2: 'External Relations Committee',
+      exp_desc2: 'Managed external communications and coordinated across 5 internal departments, designing detailed event timelines so all departmental programs ran on schedule.',
       exp_badge3: 'Media & PR • 2024',
       exp_role3: 'Public Relations Officer',
       exp_desc3: 'Formulated strategic communication briefings, drafted formal press announcements, and directed multimedia documentation teams.',
+      exp_badge4: 'Command • 2021 — 2024',
+      exp_role4: 'Vice Commander (Wakil Komandan)',
+      exp_org4: 'Pasukan Komando Siswa (PKS) — MAN 1 Kota Kediri',
+      exp_desc4: 'Led a 30-member team in enforcing school discipline and daily inspections, coordinating weekly physical drills and organizational duties from regular member up to Vice Commander.',
+      exp_badge5: 'Research • 2021 — 2023',
+      exp_role5: 'Cadre Development Member (Divisi Kaderisasi)',
+      exp_org5: 'Kelompok Ilmiah Remaja (KIR An-Nur) — MAN 1 Kota Kediri',
+      exp_desc5: 'Conducted science and technology research projects in a 3-student team, presented research outputs, and completed organizational training to sharpen analytical thinking.',
 
       // Achievements
       ach_tag: 'HONORS & RECOGNITION',
@@ -221,6 +249,27 @@ document.addEventListener('DOMContentLoaded', () => {
       ach_flagship_title: 'Semifinalist — 18th KATULISTIWA National Business Plan Competition',
       ach_flagship_org: 'Faculty of Economics and Business, Universitas Brawijaya (2026)',
       ach_flagship_desc: 'Authored and presented a scalable business model integrating circular economy logistics and financial forecasting. Advanced as national semifinalist competing against 100+ university teams across Indonesia.',
+      ach_gold_badge: '<i class="fa-solid fa-medal"></i> Gold Medal',
+      ach_gold_title: 'Gold Medal — National English Olympiad',
+      ach_gold_org: 'Lembaga Kompetisi Indonesia (LKI)',
+      ach_gold_desc: 'Awarded the Gold Medal in the English Olympiad competition organized by Lembaga Kompetisi Indonesia, demonstrating strong academic English proficiency.',
+      ach_sic_badge: '<i class="fa-solid fa-award"></i> Tech Certification',
+      ach_sic_title: 'Samsung Innovation Campus Batch 3',
+      ach_sic_org: 'PT Samsung Electronics Indonesia • Design Thinking & Basic Python',
+      ach_sic_desc: 'Completed certified training in Design Thinking methodology and Basic Python programming for technology problem solving.',
+      ach_certs_heading: '<i class="fa-solid fa-certificate"></i> Verified Certifications & Appointments',
+      cert_1_title: 'Samsung Innovation Campus Batch 3',
+      cert_1_meta: 'PT Samsung Electronics • 2022',
+      cert_2_title: 'Gold Medal English Olympiad',
+      cert_2_meta: 'Lembaga Kompetisi Indonesia • 2023',
+      cert_3_title: 'Semifinalist KATULISTIWA 18th',
+      cert_3_meta: 'FEB Universitas Brawijaya • 2026',
+      cert_4_title: 'External Dept Committee',
+      cert_4_meta: 'HMTI Polinema • 2026',
+      cert_5_title: 'Vice Commander (PKS)',
+      cert_5_meta: 'MAN 1 Kota Kediri • 2024',
+      cert_6_title: 'Board Member (KIR An-Nur)',
+      cert_6_meta: 'MAN 1 Kota Kediri • 2023',
 
       // Moments
       moments_tag: 'MOMENTS',
@@ -280,7 +329,7 @@ document.addEventListener('DOMContentLoaded', () => {
       success_reset: 'Send Another Message',
 
       // Footer
-      footer_role: 'Business & System Analyst Candidate',
+      footer_role: 'IT Auditor, System & Data Analyst',
       footer_bio: 'Applied Bachelor (D-IV) student in Information Systems Business at Politeknik Negeri Malang. Bridging enterprise processes with robust IT architecture and data governance.',
       footer_nav: 'Site Navigation',
       footer_nav_cv: 'Resume (CV)',
@@ -322,14 +371,15 @@ document.addEventListener('DOMContentLoaded', () => {
       mobile_profile_sub: 'Polinema D-IV SIB • IPK 3.76',
 
       // Hero
-      hero_badge: 'Terbuka untuk Peluang Business & System Analyst',
+      hero_badge: 'Terbuka untuk Peran Audit TI, Analis Sistem & Data',
       hero_greeting: 'Halo, saya',
-      hero_role: 'Kandidat Business & System Analyst',
+      nav_role: 'Sistem Informasi Bisnis',
+      hero_role: 'Auditor TI, Analis Sistem & Analis Data',
       hero_subrole: 'Mahasiswa Sistem Informasi Bisnis',
       hero_tag_auditor: 'Auditor TI',
       hero_tag_sa: 'Analis Sistem',
       hero_tag_da: 'Analis Data',
-      hero_bio: 'Mahasiswa <strong>Semester 5</strong> di <strong>Politeknik Negeri Malang</strong> (D-IV Sistem Informasi Bisnis, IPK 3.76). Berpengalaman sebagai <strong>Koordinator Utama Mentor</strong> untuk 3 program studi dan <strong>Semifinalis Lomba Bisnis Plan Nasional KATULISTIWA ke-18</strong>. Berfokus pada Business Intelligence, Data Warehouse, Analisis & Perancangan Sistem (SAD), dan Audit TI (COBIT 2019) — aktif mencari posisi <strong>Magang Business Analyst</strong> untuk memberikan solusi berbasis data.',
+      hero_bio: 'Mahasiswa <strong>Semester 5</strong> di <strong>Politeknik Negeri Malang</strong> (D-IV Sistem Informasi Bisnis, IPK 3.76). Berpengalaman sebagai <strong>Koordinator Utama Pendamping</strong> lintas 3 program studi dan <strong>Semifinalis Lomba Rencana Bisnis Nasional KATULISTIWA ke-18</strong>. Berminat pada Business Intelligence, Data Warehouse, Data Mining, Statistika, Analisis & Perancangan Sistem, ERP, Manajemen Rantai Pasok, Audit TI (COBIT 2019), serta dasar K3.',
       hero_stat_gpa: 'IPK Kumulatif',
       hero_stat_projects: 'Proyek Utama',
       hero_stat_audit: 'Fokus Audit TI',
@@ -399,6 +449,13 @@ document.addEventListener('DOMContentLoaded', () => {
       skill_gov_1: 'Tata Kelola TI (Framework COBIT 2019)',
       skill_gov_2: 'Metodologi & Kontrol Audit TI',
       skill_gov_3: 'Manajemen Backlog Agile / Scrum',
+      skill_soft_title: 'Keahlian Non-Teknis & Kepemimpinan',
+      skill_soft_sub: 'Etos kerja analitis & kolaborasi lintas tim',
+      soft_1: 'Kepemimpinan',
+      soft_2: 'Ketelitian',
+      soft_3: 'Kerja Sama Tim',
+      soft_4: 'Pemecahan Masalah',
+      soft_5: 'Public Speaking',
 
       // Projects
       projects_tag: 'PROYEK UNGGULAN',
@@ -435,11 +492,17 @@ document.addEventListener('DOMContentLoaded', () => {
       proj4_desc: 'Proyek akademik kolaboratif yang mensimulasikan proses audit TI di Bank Central Asia (BCA). Mengevaluasi tata kelola TI, kontrol keamanan, dan risiko operasional menggunakan framework COBIT 2019.',
       proj4_contrib1: 'Menetapkan ruang lingkup audit, matriks risiko, dan domain COBIT 2019',
       proj4_contrib2: 'Menyusun laporan temuan audit & rekomendasi formal',
+      proj5_badge: 'Portal Web K3',
+      proj5_title: 'K3-PowerGrid',
+      proj5_sub: 'Materi K3 Perusahaan Listrik',
+      proj5_desc: 'Menyusun materi Keselamatan dan Kesehatan Kerja (K3) berbasis studi kasus perusahaan listrik sebagai proyek akhir mata kuliah wajib K3 yang dipublikasikan dalam bentuk situs web interaktif.',
+      proj5_contrib1: 'Menyusun prosedur K3 untuk studi kasus operasional perusahaan listrik',
+      proj5_contrib2: 'Mengembangkan & mempublikasikan portal web statis di GitHub',
 
       // Education
       edu_tag: 'FONDASI AKADEMIK',
       edu_title: 'Pendidikan Formal & Spesialisasi',
-      edu_period1: '2023 — Sekarang',
+      edu_period1: '2024 — 2028 (Perkiraan)',
       edu_status1: 'Aktif • Semester 5',
       edu_degree: 'Sarjana Terapan (D-IV) — Sistem Informasi Bisnis',
       edu_institution: 'Politeknik Negeri Malang (Polinema)',
@@ -449,36 +512,71 @@ document.addEventListener('DOMContentLoaded', () => {
       course_dw: 'Data Warehouse',
       course_sad: 'Analisis & Perancangan Sistem',
       course_audit: 'Audit TI (COBIT 2019)',
-      course_erp: 'Perencanaan Sumber Daya Perusahaan (ERP)',
+      course_erp: 'Enterprise Resource Planning (ERP)',
       course_dm: 'Data Mining',
+      course_scm: 'Manajemen Rantai Pasok',
+      course_stats: 'Statistika',
+      course_advdb: 'Basis Data Lanjut',
+      course_k3: 'Keselamatan & Kesehatan Kerja (K3)',
       course_agile: 'Proyek Perangkat Lunak Agile',
-      edu_period2: 'Lulus 2023',
+      edu_polinema_highlights: 'Mempraktikkan proses ETL (Pentaho) pada Data Warehouse, tahapan CRISP-DM & algoritma K-Nearest Neighbors (KNN) pada Data Mining, serta proyek akhir K3 studi kasus perusahaan listrik.',
+      edu_period2: '2021 — 2024',
       edu_status2: 'Pendidikan Menengah',
-      edu_hs_degree: 'Peminatan Ilmu Pengetahuan Sosial (IPS)',
+      edu_hs_degree: 'Matematika dan Ilmu Pengetahuan Alam (MIPA)',
       edu_hs_institution: 'MAN 1 Kota Kediri',
-      edu_hs_score: 'Nilai Kelulusan Akhir:',
-      edu_hs_desc: 'Membangun fondasi yang kuat dalam dinamika sosial, perilaku organisasi, ekonomi bisnis, dan analisis terstruktur. Aktif dalam kegiatan kepemimpinan dan pendampingan siswa.',
+      edu_hs_score: 'Nilai Rata-rata Akhir:',
+      edu_hs_desc: 'Berfokus pada Matematika, Fisika, dan Kimia. Meraih Medali Emas Olimpiade Bahasa Inggris LKI 2023, mengenal dasar IoT dengan Arduino Uno pada alat sensor peringatan parkir mobil, serta aktif berorganisasi.',
 
       // Experience
       exp_tag: 'PENGALAMAN & KEPEMIMPINAN',
       exp_title: 'Pengalaman Organisasi & Kepemimpinan',
-      exp_badge1: 'Kepemimpinan • 2024',
-      exp_role1: 'Koordinator Utama Pendamping',
-      exp_desc1: 'Memimpin dan menyelaraskan 30+ pendamping di D-IV Sistem Informasi Bisnis, D-IV Teknik Informatika, dan D-III Teknik Informatika.',
-      exp_badge2: 'Departemen • 2024',
-      exp_role2: 'Staf Hubungan Eksternal',
-      exp_desc2: 'Memfasilitasi diplomasi antar-lembaga, kemitraan industri, dan kunjungan akademik. Menangani korespondensi institusional.',
+      exp_badge1: 'Kepemimpinan • 2025',
+      exp_role1: 'Koordinator Utama Pendamping Mahasiswa Baru',
+      exp_org1: 'Jurusan TI / LDK JTI Polinema',
+      exp_desc1: 'Memimpin 30+ pendamping lintas 3 program studi (D-IV SIB, D-IV TI, D-III MI/TI), mengatur pembagian tugas harian sehingga 90% kegiatan orientasi terlaksana tepat waktu.',
+      exp_badge2: 'Departemen • 2024 — 2025',
+      exp_role2: 'Organizing Committee Departemen Eksternal',
+      exp_desc2: 'Mengelola komunikasi pihak eksternal dan berkoordinasi dengan 5 departemen internal, menyusun linimasa acara terperinci agar seluruh kegiatan berjalan sesuai jadwal.',
       exp_badge3: 'Media & Humas • 2024',
       exp_role3: 'Staf Hubungan Masyarakat',
       exp_desc3: 'Merumuskan pengarahan komunikasi strategis, menyusun pengumuman pers resmi, dan mengarahkan tim dokumentasi multimedia.',
+      exp_badge4: 'Komando • 2021 — 2024',
+      exp_role4: 'Wakil Komandan',
+      exp_org4: 'Pasukan Komando Siswa (PKS) — MAN 1 Kota Kediri',
+      exp_desc4: 'Memimpin tim beranggotakan 30 orang dalam menegakkan tata tertib sekolah dan pemeriksaan kedisiplinan harian, serta mengoordinasikan latihan fisik mingguan hingga menjadi Wakil Komandan.',
+      exp_badge5: 'Riset • 2021 — 2023',
+      exp_role5: 'Anggota Divisi Kaderisasi',
+      exp_org5: 'Kelompok Ilmiah Remaja (KIR An-Nur) — MAN 1 Kota Kediri',
+      exp_desc5: 'Melaksanakan proyek penelitian sains dan teknologi bersama tim 3 siswa, mempresentasikan hasil riset, dan menyelesaikan pelatihan organisasi untuk memperkuat berpikir analitis.',
 
       // Achievements
       ach_tag: 'PRESTASI & PENGHARGAAN',
       ach_title: 'Prestasi & Kompetisi Nasional',
       ach_badge: 'Semifinalis Nasional',
-      ach_flagship_title: 'Semifinalis — Lomba Bisnis Plan Nasional KATULISTIWA ke-18',
+      ach_flagship_title: 'Semifinalis — Lomba Rencana Bisnis Nasional KATULISTIWA ke-18',
       ach_flagship_org: 'Fakultas Ekonomi dan Bisnis, Universitas Brawijaya (2026)',
       ach_flagship_desc: 'Menyusun dan mempresentasikan model bisnis skalabel yang mengintegrasikan logistik circular economy dan peramalan keuangan. Berhasil lolos sebagai semifinalis tingkat nasional di antara 100+ tim universitas se-Indonesia.',
+      ach_gold_badge: '<i class="fa-solid fa-medal"></i> Medali Emas',
+      ach_gold_title: 'Medali Emas — Olimpiade Bahasa Inggris Nasional',
+      ach_gold_org: 'Lembaga Kompetisi Indonesia (LKI)',
+      ach_gold_desc: 'Meraih Medali Emas pada Olimpiade Bahasa Inggris yang diselenggarakan oleh Lembaga Kompetisi Indonesia tahun 2023.',
+      ach_sic_badge: '<i class="fa-solid fa-award"></i> Sertifikasi Teknologi',
+      ach_sic_title: 'Samsung Innovation Campus Batch 3',
+      ach_sic_org: 'PT Samsung Electronics Indonesia • Design Thinking & Python Dasar',
+      ach_sic_desc: 'Menyelesaikan pelatihan bersertifikat dalam metodologi Design Thinking dan dasar pemrograman Python untuk pemecahan masalah teknologi.',
+      ach_certs_heading: '<i class="fa-solid fa-certificate"></i> Sertifikasi & Pelatihan Terverifikasi',
+      cert_1_title: 'Samsung Innovation Campus Batch 3',
+      cert_1_meta: 'PT Samsung Electronics • 2022',
+      cert_2_title: 'Medali Emas Olimpiade Bahasa Inggris',
+      cert_2_meta: 'Lembaga Kompetisi Indonesia • 2023',
+      cert_3_title: 'Semifinalis KATULISTIWA ke-18',
+      cert_3_meta: 'FEB Universitas Brawijaya • 2026',
+      cert_4_title: 'Panitia Departemen Eksternal',
+      cert_4_meta: 'HMTI Polinema • 2026',
+      cert_5_title: 'Wakil Komandan (PKS)',
+      cert_5_meta: 'MAN 1 Kota Kediri • 2024',
+      cert_6_title: 'Anggota Pengurus (KIR An-Nur)',
+      cert_6_meta: 'MAN 1 Kota Kediri • 2023',
 
       // Moments
       moments_tag: 'MOMEN',
@@ -538,7 +636,7 @@ document.addEventListener('DOMContentLoaded', () => {
       success_reset: 'Kirim Pesan Lain',
 
       // Footer
-      footer_role: 'Kandidat Business & System Analyst',
+      footer_role: 'Auditor TI, Analis Sistem & Analis Data',
       footer_bio: 'Mahasiswa Sarjana Terapan (D-IV) Sistem Informasi Bisnis Politeknik Negeri Malang. Menghubungkan proses enterprise dengan arsitektur TI dan tata kelola data yang andal.',
       footer_nav: 'Navigasi Halaman',
       footer_nav_cv: 'Resume (CV)',
@@ -568,10 +666,10 @@ document.addEventListener('DOMContentLoaded', () => {
   // ========================================================================
   // 3a. APPLY LANGUAGE — updates EVERY element (text, placeholder, alt, title)
   // ========================================================================
-  const getCurrentLang = () => localStorage.getItem('portfolio-lang') || 'en';
+  const getCurrentLang = () => localStorage.getItem('portfolio-lang') || 'id';
 
   const applyLanguage = (lang) => {
-    const dict = translations[lang] || translations.en;
+    const dict = translations[lang] || translations.id;
 
     // 1. Text content / innerHTML
     document.querySelectorAll('[data-i18n]').forEach(el => {
@@ -643,8 +741,8 @@ document.addEventListener('DOMContentLoaded', () => {
       : 'Nety Sulistyorini | Information Systems & Business Analyst Portfolio';
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) metaDesc.setAttribute('content', lang === 'id'
-      ? 'Portofolio Nety Sulistyorini - Mahasiswa Sistem Informasi Bisnis Politeknik Negeri Malang. Kandidat Auditor TI, Analis Sistem & Analis Data.'
-      : 'Portfolio of Nety Sulistyorini - Information Systems Business Student at State Polytechnic of Malang. Aspiring IT Auditor, System Analyst & Data Analyst.');
+      ? 'Portofolio Nety Sulistyorini - Mahasiswa Sistem Informasi Bisnis Politeknik Negeri Malang. Auditor TI, Analis Sistem & Analis Data.'
+      : 'Portfolio of Nety Sulistyorini - Information Systems Business Student at State Polytechnic of Malang. IT Auditor, System Analyst & Data Analyst.');
 
     // 9. Persist
     localStorage.setItem('portfolio-lang', lang);
@@ -1086,7 +1184,7 @@ document.addEventListener('DOMContentLoaded', () => {
           'Secure file upload system for payment proof submissions',
           'Normalized MySQL database design and seamless React UI integration'
         ],
-        stack: ['Laravel 10', 'PHP 8.2', 'React.js', 'MySQL', 'Tailwind CSS', 'REST API'],
+        stack: ['Laravel 10', 'PHP 8.2', 'React.js', 'MySQL', 'PostgreSQL', 'Tailwind CSS', 'REST API'],
         githubUrl: 'https://github.com/PraNAtaP/evento-webapp'
       },
       id: {
@@ -1102,7 +1200,7 @@ document.addEventListener('DOMContentLoaded', () => {
           'Sistem unggah berkas bukti pembayaran yang terenkripsi dan terstruktur',
           'Rancangan basis data MySQL ternormalisasi berpadu antarmuka React yang responsif'
         ],
-        stack: ['Laravel 10', 'PHP 8.2', 'React.js', 'MySQL', 'Tailwind CSS', 'REST API'],
+        stack: ['Laravel 10', 'PHP 8.2', 'React.js', 'MySQL', 'PostgreSQL', 'Tailwind CSS', 'REST API'],
         githubUrl: 'https://github.com/PraNAtaP/evento-webapp'
       }
     },
@@ -1120,7 +1218,7 @@ document.addEventListener('DOMContentLoaded', () => {
           'Automated backend ledger in PHP converting waste weights into verified digital records',
           'Intuitive mobile client built with Flutter (Dart) for community users'
         ],
-        stack: ['Dart (Flutter)', 'PHP (Web)', 'MySQL', 'ERP Waste Management'],
+        stack: ['Dart (Flutter)', 'PHP (Web)', 'MySQL', 'PostgreSQL', 'ERP Waste Management'],
         githubUrl: 'https://github.com/jsofiah/ReWorth'
       },
       id: {
@@ -1136,7 +1234,7 @@ document.addEventListener('DOMContentLoaded', () => {
           'Buku kas digital otomatis di backend PHP yang mengonversi timbangan sampah secara transparan',
           'Aplikasi mobile intuitif menggunakan Flutter (Dart) untuk kemudahan nasabah'
         ],
-        stack: ['Dart (Flutter)', 'PHP (Web)', 'MySQL', 'ERP Waste Management'],
+        stack: ['Dart (Flutter)', 'PHP (Web)', 'MySQL', 'PostgreSQL', 'ERP Waste Management'],
         githubUrl: 'https://github.com/jsofiah/ReWorth'
       }
     },
@@ -1154,7 +1252,7 @@ document.addEventListener('DOMContentLoaded', () => {
           'Optimized MySQL relational database using Stored Procedures and SQL Views',
           'Fast and secure data querying tailored for department faculty and students'
         ],
-        stack: ['PHP Native', 'MySQL (Stored Procedures & Views)', 'Laboratory ERP'],
+        stack: ['PHP Native', 'MySQL (Stored Procedures & Views)', 'PostgreSQL', 'Laboratory ERP'],
         githubUrl: 'https://github.com/pembunuhGila/PBL'
       },
       id: {
@@ -1170,7 +1268,7 @@ document.addEventListener('DOMContentLoaded', () => {
           'Optimalisasi query MySQL menggunakan Stored Procedures dan SQL Views',
           'Akses data cepat dan aman bagi dosen pembina dan mahasiswa'
         ],
-        stack: ['PHP Native', 'MySQL (Stored Procedures & Views)', 'Laboratory ERP'],
+        stack: ['PHP Native', 'MySQL (Stored Procedures & Views)', 'PostgreSQL', 'Laboratory ERP'],
         githubUrl: 'https://github.com/pembunuhGila/PBL'
       }
     },
@@ -1208,6 +1306,40 @@ document.addEventListener('DOMContentLoaded', () => {
         ],
         stack: ['COBIT 2019', 'Metodologi Audit TI', 'Penilaian Risiko', 'Kontrol Internal', 'Sistem Informasi Perbankan', 'Microsoft Excel', 'Laporan Audit (Word)'],
         githubUrl: null
+      }
+    },
+    k3_powergrid: {
+      en: {
+        title: 'K3-PowerGrid — Electricity Utility OHS (K3) Portal',
+        badge: 'Project Based Learning • OHS / K3 Web Portal',
+        role: 'OHS Researcher & Front-End Web Developer',
+        period: '2026 • Malang, East Java',
+        problem: 'Occupational Health and Safety (K3) procedures for high-risk electricity utility operations require structured, accessible digital documentation so field personnel and students can review safety standards clearly.',
+        solution: 'Compiled comprehensive Occupational Health & Safety (K3) guidelines tailored to an electricity utility company case study as the final deliverable for the mandatory OHS/K3 course, and published the material as an interactive web portal on GitHub.',
+        features: [
+          'Structured OHS (K3) hazard identification and safety protocol modules for power grid operations',
+          'Case-study-driven workplace safety documentation aligned with mandatory university K3 curriculum',
+          'Clean, responsive static web interface built with HTML, CSS, and JavaScript',
+          'Publicly hosted source code and web documentation via GitHub'
+        ],
+        stack: ['HTML5', 'CSS3', 'JavaScript', 'OHS / K3 Standards'],
+        githubUrl: 'https://github.com/jsofiah/K3-PowerGrid'
+      },
+      id: {
+        title: 'K3-PowerGrid — Portal Materi K3 Perusahaan Listrik',
+        badge: 'Project Based Learning • Portal Web K3',
+        role: 'Penyusun Materi K3 & Pengembang Web Front-End',
+        period: '2026 • Malang, Jawa Timur',
+        problem: 'Prosedur Keselamatan dan Kesehatan Kerja (K3) pada operasional perusahaan kelistrikan berisiko tinggi memerlukan dokumentasi digital yang terstruktur dan mudah diakses.',
+        solution: 'Menyusun materi Keselamatan dan Kesehatan Kerja (K3) berbasis studi kasus perusahaan listrik sebagai proyek akhir mata kuliah wajib K3, lalu menyajikannya dalam bentuk situs web interaktif yang dipublikasikan di GitHub.',
+        features: [
+          'Modul identifikasi bahaya dan protokol keselamatan kerja (K3) operasional kelistrikan',
+          'Dokumentasi keselamatan kerja berbasis studi kasus sesuai kurikulum wajib mata kuliah K3',
+          'Antarmuka web statis responsif menggunakan HTML, CSS, dan JavaScript',
+          'Dipublikasikan secara terbuka melalui repositori GitHub'
+        ],
+        stack: ['HTML5', 'CSS3', 'JavaScript', 'Standar K3'],
+        githubUrl: 'https://github.com/jsofiah/K3-PowerGrid'
       }
     }
   };
