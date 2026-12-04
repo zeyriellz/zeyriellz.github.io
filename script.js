@@ -274,28 +274,6 @@ document.addEventListener('DOMContentLoaded', () => {
       // Moments
       moments_tag: 'MOMENTS',
       moments_title: 'Organizational & Leadership Gallery',
-      moments_cap1: 'Laboratory Data Technology',
-      moments_cap2: 'Class of MIPA',
-      moments_cap3: 'PKS Handover',
-      moments_cap4: 'School Organization',
-      moments_cap5: 'Leadership & Team',
-      moments_cap6: 'Committee Team',
-      moments_cap7: 'Group Project',
-      moments_cap8: 'Leadership Event',
-      moments_cap9: 'Tech Seminar',
-      moments_cap10: 'IT Workshop',
-      moments_cap11: 'Group Photo',
-      moments_cap12: 'Networking',
-      moments_cap13: 'Academic Profile',
-      moments_cap14: 'Academic Event',
-      moments_cap15: 'Campus Life',
-      moments_cap16: 'Campus Life',
-      moments_cap17: 'Presentation',
-      moments_cap18: 'Professional Profile',
-      moments_cap19: 'Professional Profile',
-      moments_cap20: 'Formal Photo',
-      moments_cap21: 'Formal Photo',
-      moments_cap22: 'Formal Photo',
 
       // Contact
       contact_tag: 'INITIATE DIALOGUE',
@@ -581,28 +559,6 @@ document.addEventListener('DOMContentLoaded', () => {
       // Moments
       moments_tag: 'MOMEN',
       moments_title: 'Galeri Organisasi & Kepemimpinan',
-      moments_cap1: 'Laboratorium Teknologi Data',
-      moments_cap2: 'Kelas MIPA',
-      moments_cap3: 'Serah Terima PKS',
-      moments_cap4: 'Organisasi Sekolah',
-      moments_cap5: 'Kepemimpinan & Tim',
-      moments_cap6: 'Tim Kepanitiaan',
-      moments_cap7: 'Proyek Kelompok',
-      moments_cap8: 'Acara Kepemimpinan',
-      moments_cap9: 'Seminar Teknologi',
-      moments_cap10: 'Lokakarya TI',
-      moments_cap11: 'Foto Bersama',
-      moments_cap12: 'Jejaring',
-      moments_cap13: 'Profil Akademik',
-      moments_cap14: 'Acara Akademik',
-      moments_cap15: 'Kehidupan Kampus',
-      moments_cap16: 'Kehidupan Kampus',
-      moments_cap17: 'Presentasi',
-      moments_cap18: 'Profil Profesional',
-      moments_cap19: 'Profil Profesional',
-      moments_cap20: 'Foto Formal',
-      moments_cap21: 'Foto Formal',
-      moments_cap22: 'Foto Formal',
 
       // Contact
       contact_tag: 'HUBUNGI SAYA',
@@ -1469,6 +1425,65 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }, { threshold: 0.25 });
     skillBars.forEach(bar => skillObserver.observe(bar));
+  }
+
+
+  // ========================================================================
+  // 15. GALLERY PHOTO LIGHTBOX (Caption-free full view)
+  // ========================================================================
+  const momentTiles = Array.from(document.querySelectorAll('.moment-tile'));
+  const lightbox = document.getElementById('photo-lightbox');
+  const lightboxImg = document.getElementById('lightbox-img');
+  const lightboxClose = document.getElementById('lightbox-close');
+  const lightboxPrev = document.getElementById('lightbox-prev');
+  const lightboxNext = document.getElementById('lightbox-next');
+
+  if (momentTiles.length > 0 && lightbox && lightboxImg) {
+    let activeIdx = 0;
+
+    const showPhotoAt = (idx) => {
+      activeIdx = (idx + momentTiles.length) % momentTiles.length;
+      const img = momentTiles[activeIdx].querySelector('img');
+      if (!img) return;
+      lightboxImg.src = img.getAttribute('src');
+      lightboxImg.alt = img.getAttribute('alt') || 'Gallery photo';
+    };
+
+    const openLightbox = (idx) => {
+      showPhotoAt(idx);
+      lightbox.classList.remove('hidden');
+      setTimeout(() => {
+        lightbox.classList.remove('opacity-0');
+        lightboxImg.classList.remove('scale-95');
+        lightboxImg.classList.add('scale-100');
+      }, 10);
+    };
+
+    const closeLightbox = () => {
+      lightboxImg.classList.remove('scale-100');
+      lightboxImg.classList.add('scale-95');
+      lightbox.classList.add('opacity-0');
+      setTimeout(() => lightbox.classList.add('hidden'), 260);
+    };
+
+    momentTiles.forEach((tile, idx) => {
+      tile.addEventListener('click', () => openLightbox(idx));
+    });
+
+    if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+    if (lightboxPrev) lightboxPrev.addEventListener('click', () => showPhotoAt(activeIdx - 1));
+    if (lightboxNext) lightboxNext.addEventListener('click', () => showPhotoAt(activeIdx + 1));
+
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (lightbox.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') showPhotoAt(activeIdx - 1);
+      if (e.key === 'ArrowRight') showPhotoAt(activeIdx + 1);
+    });
   }
 
 });
