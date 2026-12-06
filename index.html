@@ -31,11 +31,10 @@
             mono: ['"JetBrains Mono"', 'monospace'],
           },
           colors: {
-            berry: { DEFAULT: '#5C6B8A', hover: '#485570', light: 'rgba(92, 107, 138, 0.08)', border: 'rgba(92, 107, 138, 0.25)' },
-            blueberry: {
-              plate: '#F5F6F3', skin: '#2F3A55', bloom: '#5C6B8A', grey: '#6E6F73',
-              yogurt: '#E7E2DE', dark: '#1A202C', darkCard: '#2D3748',
-              cardBorder: '#E5E7EB', darkBorder: '#3D4A60',
+            berry: { DEFAULT: '#C93B2F', hover: '#FF9A8B', light: 'rgba(255, 195, 160, 0.28)', border: 'rgba(255, 111, 97, 0.42)' },
+            palette: {
+              coral: '#FF6F61', blush: '#FF9A8B', peach: '#FFC3A0',
+              sky: '#A1C4FD', ice: '#C2E9FB', slate: '#1E293B', dark: '#0F172A'
             }
           }
         }
@@ -45,7 +44,7 @@
 
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="font-sans antialiased min-h-screen relative overflow-x-hidden selection:bg-[#5C6B8A] selection:text-white">
+<body class="font-sans antialiased min-h-screen relative overflow-x-hidden selection:bg-[#FFC3A0] selection:text-[#1E293B]">
 
   <header class="fixed top-0 left-0 right-0 z-50" id="navbar">
     <div class="nav-main-bar transition-all duration-300">
@@ -255,9 +254,9 @@
             <div class="terminal-card card-reveal w-full max-w-md p-6 sm:p-7 space-y-6">
               <div class="flex items-center justify-between border-b border-[var(--border-subtle)] pb-4">
                 <div class="flex items-center gap-2">
-                  <span class="w-3 h-3 rounded-full bg-rose-400 inline-block"></span>
-                  <span class="w-3 h-3 rounded-full bg-amber-400 inline-block"></span>
-                  <span class="w-3 h-3 rounded-full bg-emerald-400 inline-block"></span>
+                  <span class="w-3 h-3 rounded-full bg-[#FF6F61] inline-block"></span>
+                  <span class="w-3 h-3 rounded-full bg-[#FFC3A0] inline-block"></span>
+                  <span class="w-3 h-3 rounded-full bg-[#A1C4FD] inline-block"></span>
                 </div>
                 <span class="text-xs font-mono text-[var(--text-secondary)] flex items-center gap-1.5">
                   <i class="fa-solid fa-terminal text-[var(--accent-berry)] text-[11px]"></i>
@@ -695,18 +694,18 @@
           <div class="project-card glass-card card-reveal flex flex-col justify-between" data-category="system">
             <div class="p-6 border-b border-[var(--border-subtle)] bg-[var(--bg-card-subtle)]">
               <div class="flex items-center justify-between mb-4">
-                <span class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-amber-100 text-amber-700 border border-amber-300" data-i18n="proj4_badge">
+                <span class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-[#FFC3A0]/40 text-[#B83227] dark:bg-[#FF6F61]/20 dark:text-[#FFC3A0] border border-[#FF9A8B]" data-i18n="proj4_badge">
                   IT Audit Simulation
                 </span>
                 <span class="text-xs font-mono font-bold text-[var(--text-secondary)]">2026</span>
               </div>
               <div class="flex items-center gap-3">
-                <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-lg">
+                <div class="w-10 h-10 rounded-xl bg-[#FFC3A0]/45 text-[#B83227] dark:bg-[#FF6F61]/20 dark:text-[#FFC3A0] flex items-center justify-center text-lg">
                   <i class="fa-solid fa-building-columns"></i>
                 </div>
                 <div>
                   <h3 class="text-xl font-bold text-[var(--text-main)]" data-i18n="proj4_title">BCA IT Audit</h3>
-                  <p class="text-xs font-mono text-amber-600" data-i18n="proj4_sub">COBIT 2019 Simulation</p>
+                  <p class="text-xs font-mono text-[var(--accent-berry)]" data-i18n="proj4_sub">COBIT 2019 Simulation</p>
                 </div>
               </div>
             </div>
@@ -735,7 +734,7 @@
                   <span class="tech-tag">COBIT 2019</span><span class="tech-tag">Risk Assessment</span><span class="tech-tag">IT Controls</span>
                 </div>
                 <div class="flex items-center justify-between pt-3 border-t border-[var(--border-subtle)]">
-                  <button class="open-modal-btn text-xs font-bold text-amber-600 hover:underline flex items-center gap-1.5 cursor-pointer" data-project="bca_audit">
+                  <button class="open-modal-btn text-xs font-bold text-[var(--accent-berry)] hover:underline flex items-center gap-1.5 cursor-pointer" data-project="bca_audit">
                     <span data-i18n="proj_btn_spec_audit">View Audit Spec</span><i class="fa-solid fa-chevron-right text-[10px]"></i>
                   </button>
                 </div>
@@ -1114,9 +1113,9 @@
 
         <!-- Additional Achievements & Training Certifications from CV -->
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
-          <div class="glass-card card-reveal p-7 space-y-3 border-l-4 border-l-amber-500">
+          <div class="glass-card card-reveal p-7 space-y-3 border-l-4 border-l-[#FF9A8B]">
             <div class="flex items-center justify-between gap-2">
-              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/10 text-xs font-mono font-bold text-amber-600 dark:text-amber-400" data-i18n="ach_gold_badge">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFC3A0]/40 text-xs font-mono font-bold text-[#B83227] dark:bg-[#FF6F61]/20 dark:text-[#FFC3A0] border border-[#FF9A8B]/60" data-i18n="ach_gold_badge">
                 <i class="fa-solid fa-medal"></i> Gold Medal
               </span>
               <span class="text-xs font-mono text-[var(--text-secondary)]">2023</span>
@@ -1437,7 +1436,7 @@
                 </a>
 
                 <a href="https://www.instagram.com/zeyriellz?cplk=MWdveHo4ZGVxdzdpNw==" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3.5 p-3 rounded-xl bg-[var(--bg-surface)] hover:bg-[var(--accent-berry-light)] transition-all group">
-                  <div class="w-9 h-9 rounded-lg bg-pink-500/10 text-pink-600 dark:text-pink-400 flex items-center justify-center text-base">
+                  <div class="w-9 h-9 rounded-lg bg-[var(--accent-berry-light)] text-[var(--accent-berry)] flex items-center justify-center text-base">
                     <i class="fa-brands fa-instagram"></i>
                   </div>
                   <div>

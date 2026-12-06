@@ -1,62 +1,65 @@
-# 🚀 Website Portofolio Pribadi — Nety Sulistyorini
+# Website Portofolio Pribadi — Nety Sulistyorini
 
-Halo! Ini adalah repo *source code* untuk website portofolio pribadi saya. Website ini saya bangun sebagai "rumah digital" untuk menampilkan profil, latar belakang akademik, proyek-proyek yang pernah saya kerjakan, serta keahlian yang saya miliki di bidang Sistem Informasi Bisnis.
-
-Saya mendesainnya dengan tampilan modern, responsif, dan dilengkapi animasi yang mulus—tanpa mengorbankan kenyamanan pengguna saat membacanya.
+Repository *source code* website portofolio pribadi **Nety Sulistyorini** (Mahasiswa D-IV Sistem Informasi Bisnis, Politeknik Negeri Malang) yang berfokus pada bidang **Auditor TI**, **Analis Sistem**, dan **Analis Data**. Website ini dirancang formal, bersih (*flat & clean*), responsif, mendukung mode Terang/Gelap (*Light/Dark Mode*), bilingual (**Indonesia | English** dengan default Bahasa Indonesia), serta dilengkapi halaman preview & unduh CV A4 interaktif.
 
 ---
 
-## 🎨 Palet Warna
+## Palet Warna (Sunset Coral & Sky Breeze)
 
-Biar tampilannya konsisten dan enak dilihat, berikut kombinasi warna yang saya pakai:
+Seluruh desain antarmuka menggunakan **5 warna utama** berikut dengan pembagian peran yang terstruktur agar harmonis, estetis, dan selalu memiliki kontras tinggi (tidak menyatu dengan latar belakang):
 
-* **Latar Belakang Utama:** `#1A0B2E` (Biru-Ungu Gelap)
-* **Kartu Glassmorphism:** `#3F194D` (Ungu Gelap, opasitas 60%, dengan efek `backdrop-blur-xl`)
-* **Aksen Utama:** `#C91C7A` (Neon Magenta) & `#FFCA06` (Kuning Neon / Emas)
-* **Aksen Sekunder:** `#68097E` (Ungu Terang) & `#FFA726` (Amber)
-* **Teks & Paragraf:** Putih bersih & slate terang (`#F8FAFC`, `#E2E8F0`, `#D8B4E2`) biar tetap nyaman dibaca.
+| Nama Warna | Kode Hex | Peran & Penggunaan di Website |
+| :--- | :--- | :--- |
+| **Sunset Coral** | `#FF6F61` | Aksen utama hangat: isi tombol CTA utama, filter proyek aktif, garis indikator progres *scroll*, dan sorotan kartu unggulan. |
+| **Coral Blush** | `#FF9A8B` | Keadaan *hover* tombol utama, aksen garis penghargaan/audit, dan transisi gradien hangat. |
+| **Peach Cream** | `#FFC3A0` | Latar tipis (*tint*) hangat untuk badge proyek/audit, ujung gradien *skill bar*, dan sorotan lembut kartu. |
+| **Sky Blue** | `#A1C4FD` | Aksen sejuk sekunder: garis tepi (*border*) tag kategori, *hover* kartu terminal profil, dan *scrollbar*. |
+| **Ice Mist** | `#C2E9FB` | Permukaan lembut (*soft surface*): dasar kanvas Light Mode (`#F4FAFE`), latar tag keahlian, kotak kode JSON, dan pill navigasi aktif. |
 
----
+### Aturan Keterbacaan & Kontras
 
-## 🌟 Fitur & Efek Visual
+Agar teks tetap tajam dan tidak pernah tenggelam pada latar belakang pastel maupun gelap:
 
-Beberapa hal yang saya tonjolkan di website ini:
-
-**Latar Belakang Futuristik:**
-* Aurora bercahaya yang melayang pelan dengan warna Magenta, Ungu Gelap, dan Emas, digerakkan pakai efek *parallax ScrollTrigger*.
-* Lapisan *grid* matriks dengan sorotan cahaya di tengah layar.
-* Kursor dinamis dua warna (Magenta & Kuning) yang ikut bergerak mengikuti *mouse*.
-
-**Nama Berkilau:**
-* Nama saya ditampilkan dengan gradasi teks bercahaya yang mengalir dari Kuning Emas ke Magenta, ditambah bayangan neon agar makin menonjol.
-
-**Tombol Aksi:**
-* Tombol "Let's Connect" & "Explore Projects" pakai gradien dari Magenta ke Ungu, dengan garis tepi bercahaya Kuning Emas.
-
-**Kartu Kaca (Glassmorphism):**
-* Latar belakang transparan dengan opasitas 60%.
-* Garis tepi tipis warna Kuning Emas dan Magenta yang menyala saat kursor diarahkan (*hover*).
-* Ada efek sorotan lampu senter interaktif yang ikut bergerak mengikuti *mouse*.
-
-**Animasi:**
-* Saya menggunakan **GSAP 3 & ScrollTrigger** untuk bikin timeline masuk sinematik, efek *staggered fade-up* & *scale-up*, serta *parallax* latar belakang tanpa bikin tata letak berantakan.
-
-**Header & Footer:**
-* **Indikator Progres Scroll:** Garis gradien neon setebal 2.5px yang menempel di bawah *navbar sticky*.
-* **Monogram & Status:** Badge berdenyut "Polinema D-IV SIB" dan tautan sosial (LinkedIn & GitHub) langsung di header.
-* **Banner Kolaborasi:** Tombol 1-klik buat menghubungi dan menyalin alamat email, lengkap dengan notifikasi *toast* instan.
-* **Footer Bento:** Menampilkan IPK (3.76), tautan proyek utama (Evento, ReWorth, Data Tech Lab), label metodologi (COBIT 2019, BPMN, MySQL, Looker), pusat komunikasi, jam digital (WIB GMT+7), dan tombol *Back-to-Top*.
+* **Light Mode (Default):**
+  * Kanvas halaman menggunakan putih-biru lembut (`#F4FAFE`) dengan kartu putih bersih (`#FFFFFF`) dan border lembut turunan Sky Blue (`#D6E9FA`).
+  * Teks utama memakai **Deep Slate Ink (`#1E293B`)** dan teks sekunder **Charcoal Grey (`#475569`)** sehingga kontras tetap tajam baik di atas kartu putih, `#C2E9FB`, `#FFC3A0`, maupun di dalam tombol `#FF6F61`.
+  * Teks aksen kecil di atas latar putih menggunakan turunan Coral gelap (`#C93B2F`) agar memenuhi standar keterbacaan WCAG AA.
+* **Dark Mode:**
+  * Kanvas menggunakan **Midnight Slate (`#0F172A`)** dengan kartu **`#1E293B`**, teks utama **`#F8FAFC`**, dan teks sekunder **`#CBD5E1`**.
+  * Warna aksen langsung menggunakan `#FF9A8B`, `#FFC3A0`, `#A1C4FD`, dan `#C2E9FB` yang kontrasnya tinggi di atas latar gelap, sementara teks di atas tombol `#FF6F61` tetap memakai `#0F172A`.
 
 ---
 
-## 📁 Struktur File
+## Fitur Utama Website
 
-Berikut susunan direktori untuk kode sumber website ini:
+* **Mode Terang & Gelap (*Light / Dark Toggle*):** Tersimpan otomatis di `localStorage` dan tersinkron antara halaman utama dan halaman CV.
+* **Dukungan Dual Bahasa (`ID | EN`):** Default Bahasa Indonesia, dapat diubah langsung ke Bahasa Inggris di seluruh halaman portofolio maupun halaman CV.
+* **Halaman Preview CV A4 ([`cv/index.html`](cv/index.html)):**
+  * Menampilkan pratinjau CV format A4 ATS-friendly secara langsung dalam Bahasa Indonesia maupun Bahasa Inggris.
+  * Tombol **Unduh PDF** otomatis menyesuaikan bahasa aktif ([`CV_NETY_SULISTYORINI_Widatra_ID.pdf`](assets/cv/CV_NETY_SULISTYORINI_Widatra_ID.pdf) atau [`CV_NETY_SULISTYORINI_EN.pdf`](assets/cv/CV_NETY_SULISTYORINI_EN.pdf)).
+  * Tombol **Cetak / Print** dengan stylesheet `@media print` rapi berukuran A4.
+* **Sorotan Proyek & Modal Spesifikasi:** **Evento**, **Simulasi Audit TI Bank BCA (COBIT 2019)**, **ReWorth**, **Sistem Informasi Lab Teknologi Data**, dan **K3-PowerGrid**.
+* **Galeri Bento Organisasi & Kepemimpinan:** Tata letak grid responsif tanpa caption bertumpuk, dilengkapi **Lightbox** layar penuh saat foto diklik.
+* **Formulir Kontak Anti-Spam:** Validasi input *real-time*, verifikasi matematika, dan pengiriman draf pesan langsung ke Gmail.
+
+---
+
+## Struktur Direktori
 
 ```text
-portofolio-nety/
-│
-├── index.html        # Struktur HTML5 semantik, konfigurasi Tailwind & CDN GSAP
-├── style.css         # Variabel warna, garis tepi bercahaya & efek glassmorphism
-├── script.js         # Timeline GSAP, parallax, kursor, sorotan & modal
-└── README.md         # Dokumentasi & panduan penggunaan
+zeyriellz.github.io/
+├── index.html                                  # Halaman portofolio utama
+├── style.css                                   # Sistem variabel palet warna & animasi
+├── script.js                                   # Logika tema, terjemahan ID/EN, filter, modal, lightbox & form
+├── cv/
+│   └── index.html                              # Halaman preview CV interaktif (ID/EN), unduh PDF & cetak A4
+├── assets/
+│   ├── logo-n.png                              # Logo monogram N transparan
+│   ├── profile-nety.jpg                        # Foto potret kartu profil
+│   ├── cv/
+│   │   ├── CV_NETY_SULISTYORINI_Widatra_ID.pdf # File CV PDF Bahasa Indonesia
+│   │   └── CV_NETY_SULISTYORINI_EN.pdf         # File CV PDF Bahasa Inggris
+│   └── photo/                                  # Koleksi foto organisasi & kepemimpinan
+├── CNAME                                       # Konfigurasi custom domain (nesslty.my.id)
+└── README.md                                   # Dokumentasi proyek & panduan palet warna
+```

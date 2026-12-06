@@ -1,100 +1,114 @@
 /* ==========================================================================
-   Nety Sulistyorini Portfolio - Blueberry Palette Design System
+   Nety Sulistyorini Portfolio - Sunset Coral & Sky Breeze Design System
+   Strict 5-Swatch Palette:
+   1. SUNSET CORAL : #FF6F61  - Primary Warm CTA, Focus Borders, Scroll Bar
+   2. CORAL BLUSH  : #FF9A8B  - Hover States, Secondary Warm Accents
+   3. PEACH CREAM  : #FFC3A0  - Warm Tints, Award/Audit Highlights, Progress Ends
+   4. SKY BLUE     : #A1C4FD  - Cool Borders, Active Nav, Secondary Accents
+   5. ICE MIST     : #C2E9FB  - Soft Surface, Tags, Code Containers, Canvas Tint
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
-   1. CSS Variables - Light Mode (Default)
+   1. CSS Variables - Light Mode (Default, High Contrast WCAG AA/AAA)
    -------------------------------------------------------------------------- */
 :root {
-  --swatch-blueberry-skin: #2F3A55;
-  --swatch-berry-bloom:    #5C6B8A;
-  --swatch-stem-grey:      #6E6F73;
-  --swatch-yogurt-tint:    #E7E2DE;
-  --swatch-plate-white:    #F5F6F3;
+  /* Core 5 Swatches */
+  --swatch-coral:          #FF6F61;
+  --swatch-coral-blush:    #FF9A8B;
+  --swatch-peach:          #FFC3A0;
+  --swatch-sky:            #A1C4FD;
+  --swatch-ice:            #C2E9FB;
 
-  --bg-page:              #F5F6F3;
-  --bg-card:              #FFFFFF;
-  --bg-card-subtle:       #FAF9F7;
-  --bg-surface:           #E7E2DE;
-  --bg-surface-soft:      rgba(231, 226, 222, 0.45);
-  --bg-nav:               rgba(245, 246, 243, 0.94);
-  --bg-modal:             #FFFFFF;
-  --bg-input:             #FFFFFF;
+  /* High-Contrast Ink & Surface Tokens (Never blend with background) */
+  --bg-page:               #F4FAFE; /* Soft Ice-tinted Off-White Canvas */
+  --bg-card:               #FFFFFF; /* Crisp Pure White Cards */
+  --bg-card-subtle:        rgba(194, 233, 251, 0.24); /* Subtle Ice Header */
+  --bg-surface:            #E8F4FD; /* Soft Ice Tint for Chips & Containers */
+  --bg-surface-warm:       #FFF0E6; /* Soft Peach Tint */
+  --bg-surface-soft:       rgba(194, 233, 251, 0.42);
+  --bg-nav:                rgba(244, 250, 254, 0.94);
+  --bg-modal:              #FFFFFF;
+  --bg-input:              #FFFFFF;
 
-  --border-card:          #E5E7EB;
-  --border-subtle:        #E7E2DE;
-  --border-input:         #D1D5DB;
+  --border-card:           #D6E9FA; /* Clean Sky-tinted Border */
+  --border-subtle:         #D9ECFC;
+  --border-input:          #B8D4F5;
 
-  --text-main:            #2F3A55;
-  --text-secondary:       #6E6F73;
-  --text-muted:           #8C8D91;
+  --text-main:             #1E293B; /* Deep Slate Ink (12.8:1 on White) */
+  --text-secondary:        #475569; /* Readable Charcoal Grey (7.1:1 on White) */
+  --text-muted:            #64748B;
+  --text-on-accent:        #1E293B; /* Crisp Dark Ink on Coral/Peach/Sky */
 
-  --accent-berry:         #5C6B8A;
-  --accent-berry-hover:   #485570;
-  --accent-berry-active:  #3B465E;
-  --accent-berry-light:   rgba(92, 107, 138, 0.09);
-  --accent-berry-border:  rgba(92, 107, 138, 0.28);
+  /* Semantic Accents (Readable variants on Light Canvas + Exact Swatches for Fills) */
+  --accent-berry:          #C93B2F; /* Deepened Coral for small text contrast (5.4:1) */
+  --accent-berry-hover:    #FF9A8B; /* Coral Blush Button Hover */
+  --accent-berry-active:   #FF6F61; /* Sunset Coral Active Fill */
+  --accent-berry-light:    rgba(255, 195, 160, 0.28); /* Peach Cream Soft Fill */
+  --accent-berry-border:   rgba(255, 111, 97, 0.42);
 
-  --accent-yogurt:        #E7E2DE;
-  --accent-yogurt-border: #D8D2CD;
+  --accent-sky-text:       #1D5FA7; /* Deepened Sky for small cool text contrast */
+  --accent-sky-light:      rgba(194, 233, 251, 0.48);
+  --accent-sky-border:     rgba(161, 196, 253, 0.75);
 
-  --card-shadow:          0 1px 3px 0 rgba(47, 58, 85, 0.04), 0 6px 16px -2px rgba(47, 58, 85, 0.06);
-  --card-shadow-hover:    0 12px 28px -4px rgba(47, 58, 85, 0.12), 0 4px 10px -2px rgba(47, 58, 85, 0.06);
+  --badge-bg:              #E8F4FD;
+  --badge-text:            #1E293B;
 
-  --code-bg:              #E7E2DE;
-  --code-text:            #2F3A55;
+  --card-shadow:           0 2px 6px -1px rgba(30, 41, 59, 0.05), 0 8px 20px -4px rgba(161, 196, 253, 0.22);
+  --card-shadow-hover:     0 14px 30px -6px rgba(30, 41, 59, 0.10), 0 6px 16px -2px rgba(255, 111, 97, 0.16);
+
+  --code-bg:               #ECF6FE; /* Soft Ice Tint Code Box */
+  --code-text:             #1E293B;
 }
 
 /* --------------------------------------------------------------------------
-   2. CSS Variables - Dark Mode
+   2. CSS Variables - Dark Mode (High-Contrast Slate + Luminous Palette)
    -------------------------------------------------------------------------- */
 [data-theme="dark"] {
-  --bg-page:              #1A202C;
-  --bg-card:              #2D3748;
-  --bg-card-subtle:       #242C3C;
-  --bg-surface:           #242C3C;
-  --bg-surface-soft:      rgba(45, 55, 72, 0.65);
-  --bg-nav:               rgba(26, 32, 44, 0.94);
-  --bg-modal:             #2D3748;
-  --bg-input:             #1F2733;
+  --bg-page:               #0F172A; /* Deep Midnight Slate */
+  --bg-card:               #1E293B; /* Slate Card Elevation */
+  --bg-card-subtle:        #243247;
+  --bg-surface:            #263449;
+  --bg-surface-warm:       rgba(255, 154, 139, 0.14);
+  --bg-surface-soft:       rgba(161, 196, 253, 0.16);
+  --bg-nav:                rgba(15, 23, 42, 0.94);
+  --bg-modal:              #1E293B;
+  --bg-input:              #162032;
 
-  --border-card:          #3D4A60;
-  --border-subtle:        #374151;
-  --border-input:         #4B5563;
+  --border-card:           #334155;
+  --border-subtle:         #334155;
+  --border-input:          #475569;
 
-  --text-main:            #F5F6F3;
-  --text-secondary:       #A0AEC0;
-  --text-muted:           #718096;
+  --text-main:             #F8FAFC; /* Crisp White-Slate */
+  --text-secondary:        #CBD5E1; /* High-Contrast Light Slate */
+  --text-muted:            #94A3B8;
+  --text-on-accent:        #0F172A; /* Deep Dark Ink on Pastel/Coral Buttons */
 
-  --accent-berry:         #5C6B8A;
-  --accent-berry-hover:   #7182A4;
-  --accent-berry-active:  #8294B8;
-  --accent-berry-light:   rgba(92, 107, 138, 0.22);
-  --accent-berry-border:  rgba(92, 107, 138, 0.45);
+  --accent-berry:          #FF9A8B; /* Luminous Coral Blush on Dark Slate */
+  --accent-berry-hover:    #FFC3A0; /* Peach Cream Hover */
+  --accent-berry-active:   #FF6F61;
+  --accent-berry-light:    rgba(255, 111, 97, 0.16);
+  --accent-berry-border:   rgba(255, 154, 139, 0.42);
 
-  --accent-yogurt:        #E7E2DE;
-  --accent-yogurt-border: #4B5563;
+  --accent-sky-text:       #A1C4FD;
+  --accent-sky-light:      rgba(161, 196, 253, 0.15);
+  --accent-sky-border:     rgba(161, 196, 253, 0.4);
 
-  --card-shadow:          0 4px 20px -2px rgba(0, 0, 0, 0.35);
-  --card-shadow-hover:    0 14px 32px -4px rgba(0, 0, 0, 0.55);
+  --badge-bg:              #263449;
+  --badge-text:            #F8FAFC;
 
-  --code-bg:              #1F2733;
-  --code-text:            #F5F6F3;
+  --card-shadow:           0 4px 20px -2px rgba(0, 0, 0, 0.4);
+  --card-shadow-hover:     0 14px 32px -4px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(161, 196, 253, 0.3);
+
+  --code-bg:               #162032;
+  --code-text:             #F8FAFC;
 }
 
 /* --------------------------------------------------------------------------
    3. Global Reset & Typography
    -------------------------------------------------------------------------- */
-* {
-  box-sizing: border-box;
-}
-
 html {
   scroll-behavior: smooth;
-  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-  background-color: var(--bg-page);
-  color: var(--text-main);
-  transition: background-color 0.3s ease, color 0.3s ease;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
 body {
@@ -109,8 +123,8 @@ body {
 }
 
 ::selection {
-  background-color: var(--accent-berry);
-  color: #FFFFFF;
+  background-color: var(--swatch-coral);
+  color: #1E293B;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -125,18 +139,24 @@ p, span, li, label {
 .text-main { color: var(--text-main) !important; }
 .text-secondary { color: var(--text-secondary) !important; }
 .text-berry { color: var(--accent-berry) !important; }
-.text-yogurt { color: var(--accent-yogurt) !important; }
 
-/* High-End Clean Hero Title */
+/* Crisp High-Contrast Hero Title */
 .hero-name-gradient {
-  background: linear-gradient(135deg, var(--text-main) 0%, var(--accent-berry) 100%);
+  background: linear-gradient(135deg, #1E293B 15%, #C93B2F 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
   display: inline-block;
 }
 
-/* Section Subheading Tag Pill */
+[data-theme="dark"] .hero-name-gradient {
+  background: linear-gradient(135deg, #C2E9FB 0%, #FFC3A0 55%, #FF9A8B 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Section Subheading Tag Pill (Ice Mist + Sky Blue Border) */
 .section-tag {
   display: inline-flex;
   align-items: center;
@@ -147,16 +167,16 @@ p, span, li, label {
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--text-main);
-  padding: 0.35rem 0.85rem;
+  padding: 0.35rem 0.9rem;
   border-radius: 9999px;
-  background: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
+  background: var(--accent-sky-light);
+  border: 1px solid var(--accent-sky-border);
 }
 
 [data-theme="dark"] .section-tag {
-  background: var(--accent-berry-light);
-  border-color: var(--accent-berry-border);
-  color: var(--accent-berry);
+  background: var(--accent-sky-light);
+  border-color: var(--accent-sky-border);
+  color: var(--swatch-ice);
 }
 
 /* --------------------------------------------------------------------------
@@ -169,8 +189,8 @@ p, span, li, label {
   border: 1px solid var(--border-card);
   border-radius: 1.25rem;
   box-shadow: var(--card-shadow);
-  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), 
-              box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1), 
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1),
               border-color 0.35s ease,
               background-color 0.3s ease;
   position: relative;
@@ -180,11 +200,10 @@ p, span, li, label {
 .glass-card:hover,
 .card-flat:hover {
   transform: translateY(-4px);
-  border-color: var(--accent-berry);
+  border-color: var(--swatch-coral);
   box-shadow: var(--card-shadow-hover);
 }
 
-/* Terminal Profile Card */
 .terminal-card {
   background-color: var(--bg-card);
   border: 1px solid var(--border-card);
@@ -196,7 +215,7 @@ p, span, li, label {
 .terminal-card:hover {
   transform: translateY(-4px);
   box-shadow: var(--card-shadow-hover);
-  border-color: var(--accent-berry);
+  border-color: var(--swatch-sky);
 }
 
 .terminal-code-box {
@@ -208,7 +227,7 @@ p, span, li, label {
 }
 
 /* --------------------------------------------------------------------------
-   5. Buttons & Controls (FIXED CONTRAST COLORS)
+   5. Buttons & Controls (Coral Gradient Fill + Dark Slate Ink = High Contrast)
    -------------------------------------------------------------------------- */
 .btn-connect-neon,
 .btn-primary-berry {
@@ -216,14 +235,14 @@ p, span, li, label {
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  background-color: var(--swatch-blueberry-skin); /* #2F3A55 - Gelap agar teks putih terlihat */
-  color: #FFFFFF !important;
-  font-weight: 700;
+  background: linear-gradient(135deg, var(--swatch-coral) 0%, var(--swatch-coral-blush) 100%);
+  color: var(--text-on-accent) !important;
+  font-weight: 800;
   font-size: 0.875rem;
   padding: 0.75rem 1.35rem;
   border-radius: 0.875rem;
-  border: 1px solid var(--swatch-blueberry-skin);
-  box-shadow: 0 2px 6px -1px rgba(47, 58, 85, 0.35);
+  border: 1px solid var(--swatch-coral);
+  box-shadow: 0 4px 12px -2px rgba(255, 111, 97, 0.35);
   cursor: pointer;
   transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
   text-decoration: none;
@@ -231,12 +250,17 @@ p, span, li, label {
   flex-shrink: 0;
 }
 
+.btn-connect-neon *,
+.btn-primary-berry * {
+  color: var(--text-on-accent) !important;
+}
+
 .btn-connect-neon:hover,
 .btn-primary-berry:hover {
-  background-color: var(--accent-berry-hover); /* Sedikit lebih terang saat di-hover */
-  border-color: var(--accent-berry-hover);
+  background: linear-gradient(135deg, var(--swatch-coral-blush) 0%, var(--swatch-peach) 100%);
+  border-color: var(--swatch-coral-blush);
   transform: translateY(-2px);
-  box-shadow: 0 6px 16px -2px rgba(47, 58, 85, 0.45);
+  box-shadow: 0 8px 18px -3px rgba(255, 111, 97, 0.42);
 }
 
 .btn-connect-neon:active,
@@ -267,13 +291,13 @@ p, span, li, label {
 
 .btn-secondary-glow:hover,
 .btn-outline-berry:hover {
-  border-color: var(--accent-berry);
-  color: var(--accent-berry) !important;
+  border-color: var(--swatch-coral);
+  background-color: var(--bg-surface-warm);
+  color: var(--text-main) !important;
   transform: translateY(-2px);
   box-shadow: var(--card-shadow-hover);
 }
 
-/* Header & Switcher Controls */
 .toggle-control-btn {
   display: inline-flex;
   align-items: center;
@@ -297,9 +321,8 @@ p, span, li, label {
 }
 
 .toggle-control-btn:hover {
-  border-color: var(--accent-berry);
-  color: var(--accent-berry);
-  background-color: var(--bg-surface-soft);
+  border-color: var(--swatch-sky);
+  background-color: var(--bg-surface);
 }
 
 .toggle-icon-btn {
@@ -319,7 +342,7 @@ p, span, li, label {
 }
 
 #navbar.scrolled .nav-main-bar {
-  box-shadow: 0 4px 20px -2px rgba(47, 58, 85, 0.08);
+  box-shadow: 0 6px 24px -4px rgba(30, 41, 59, 0.08);
 }
 
 .nav-link {
@@ -343,22 +366,27 @@ p, span, li, label {
 
 .nav-link:hover {
   color: var(--text-main);
-  background-color: var(--accent-berry-light);
+  background-color: var(--accent-sky-light);
 }
 
 .nav-link.active {
-  color: var(--accent-berry) !important;
-  background-color: var(--accent-berry-light) !important;
+  color: var(--text-main) !important;
+  background-color: var(--swatch-ice) !important;
   font-weight: 700;
+}
+
+[data-theme="dark"] .nav-link.active {
+  color: #0F172A !important;
+  background-color: var(--swatch-sky) !important;
 }
 
 #scroll-progress-bar {
   position: absolute;
   bottom: 0;
   left: 0;
-  height: 2px;
+  height: 2.5px;
   width: 0%;
-  background-color: var(--accent-berry);
+  background: linear-gradient(90deg, var(--swatch-coral) 0%, var(--swatch-peach) 50%, var(--swatch-sky) 100%);
   transition: width 0.08s linear;
   z-index: 50;
 }
@@ -370,7 +398,7 @@ p, span, li, label {
 .reveal-up {
   opacity: 0;
   transform: translateY(24px) scale(0.95);
-  transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), 
+  transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
               transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
   will-change: opacity, transform;
 }
@@ -383,13 +411,13 @@ p, span, li, label {
 }
 
 /* --------------------------------------------------------------------------
-   8. Pillar 01 Icon & Architecture Focus Cards
+   8. Pillar Icon & Architecture Focus Cards
    -------------------------------------------------------------------------- */
 .pillar-icon-box {
   width: 3.5rem;
   height: 3.5rem;
   border-radius: 1rem;
-  background-color: var(--accent-berry-light);
+  background: linear-gradient(135deg, rgba(255, 195, 160, 0.35) 0%, rgba(194, 233, 251, 0.45) 100%);
   border: 1px solid var(--accent-berry-border);
   display: flex;
   align-items: center;
@@ -411,19 +439,19 @@ p, span, li, label {
   background-color: var(--bg-surface);
   border-radius: 9999px;
   overflow: hidden;
-  height: 0.5rem;
+  height: 0.55rem;
   position: relative;
 }
 
 .skill-bar-fill {
-  background-color: var(--accent-berry);
+  background: linear-gradient(90deg, var(--swatch-coral) 0%, var(--swatch-coral-blush) 55%, var(--swatch-peach) 100%);
   height: 100%;
   border-radius: 9999px;
   transition: width 1.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 /* --------------------------------------------------------------------------
-  10. Project Filters & Tech Tags
+   10. Project Filters & Tech Tags
    -------------------------------------------------------------------------- */
 .project-filter-btn {
   padding: 0.5rem 1rem;
@@ -435,18 +463,21 @@ p, span, li, label {
   color: var(--text-secondary);
   transition: all 0.2s ease;
   cursor: pointer;
+  white-space: nowrap;
 }
 
 .project-filter-btn:hover {
   color: var(--text-main);
-  border-color: var(--accent-berry);
+  border-color: var(--swatch-sky);
+  background-color: var(--bg-surface);
 }
 
 .project-filter-btn.active {
-  background-color: var(--swatch-blueberry-skin);
-  color: #FFFFFF !important;
-  border-color: var(--swatch-blueberry-skin);
-  box-shadow: 0 2px 8px -1px rgba(47, 58, 85, 0.35);
+  background: linear-gradient(135deg, var(--swatch-coral) 0%, var(--swatch-coral-blush) 100%);
+  color: var(--text-on-accent) !important;
+  border-color: var(--swatch-coral);
+  font-weight: 800;
+  box-shadow: 0 3px 10px -2px rgba(255, 111, 97, 0.35);
 }
 
 .tech-tag {
@@ -470,7 +501,7 @@ p, span, li, label {
 }
 
 /* --------------------------------------------------------------------------
-  11. Forms & Anti-Spam UX
+   11. Forms & Anti-Spam UX
    -------------------------------------------------------------------------- */
 .form-input {
   width: 100%;
@@ -485,7 +516,7 @@ p, span, li, label {
 }
 
 .form-input:focus {
-  border-color: var(--accent-berry);
+  border-color: var(--swatch-coral);
   box-shadow: 0 0 0 3px var(--accent-berry-light);
 }
 
@@ -504,8 +535,8 @@ p, span, li, label {
 }
 
 .input-invalid {
-  border-color: #EF4444 !important;
-  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.15) !important;
+  border-color: #FF6F61 !important;
+  box-shadow: 0 0 0 3px rgba(255, 111, 97, 0.2) !important;
 }
 
 .input-valid {
@@ -524,7 +555,7 @@ p, span, li, label {
 }
 
 /* --------------------------------------------------------------------------
-  12. Footer
+   12. Footer
    -------------------------------------------------------------------------- */
 #site-footer {
   background-color: var(--bg-card);
@@ -534,10 +565,10 @@ p, span, li, label {
 }
 
 /* --------------------------------------------------------------------------
-  13. Modal, Toast & Scrollbar
+   13. Modal, Toast & Scrollbar
    -------------------------------------------------------------------------- */
 #project-modal {
-  background-color: rgba(26, 32, 44, 0.7);
+  background-color: rgba(15, 23, 42, 0.72);
   -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
 }
@@ -551,7 +582,7 @@ p, span, li, label {
 
 #toast .glass-card {
   background-color: var(--bg-card);
-  border: 1px solid var(--accent-berry);
+  border: 1px solid var(--swatch-coral);
   box-shadow: var(--card-shadow-hover);
   color: var(--text-main);
 }
@@ -565,16 +596,10 @@ p, span, li, label {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #CBD5E1;
-  border-radius: 9999px;
-  border: 2px solid var(--bg-page);
-}
-
-[data-theme="dark"] ::-webkit-scrollbar-thumb {
-  background: #4B5563;
-  border-color: #1A202C;
+  background: var(--swatch-sky);
+  border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--accent-berry);
+  background: var(--swatch-coral);
 }

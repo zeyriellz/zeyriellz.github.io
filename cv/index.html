@@ -30,25 +30,25 @@
 
   <style>
     :root {
-      --bg-page: #F5F6F3;
-      --bg-nav: rgba(245, 246, 243, 0.94);
+      --bg-page: #F4FAFE;
+      --bg-nav: rgba(244, 250, 254, 0.94);
       --bg-card: #FFFFFF;
-      --bg-surface: #E7E2DE;
-      --text-main: #2F3A55;
-      --text-secondary: #6E6F73;
-      --accent-berry: #5C6B8A;
-      --border-subtle: #E5E7EB;
+      --bg-surface: #E8F4FD;
+      --text-main: #1E293B;
+      --text-secondary: #475569;
+      --accent-berry: #C93B2F;
+      --border-subtle: #D9ECFC;
     }
 
     [data-theme="dark"] {
-      --bg-page: #1A202C;
-      --bg-nav: rgba(26, 32, 44, 0.94);
-      --bg-card: #2D3748;
-      --bg-surface: #242C3C;
-      --text-main: #F5F6F3;
+      --bg-page: #0F172A;
+      --bg-nav: rgba(15, 23, 42, 0.94);
+      --bg-card: #1E293B;
+      --bg-surface: #263449;
+      --text-main: #F8FAFC;
       --text-secondary: #CBD5E1;
-      --accent-berry: #7182A4;
-      --border-subtle: #3D4A60;
+      --accent-berry: #FF9A8B;
+      --border-subtle: #334155;
     }
 
     body {
@@ -61,9 +61,9 @@
     /* A4 ATS Paper Container */
     .cv-sheet {
       background-color: #FFFFFF;
-      color: #1F2937;
-      border: 1px solid #E5E7EB;
-      box-shadow: 0 12px 36px -6px rgba(47, 58, 85, 0.14);
+      color: #1E293B;
+      border: 1px solid #D9ECFC;
+      box-shadow: 0 12px 36px -6px rgba(30, 41, 59, 0.12);
       max-width: 210mm;
       margin: 0 auto;
       padding: 16mm 18mm;
@@ -73,21 +73,21 @@
 
     [data-theme="dark"] .cv-sheet {
       box-shadow: 0 16px 42px -6px rgba(0, 0, 0, 0.55);
-      border-color: #3D4A60;
+      border-color: #334155;
     }
 
     .cv-header {
       text-align: center;
       padding-bottom: 12px;
       margin-bottom: 14px;
-      border-bottom: 1.5px solid #D1D5DB;
+      border-bottom: 1.5px solid #A1C4FD;
     }
 
     .cv-name {
       font-size: 22px;
       font-weight: 800;
       letter-spacing: 0.02em;
-      color: #2F3A55;
+      color: #1E293B;
       margin: 0;
     }
 
@@ -95,7 +95,7 @@
       font-family: 'JetBrains Mono', monospace;
       font-size: 11px;
       font-weight: 600;
-      color: #5C6B8A;
+      color: #C93B2F;
       margin-top: 3px;
     }
 
@@ -121,8 +121,8 @@
     }
 
     .cv-section-title {
-      color: #2F3A55;
-      border-bottom: 1.5px solid #2F3A55;
+      color: #1E293B;
+      border-bottom: 1.5px solid #FF6F61;
       padding-bottom: 3px;
       margin-bottom: 8px;
       font-size: 12px;
@@ -161,7 +161,7 @@
     .cv-item-org {
       font-size: 12px;
       font-weight: 600;
-      color: #5C6B8A;
+      color: #C93B2F;
       margin: 1px 0 3px 0;
     }
 
@@ -184,12 +184,12 @@
     }
 
     .cv-link {
-      color: #2F3A55;
+      color: #1E293B;
       text-decoration: underline;
       text-underline-offset: 2px;
     }
     .cv-link:hover {
-      color: #5C6B8A;
+      color: #C93B2F;
     }
 
     .toolbar-btn {
@@ -318,7 +318,7 @@
       <div class="flex flex-wrap items-center gap-2">
         <!-- Language Switcher (Default: ID) -->
         <button id="cv-lang-btn" type="button" class="toolbar-btn h-9 px-3 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-card)] text-xs font-mono font-semibold text-[var(--text-main)] hover:border-[var(--accent-berry)] cursor-pointer" title="Ganti Bahasa CV (ID / EN)">
-          <span id="badge-id" class="font-bold text-[#5C6B8A]">ID</span>
+          <span id="badge-id" class="font-bold text-[var(--accent-berry)]">ID</span>
           <span class="opacity-30">|</span>
           <span id="badge-en" class="opacity-60">EN</span>
         </button>
@@ -329,14 +329,14 @@
         </button>
 
         <!-- Direct PDF Download matching selected language -->
-        <a id="cv-download-btn" href="../assets/cv/CV_NETY_SULISTYORINI_Widatra_ID.pdf" download="CV_Nety_Sulistyorini_ID.pdf" class="toolbar-btn h-9 px-4 rounded-xl bg-[#2F3A55] hover:bg-[#485570] text-white text-xs font-bold shadow-sm">
+        <a id="cv-download-btn" href="../assets/cv/CV_NETY_SULISTYORINI_Widatra_ID.pdf" download="CV_Nety_Sulistyorini_ID.pdf" class="toolbar-btn h-9 px-4 rounded-xl bg-gradient-to-r from-[#FF6F61] to-[#FF9A8B] hover:from-[#FF9A8B] hover:to-[#FFC3A0] text-[#1E293B] text-xs font-extrabold shadow-sm border border-[#FF6F61]">
           <i class="fa-solid fa-download"></i>
           <span id="ui-download">Unduh PDF (ID)</span>
         </a>
 
         <!-- Print Button -->
         <button id="cv-print-btn" type="button" class="toolbar-btn h-9 px-3.5 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-card)] text-[var(--text-main)] hover:border-[var(--accent-berry)] text-xs font-semibold cursor-pointer">
-          <i class="fa-solid fa-print text-[#5C6B8A]"></i>
+          <i class="fa-solid fa-print text-[var(--accent-berry)]"></i>
           <span id="ui-print">Cetak</span>
         </button>
       </div>
@@ -347,10 +347,10 @@
   <div class="no-print max-w-5xl mx-auto px-4 sm:px-6 pt-5">
     <div class="rounded-xl px-4 py-2.5 text-xs flex flex-wrap items-center justify-between gap-2 border border-[var(--border-subtle)] bg-[var(--bg-card)] text-[var(--text-secondary)]">
       <div class="flex items-center gap-2">
-        <i class="fa-solid fa-circle-info text-[#5C6B8A]"></i>
+        <i class="fa-solid fa-circle-info text-[var(--accent-berry)]"></i>
         <span id="ui-hint">Pilih bahasa (ID / EN), lalu klik "Unduh PDF" untuk mengunduh file PDF sesuai bahasa pilihan atau klik "Cetak" (gunakan Margin: Default).</span>
       </div>
-      <span class="font-mono text-[11px] font-semibold text-[#5C6B8A]" id="ui-lang-status">Bahasa: Indonesia</span>
+      <span class="font-mono text-[11px] font-semibold text-[var(--accent-berry)]" id="ui-lang-status">Bahasa: Indonesia</span>
     </div>
   </div>
 
@@ -720,14 +720,14 @@
         const badgeId = document.getElementById('badge-id');
         const badgeEn = document.getElementById('badge-en');
         if (lang === 'en') {
-          badgeEn.classList.add('font-bold', 'text-[#5C6B8A]');
+          badgeEn.classList.add('font-bold', 'text-[var(--accent-berry)]');
           badgeEn.classList.remove('opacity-60');
-          badgeId.classList.remove('font-bold', 'text-[#5C6B8A]');
+          badgeId.classList.remove('font-bold', 'text-[var(--accent-berry)]');
           badgeId.classList.add('opacity-60');
         } else {
-          badgeId.classList.add('font-bold', 'text-[#5C6B8A]');
+          badgeId.classList.add('font-bold', 'text-[var(--accent-berry)]');
           badgeId.classList.remove('opacity-60');
-          badgeEn.classList.remove('font-bold', 'text-[#5C6B8A]');
+          badgeEn.classList.remove('font-bold', 'text-[var(--accent-berry)]');
           badgeEn.classList.add('opacity-60');
         }
 
