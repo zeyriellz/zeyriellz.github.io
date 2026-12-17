@@ -578,6 +578,8 @@ p, span, li, label {
   border: 1px solid var(--border-card);
   box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
   color: var(--text-main);
+  max-height: 85vh;
+  overflow-y: auto;
 }
 
 #toast .glass-card {

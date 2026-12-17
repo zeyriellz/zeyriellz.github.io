@@ -1367,7 +1367,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const hasGithub = !!(data.githubUrl);
 
     modalContent.innerHTML = `
-      <div class="space-y-5 text-left">
+      <div class="space-y-4 text-left">
         <div>
           <span class="inline-block px-3 py-1 rounded-full text-xs font-mono font-bold border border-[var(--accent-berry-border)] bg-[var(--accent-berry-light)] text-[var(--accent-berry)] mb-2">
             ${data.badge}
@@ -1426,6 +1426,7 @@ document.addEventListener('DOMContentLoaded', () => {
       </div>
     `;
 
+    modalBox.scrollTop = 0;
     modal.classList.remove('hidden');
     setTimeout(() => {
       modal.classList.remove('opacity-0');
