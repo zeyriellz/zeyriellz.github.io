@@ -72,7 +72,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hero_tag_auditor: 'IT Auditor',
       hero_tag_sa: 'System Analyst',
       hero_tag_da: 'Data Analyst',
-      hero_bio: 'A <strong>5th-semester student</strong> at <strong>State Polytechnic of Malang</strong> (D-IV Information Systems Business, GPA 3.76). Experienced as <strong>Head Coordinator of Mentors</strong> across 3 study programs and <strong>Semifinalist in 18th KATULISTIWA National Business Plan Competition</strong>. Interested in Business Intelligence, Data Warehouse, Data Mining, Statistics, Systems Analysis &amp; Design, ERP, Supply Chain Management, IT Audit (COBIT 2019), and OHS (K3) fundamentals.',
+      hero_bio: 'A <strong>5th-semester student</strong> at <strong>State Polytechnic of Malang</strong> (D-IV Information Systems Business, GPA 3.76). Experienced as <strong>Head Coordinator of Mentors</strong> across 3 study programs and <strong>Semifinalist in 18th KATULISTIWA National Business Plan Competition</strong>. Interested in Business Intelligence, Data Warehouse, Data Mining, Statistics, Systems Analysis &amp; Design, ERP, Supply Chain Management, IT Audit (COBIT 2019), 3D Modelling, and OHS (K3) fundamentals.',
       hero_stat_gpa: 'Cumulative GPA',
       hero_stat_projects: 'Core Projects',
       hero_stat_audit: 'IT Audit Focus',
@@ -89,6 +89,7 @@ document.addEventListener('DOMContentLoaded', () => {
       profile_badge_process: 'Process Modeling',
       profile_badge_db: 'Database Design',
       profile_badge_audit: 'IT Audit',
+      profile_badge_3d: '3D Modelling',
       profile_json_status_key: '"academicStatus":',
       profile_json_inst_key: '"institution":',
       profile_json_track_key: '"primaryTrack":',
@@ -191,6 +192,12 @@ document.addEventListener('DOMContentLoaded', () => {
       proj5_desc: 'Compiled Occupational Health & Safety (K3) guidelines based on an electricity utility company case study as a final Project Based Learning deliverable, published as an interactive web portal.',
       proj5_contrib1: 'Structured OHS (K3) procedures for power utility operations',
       proj5_contrib2: 'Developed & published static web portal on GitHub',
+      proj6_badge: 'Smart Tourism Proposal',
+      proj6_title: 'NavTour',
+      proj6_sub: 'AR & GPS Smart Tourism',
+      proj6_desc: 'A Smart Tourism navigation system proposal for Malang Raya destinations (Internal Competition 2026). Integrates Markerless Augmented Reality (AR) and GPS with VIO, APR, and Semantic Segmentation for accurate real-time exploration.',
+      proj6_contrib1: 'Designed AR/GPS system architecture (HCTA, VIO & Drift Correction)',
+      proj6_contrib2: 'Crafted mobile UI/UX & stakeholder ecosystem roadmap',
 
       // Education
       edu_tag: 'ACADEMIC FOUNDATION',
@@ -357,7 +364,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hero_tag_auditor: 'Auditor TI',
       hero_tag_sa: 'Analis Sistem',
       hero_tag_da: 'Analis Data',
-      hero_bio: 'Mahasiswa <strong>Semester 5</strong> di <strong>Politeknik Negeri Malang</strong> (D-IV Sistem Informasi Bisnis, IPK 3.76). Berpengalaman sebagai <strong>Koordinator Utama Pendamping</strong> lintas 3 program studi dan <strong>Semifinalis Lomba Rencana Bisnis Nasional KATULISTIWA ke-18</strong>. Berminat pada Business Intelligence, Data Warehouse, Data Mining, Statistika, Analisis & Perancangan Sistem, ERP, Manajemen Rantai Pasok, Audit TI (COBIT 2019), serta dasar K3.',
+      hero_bio: 'Mahasiswa <strong>Semester 5</strong> di <strong>Politeknik Negeri Malang</strong> (D-IV Sistem Informasi Bisnis, IPK 3.76). Berpengalaman sebagai <strong>Koordinator Utama Pendamping</strong> lintas 3 program studi dan <strong>Semifinalis Lomba Rencana Bisnis Nasional KATULISTIWA ke-18</strong>. Berminat pada Business Intelligence, Data Warehouse, Data Mining, Statistika, Analisis & Perancangan Sistem, ERP, Manajemen Rantai Pasok, Audit TI (COBIT 2019), 3D Modelling, serta dasar K3.',
       hero_stat_gpa: 'IPK Kumulatif',
       hero_stat_projects: 'Proyek Utama',
       hero_stat_audit: 'Fokus Audit TI',
@@ -374,6 +381,7 @@ document.addEventListener('DOMContentLoaded', () => {
       profile_badge_process: 'Pemodelan Proses',
       profile_badge_db: 'Desain Database',
       profile_badge_audit: 'Audit TI',
+      profile_badge_3d: '3D Modelling',
       profile_json_status_key: '"statusAkademik":',
       profile_json_inst_key: '"institusi":',
       profile_json_track_key: '"jalurUtama":',
@@ -476,6 +484,12 @@ document.addEventListener('DOMContentLoaded', () => {
       proj5_desc: 'Menyusun materi Keselamatan dan Kesehatan Kerja (K3) berbasis studi kasus perusahaan listrik sebagai proyek akhir mata kuliah wajib K3 yang dipublikasikan dalam bentuk situs web interaktif.',
       proj5_contrib1: 'Menyusun prosedur K3 untuk studi kasus operasional perusahaan listrik',
       proj5_contrib2: 'Mengembangkan & mempublikasikan portal web statis di GitHub',
+      proj6_badge: 'Proposal Smart Tourism',
+      proj6_title: 'NavTour',
+      proj6_sub: 'Navigasi Wisata AR & GPS',
+      proj6_desc: 'Proposal sistem navigasi pariwisata cerdas (Smart Tourism) untuk destinasi Malang Raya pada Internal Competition 2026. Memadukan Markerless Augmented Reality (AR) dan GPS dengan VIO, APR, serta Semantic Segmentation untuk eksplorasi real-time yang akurat.',
+      proj6_contrib1: 'Merancang arsitektur sistem AR/GPS (HCTA, VIO & Drift Correction)',
+      proj6_contrib2: 'Menyusun desain UI/UX mobile & peta jalan ekosistem pemangku kepentingan',
 
       // Education
       edu_tag: 'FONDASI AKADEMIK',
@@ -1296,6 +1310,44 @@ document.addEventListener('DOMContentLoaded', () => {
         ],
         stack: ['HTML5', 'CSS3', 'JavaScript', 'Standar K3'],
         githubUrl: 'https://github.com/jsofiah/K3-PowerGrid'
+      }
+    },
+    navtour: {
+      en: {
+        title: 'NavTour — AR & GPS Smart Tourism Platform',
+        badge: 'Internal Competition 2026 • Smart Tourism Proposal',
+        role: 'System Architect & UI/UX Designer (TIMSES)',
+        period: '2026 • Malang Raya, East Java',
+        problem: 'Tourists visiting Malang Raya—especially remote natural attractions or dense urban areas—often struggle with inaccurate 2D map navigation, signal interference (canopy/NLOS), and lack of real-time contextual information, increasing the risk of getting lost.',
+        solution: 'Proposed NavTour (TIMSES, JTI Polinema Internal Competition 2026): a Markerless Augmented Reality (AR) and GPS navigation platform powered by Hierarchical Coordinate Transformation Architecture (HCTA), Visual Inertial Odometry (VIO), Absolute Pose Regressor (APR), Semantic Segmentation, and probabilistic Drift Correction.',
+        features: [
+          'Markerless AR real-time path overlay anchored precisely onto physical roads and walkways',
+          'VIO + APR + Drift Correction pipeline to mitigate GPS canopy & urban canyon signal errors',
+          'Semantic Segmentation for recognizing physical objects (trails, stairs, entrances) via camera',
+          'User-friendly mobile UI/UX (Home alerts, Interactive Map, AR View, Profile stats) plus optional voice guidance & live camera translation',
+          '3D asset modelling for AR markers, virtual directional lines, and interactive destination overlays',
+          'Destination manager & MSME (UMKM) integration for real-time route updates, visitor analytics, and local product discovery'
+        ],
+        stack: ['Markerless AR', 'GPS & VIO', 'HCTA & APR', 'Semantic Segmentation', '3D Modelling', 'UI/UX Design', 'Smart Tourism'],
+        githubUrl: null
+      },
+      id: {
+        title: 'NavTour — Platform Pariwisata Cerdas Berbasis AR & GPS',
+        badge: 'Internal Competition 2026 • Proposal Smart Tourism',
+        role: 'Perancang Sistem & UI/UX (Tim TIMSES)',
+        period: '2026 • Malang Raya, Jawa Timur',
+        problem: 'Wisatawan di destinasi Malang Raya—terutama wisata alam terpencil maupun area padat—sering mengalami kendala navigasi peta 2D konvensional, gangguan sinyal GPS (kanopi hutan/NLOS), serta minimnya informasi kontekstual secara real-time sehingga berisiko tersesat.',
+        solution: 'Merancang proposal platform NavTour (Tim TIMSES, Internal Competition 2026 JTI Polinema): aplikasi navigasi berbasis integrasi Markerless Augmented Reality (AR) dan GPS yang didukung arsitektur HCTA, Visual Inertial Odometry (VIO), Absolute Pose Regressor (APR), Semantic Segmentation, serta modul Drift Correction probabilistik.',
+        features: [
+          'Overlay garis rute virtual Markerless AR secara real-time yang menempel presisi pada permukaan jalan',
+          'Integrasi VIO, APR, dan Drift Correction untuk menekan error posisi GPS di area hutan maupun urban canyon',
+          'Algoritma Semantic Segmentation untuk mengenali objek fisik (jalan, tangga, pintu masuk) langsung via kamera',
+          'Desain UI/UX ramah lintas usia (Beranda pemberitahuan, Peta interaktif, Navigasi AR, Statistik profil) dengan fitur opsional voice guidance & penerjemah kamera',
+          'Pembuatan model aset 3D untuk penanda AR, garis arah virtual, dan overlay informasi destinasi interaktif',
+          'Integrasi pengelola destinasi & UMKM lokal untuk pembaruan rute seketika, analitik pola jelajah, dan visibilitas produk'
+        ],
+        stack: ['Markerless AR', 'GPS & VIO', 'HCTA & APR', 'Semantic Segmentation', '3D Modelling', 'Desain UI/UX', 'Smart Tourism'],
+        githubUrl: null
       }
     }
   };

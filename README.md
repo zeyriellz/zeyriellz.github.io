@@ -38,7 +38,7 @@ Agar teks tetap tajam dan tidak pernah tenggelam pada latar belakang pastel maup
   * Menampilkan pratinjau CV format A4 ATS-friendly secara langsung dalam Bahasa Indonesia maupun Bahasa Inggris.
   * Tombol **Unduh PDF** otomatis menyesuaikan bahasa aktif ([`CV_NETY_SULISTYORINI_Widatra_ID.pdf`](assets/cv/CV_NETY_SULISTYORINI_Widatra_ID.pdf) atau [`CV_NETY_SULISTYORINI_EN.pdf`](assets/cv/CV_NETY_SULISTYORINI_EN.pdf)).
   * Tombol **Cetak / Print** dengan stylesheet `@media print` rapi berukuran A4.
-* **Sorotan Proyek & Modal Spesifikasi:** **Evento**, **Simulasi Audit TI Bank BCA (COBIT 2019)**, **ReWorth**, **Sistem Informasi Lab Teknologi Data**, dan **K3-PowerGrid**.
+* **Sorotan Proyek & Modal Spesifikasi:** **Evento**, **Simulasi Audit TI Bank BCA (COBIT 2019)**, **ReWorth**, **Sistem Informasi Lab Teknologi Data**, **K3-PowerGrid**, dan **NavTour (Smart Tourism AR & GPS)**.
 * **Galeri Bento Organisasi & Kepemimpinan:** Tata letak grid responsif tanpa caption bertumpuk, dilengkapi **Lightbox** layar penuh saat foto diklik.
 * **Formulir Kontak Anti-Spam:** Validasi input *real-time*, verifikasi matematika, dan pengiriman draf pesan langsung ke Gmail.
 
