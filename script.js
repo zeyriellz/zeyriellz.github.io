@@ -199,6 +199,18 @@ document.addEventListener('DOMContentLoaded', () => {
       proj6_desc: 'A Smart Tourism navigation system proposal for Malang Raya destinations (Internal Competition 2026). Integrates Markerless Augmented Reality (AR) and GPS with VIO, APR, and Semantic Segmentation for accurate real-time exploration.',
       proj6_contrib1: 'Designed AR/GPS system architecture (HCTA, VIO & Drift Correction)',
       proj6_contrib2: 'Crafted mobile UI/UX & stakeholder ecosystem roadmap',
+      proj7_badge: 'Business Intelligence',
+      proj7_title: 'TheLook E-Commerce',
+      proj7_sub: 'Data Mart & Power BI Dashboard',
+      proj7_desc: 'Final Business Intelligence course project (Semester 5). Designed a Galaxy Schema Data Mart integrating order fulfillment and monthly inventory data (700K+ rows) with Power Query ETL, DAX measures, and a 3-page interactive Power BI dashboard.',
+      proj7_contrib1: 'Modeled Star/Galaxy Schema with Accumulating & Periodic Snapshots',
+      proj7_contrib2: 'Built Power Query ETL, DAX KPIs & 3 Power BI executive dashboards',
+      proj8_badge: 'Data Warehouse & ETL',
+      proj8_title: 'E-Commerce Sales DW',
+      proj8_sub: 'Pentaho ETL & Star Schema',
+      proj8_desc: 'Collaborative Data Warehouse course project implementing an end-to-end Star Schema and Pentaho Data Integration (Kettle) ETL pipeline for e-commerce sales analytics across customer, product, and time dimensions.',
+      proj8_contrib1: 'Built Pentaho ETL (.ktr) for dim_pelanggan, dim_produk & dim_waktu',
+      proj8_contrib2: 'Engineered fact_penjualan pipeline with MergeJoin & GroupBy',
 
       // Education
       edu_tag: 'ACADEMIC FOUNDATION',
@@ -492,6 +504,18 @@ document.addEventListener('DOMContentLoaded', () => {
       proj6_desc: 'Proposal sistem navigasi pariwisata cerdas (Smart Tourism) untuk destinasi Malang Raya pada Internal Competition 2026. Memadukan Markerless Augmented Reality (AR) dan GPS dengan VIO, APR, serta Semantic Segmentation untuk eksplorasi real-time yang akurat.',
       proj6_contrib1: 'Merancang arsitektur sistem AR/GPS (HCTA, VIO & Drift Correction)',
       proj6_contrib2: 'Menyusun desain UI/UX mobile & peta jalan ekosistem pemangku kepentingan',
+      proj7_badge: 'Kecerdasan Bisnis (BI)',
+      proj7_title: 'TheLook E-Commerce',
+      proj7_sub: 'Data Mart & Dasbor Power BI',
+      proj7_desc: 'Proyek akhir mata kuliah Kecerdasan Bisnis (Semester 5). Merancang Data Mart berbasis Galaxy Schema yang mengintegrasikan data pemenuhan pesanan dan persediaan bulanan (700K+ baris) lengkap dengan ETL Power Query, measure DAX, dan 3 halaman dasbor Power BI interaktif.',
+      proj7_contrib1: 'Memodelkan Star/Galaxy Schema (Accumulating & Periodic Snapshot)',
+      proj7_contrib2: 'Membangun ETL Power Query, KPI DAX & 3 halaman dasbor Power BI',
+      proj8_badge: 'Data Warehouse & ETL',
+      proj8_title: 'DW Penjualan E-Commerce',
+      proj8_sub: 'ETL Pentaho & Star Schema',
+      proj8_desc: 'Proyek kelompok mata kuliah Data Warehouse yang mengimplementasikan Star Schema serta pipeline ETL Pentaho Data Integration (Kettle) untuk analitik penjualan e-commerce lintas dimensi pelanggan, produk, dan waktu.',
+      proj8_contrib1: 'Membangun ETL Pentaho (.ktr) untuk dim_pelanggan, dim_produk & dim_waktu',
+      proj8_contrib2: 'Merancang pipeline fact_penjualan dengan MergeJoin & GroupBy',
 
       // Education
       edu_tag: 'FONDASI AKADEMIK',
@@ -1350,6 +1374,76 @@ document.addEventListener('DOMContentLoaded', () => {
         ],
         stack: ['Markerless AR', 'GPS & VIO', 'HCTA & APR', 'Semantic Segmentation', '3D Modelling', 'Desain UI/UX', 'Smart Tourism'],
         githubUrl: null
+      }
+    },
+    thelook_bi: {
+      en: {
+        title: 'TheLook E-Commerce — Data Mart & Power BI Dashboard',
+        badge: 'Business Intelligence • Semester 5 Final Project',
+        role: 'BI Developer & Data Modeler (Individual Project)',
+        period: 'December 2026 • Malang, East Java',
+        problem: 'Order fulfillment and inventory data at TheLook E-Commerce were stored separately across raw CSV tables (order_items: 181,759 rows; inventory_items: 490,705 rows; products, users, distribution_centers), making it difficult for management to analyze cross-process questions such as the link between stock levels, fulfillment speed, and shipments.',
+        solution: 'Designed a Galaxy Schema (Fact Constellation) Data Mart in Power BI connecting two fact tables—Fact_Pesanan_Item (Accumulating Snapshot) and Fact_Persediaan_Bulanan (Periodic Snapshot)—through three conformed dimensions (Dim_Tanggal, Dim_Kategori, Dim_Pusat_Distribusi). Executed ETL in Power Query Editor, built DAX KPI measures, and delivered 3 interactive dashboard pages.',
+        features: [
+          'Defined 7 business questions (P1–P7), KPIs, and a traceability matrix mapping every visual to a decision-maker',
+          'Modeled Star/Galaxy Schema with Accumulating Snapshot (4 date milestones via USERELATIONSHIP, null mapped to -1) and Periodic Snapshot',
+          'Performed Power Query ETL across 5 Kaggle tables (700K+ combined rows): data type conversion, YYYYMMDD keys, Duration.Days shipping time',
+          'Authored DAX measures using COUNTROWS, CALCULATE, USERELATIONSHIP, DIVIDE, AVERAGE, LASTNONBLANK, and DATEADD',
+          'Built 3 interactive Power BI pages: Order Fulfillment Dashboard, Inventory Dashboard, and Executive Summary (scatter plots for cross-process analysis)'
+        ],
+        stack: ['Power BI', 'DAX', 'Power Query ETL', 'Star & Galaxy Schema', 'Data Mart', 'KPI Modeling'],
+        githubUrl: null
+      },
+      id: {
+        title: 'TheLook E-Commerce — Data Mart & Dasbor Power BI',
+        badge: 'Kecerdasan Bisnis (BI) • Proyek Akhir Semester 5',
+        role: 'BI Developer & Data Modeler (Proyek Individu)',
+        period: 'Desember 2026 • Malang, Jawa Timur',
+        problem: 'Data pemenuhan pesanan dan persediaan TheLook E-Commerce tersebar di beberapa tabel mentah (order_items: 181.759 baris; inventory_items: 490.705 baris; products, users, distribution_centers) sehingga manajemen kesulitan menjawab pertanyaan lintas proses seperti hubungan antara ketersediaan stok, kecepatan pemenuhan, dan volume pengiriman.',
+        solution: 'Merancang Data Mart berbasis Galaxy Schema (Fact Constellation) di Power BI yang menghubungkan dua tabel fakta—Fact_Pesanan_Item (Accumulating Snapshot) dan Fact_Persediaan_Bulanan (Periodic Snapshot)—melalui tiga dimensi conformed (Dim_Tanggal, Dim_Kategori, Dim_Pusat_Distribusi). Melakukan ETL dengan Power Query Editor, menyusun measure DAX, serta membangun 3 halaman dasbor interaktif.',
+        features: [
+          'Merumuskan 7 pertanyaan bisnis (P1–P7), KPI, dan matriks keterlacakan yang memetakan tiap visual ke pengambil keputusan',
+          'Memodelkan Star/Galaxy Schema: Accumulating Snapshot (4 milestone tanggal dengan USERELATIONSHIP, null diganti -1) dan Periodic Snapshot',
+          'Melaksanakan ETL Power Query pada 5 tabel dataset Kaggle (700K+ baris gabungan): konversi tipe, kunci YYYYMMDD, durasi kirim (Duration.Days)',
+          'Menulis measure DAX menggunakan COUNTROWS, CALCULATE, USERELATIONSHIP, DIVIDE, AVERAGE, LASTNONBLANK, dan DATEADD',
+          'Membangun 3 halaman dasbor Power BI: Dasbor Pesanan, Dasbor Persediaan, dan Ringkasan Eksekutif (scatter plot analisis lintas proses)'
+        ],
+        stack: ['Power BI', 'DAX', 'Power Query ETL', 'Star & Galaxy Schema', 'Data Mart', 'Pemodelan KPI'],
+        githubUrl: null
+      }
+    },
+    dw_kelompok3: {
+      en: {
+        title: 'E-Commerce Sales Data Warehouse — Pentaho ETL & Star Schema',
+        badge: 'Data Warehouse Course • Team Project',
+        role: 'Data Warehouse & ETL Developer (Team Project)',
+        period: '2026 • Malang, East Java',
+        problem: 'Raw e-commerce CSV files (orders, order items, customers, products, and category translations) needed to be cleansed, integrated, and loaded into an analytical Star Schema so sales performance can be analyzed efficiently across multiple dimensions.',
+        solution: 'Designed a Star Schema (documented in Star Schema.png) and developed four Pentaho Data Integration (Kettle) ETL transformation files (.ktr) to populate three dimension tables and one central sales fact table.',
+        features: [
+          'trans_dim_pelanggan.ktr: Extracts customer CSV, selects standardized attributes, and loads dim_pelanggan',
+          'trans_dim_produk.ktr: Merges products & category translation CSVs using StreamLookup and loads dim_produk',
+          'trans_dim_waktu.ktr: Extracts order dates, derives time attributes via Calculator, sorts & deduplicates (Unique rows) into dim_waktu',
+          'fact_penjualan.ktr: Joins orders & order items (MergeJoin), calculates date keys & total sales (Calculator), aggregates (GroupBy), and loads fact_penjualan'
+        ],
+        stack: ['Pentaho Data Integration (Kettle)', 'ETL (.ktr)', 'Star Schema', 'Data Warehouse', 'CSV Processing'],
+        githubUrl: 'https://github.com/tersiqo/DW_Kelompok_3'
+      },
+      id: {
+        title: 'Data Warehouse Penjualan E-Commerce — ETL Pentaho & Star Schema',
+        badge: 'Mata Kuliah Data Warehouse • Proyek Kelompok',
+        role: 'Pengembang Data Warehouse & ETL (Proyek Kelompok)',
+        period: '2026 • Malang, Jawa Timur',
+        problem: 'File CSV mentah e-commerce (orders, order items, customers, products, dan category translation) perlu dibersihkan, diintegrasikan, dan dimuat ke dalam struktur Star Schema agar analitik penjualan dapat dilakukan dengan efisien dari berbagai dimensi.',
+        solution: 'Merancang arsitektur Star Schema (Star Schema.png) dan mengembangkan empat file transformasi ETL Pentaho Data Integration (Kettle) berformat .ktr untuk mengisi tiga tabel dimensi dan satu tabel fakta penjualan.',
+        features: [
+          'trans_dim_pelanggan.ktr: Ekstraksi CSV pelanggan, seleksi atribut standar, dan pemuatan ke dim_pelanggan',
+          'trans_dim_produk.ktr: Menggabungkan CSV produk & terjemahan kategori menggunakan StreamLookup lalu memuat ke dim_produk',
+          'trans_dim_waktu.ktr: Ekstraksi tanggal pesanan, derivasi atribut waktu (Calculator), pengurutan & deduplikasi (Unique rows) ke dim_waktu',
+          'fact_penjualan.ktr: Menggabungkan orders & order items (MergeJoin), menghitung kunci waktu & total penjualan (Calculator), agregasi (GroupBy), dan pemuatan ke fact_penjualan'
+        ],
+        stack: ['Pentaho Data Integration (Kettle)', 'ETL (.ktr)', 'Star Schema', 'Data Warehouse', 'Pemrosesan CSV'],
+        githubUrl: 'https://github.com/tersiqo/DW_Kelompok_3'
       }
     }
   };

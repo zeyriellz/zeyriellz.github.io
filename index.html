@@ -42,7 +42,7 @@
     }
   </script>
 
-  <link rel="stylesheet" href="style.css?v=20261217-2">
+  <link rel="stylesheet" href="style.css?v=20261219-3">
 </head>
 <body class="font-sans antialiased min-h-screen relative overflow-x-hidden selection:bg-[#FFC3A0] selection:text-[#1E293B]">
 
@@ -215,7 +215,7 @@
                 <div class="text-xs text-[var(--text-secondary)] font-semibold mt-1" data-i18n="hero_stat_gpa">Cumulative GPA</div>
               </div>
               <div class="glass-card card-reveal p-4 text-center">
-                <div class="text-2xl sm:text-3xl font-extrabold font-mono text-[var(--text-main)]">6+</div>
+                <div class="text-2xl sm:text-3xl font-extrabold font-mono text-[var(--text-main)]">8+</div>
                 <div class="text-xs text-[var(--text-secondary)] font-semibold mt-1" data-i18n="hero_stat_projects">Core Projects</div>
               </div>
               <div class="glass-card card-reveal p-4 text-center">
@@ -966,6 +966,115 @@
                   <button class="open-modal-btn text-xs font-bold text-[var(--accent-berry)] hover:underline flex items-center gap-1.5 cursor-pointer" data-project="navtour">
                     <span data-i18n="proj_btn_spec">View System Spec</span><i class="fa-solid fa-chevron-right text-[10px]"></i>
                   </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 7: TheLook E-Commerce (Business Intelligence) -->
+          <div class="project-card glass-card card-reveal flex flex-col justify-between" data-category="system">
+            <div class="p-6 border-b border-[var(--border-subtle)] bg-[var(--bg-card-subtle)]">
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-[var(--accent-berry-light)] text-[var(--accent-berry)] border border-[var(--accent-berry-border)]" data-i18n="proj7_badge">
+                  Business Intelligence
+                </span>
+                <span class="text-xs font-mono font-bold text-[var(--text-secondary)]">2026</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-[var(--accent-berry-light)] text-[var(--accent-berry)] flex items-center justify-center text-lg">
+                  <i class="fa-solid fa-chart-pie"></i>
+                </div>
+                <div>
+                  <h3 class="text-xl font-bold text-[var(--text-main)]" data-i18n="proj7_title">TheLook E-Commerce</h3>
+                  <p class="text-xs font-mono text-[var(--accent-berry)]" data-i18n="proj7_sub">Data Mart &amp; Power BI Dashboard</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-6 flex-1 flex flex-col justify-between space-y-6">
+              <div>
+                <p class="text-sm text-[var(--text-secondary)] leading-relaxed text-justify" data-i18n="proj7_desc">
+                  Final Business Intelligence course project (Semester 5). Designed a Galaxy Schema Data Mart integrating order fulfillment and monthly inventory data (700K+ rows) with Power Query ETL, DAX measures, and a 3-page interactive Power BI dashboard.
+                </p>
+                <div class="mt-4 pt-3 border-t border-[var(--border-subtle)] space-y-2">
+                  <div class="text-xs text-[var(--accent-berry)] font-mono uppercase font-bold tracking-wider" data-i18n="proj_key_contrib">Key Contributions:</div>
+                  <ul class="text-xs text-[var(--text-secondary)] space-y-1.5">
+                    <li class="flex items-center gap-2">
+                      <i class="fa-solid fa-circle-check text-[var(--accent-berry)] text-xs"></i>
+                      <span data-i18n="proj7_contrib1">Modeled Star/Galaxy Schema with Accumulating &amp; Periodic Snapshots</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <i class="fa-solid fa-circle-check text-[var(--accent-berry)] text-xs"></i>
+                      <span data-i18n="proj7_contrib2">Built Power Query ETL, DAX KPIs &amp; 3 Power BI executive dashboards</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="space-y-4">
+                <div class="flex flex-wrap gap-2">
+                  <span class="tech-tag">Power BI</span><span class="tech-tag">DAX</span><span class="tech-tag">Power Query ETL</span><span class="tech-tag">Star Schema</span><span class="tech-tag">Data Mart</span>
+                </div>
+                <div class="flex items-center justify-between pt-3 border-t border-[var(--border-subtle)]">
+                  <button class="open-modal-btn text-xs font-bold text-[var(--accent-berry)] hover:underline flex items-center gap-1.5 cursor-pointer" data-project="thelook_bi">
+                    <span data-i18n="proj_btn_spec">View System Spec</span><i class="fa-solid fa-chevron-right text-[10px]"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 8: DW Kelompok 3 (Data Warehouse ETL) -->
+          <div class="project-card glass-card card-reveal flex flex-col justify-between" data-category="system">
+            <div class="p-6 border-b border-[var(--border-subtle)] bg-[var(--bg-card-subtle)]">
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-[#FFC3A0]/40 text-[#B83227] dark:bg-[#FF6F61]/20 dark:text-[#FFC3A0] border border-[#FF9A8B]" data-i18n="proj8_badge">
+                  Data Warehouse &amp; ETL
+                </span>
+                <a href="https://github.com/tersiqo/DW_Kelompok_3" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-card)] flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--accent-berry)] hover:border-[var(--accent-berry)] transition-all" title="Source Code">
+                  <i class="fa-brands fa-github text-sm"></i>
+                </a>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-[#FFC3A0]/45 text-[#B83227] dark:bg-[#FF6F61]/20 dark:text-[#FFC3A0] flex items-center justify-center text-lg">
+                  <i class="fa-solid fa-cubes-stacked"></i>
+                </div>
+                <div>
+                  <h3 class="text-xl font-bold text-[var(--text-main)]" data-i18n="proj8_title">E-Commerce Sales Data Warehouse</h3>
+                  <p class="text-xs font-mono text-[var(--accent-berry)]" data-i18n="proj8_sub">Pentaho ETL &amp; Star Schema</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-6 flex-1 flex flex-col justify-between space-y-6">
+              <div>
+                <p class="text-sm text-[var(--text-secondary)] leading-relaxed text-justify" data-i18n="proj8_desc">
+                  Collaborative Data Warehouse course project implementing an end-to-end Star Schema and Pentaho Data Integration (Kettle) ETL pipeline for e-commerce sales analytics across customer, product, and time dimensions.
+                </p>
+                <div class="mt-4 pt-3 border-t border-[var(--border-subtle)] space-y-2">
+                  <div class="text-xs text-[var(--accent-berry)] font-mono uppercase font-bold tracking-wider" data-i18n="proj_key_contrib">Key Contributions:</div>
+                  <ul class="text-xs text-[var(--text-secondary)] space-y-1.5">
+                    <li class="flex items-center gap-2">
+                      <i class="fa-solid fa-circle-check text-[var(--accent-berry)] text-xs"></i>
+                      <span data-i18n="proj8_contrib1">Built Pentaho ETL (.ktr) for dim_pelanggan, dim_produk &amp; dim_waktu</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <i class="fa-solid fa-circle-check text-[var(--accent-berry)] text-xs"></i>
+                      <span data-i18n="proj8_contrib2">Engineered fact_penjualan pipeline with MergeJoin &amp; GroupBy</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="space-y-4">
+                <div class="flex flex-wrap gap-2">
+                  <span class="tech-tag">Pentaho (PDI)</span><span class="tech-tag">ETL Pipeline</span><span class="tech-tag">Star Schema</span><span class="tech-tag">Data Warehouse</span><span class="tech-tag">CSV</span>
+                </div>
+                <div class="flex items-center justify-between pt-3 border-t border-[var(--border-subtle)]">
+                  <button class="open-modal-btn text-xs font-bold text-[var(--accent-berry)] hover:underline flex items-center gap-1.5 cursor-pointer" data-project="dw_kelompok3">
+                    <span data-i18n="proj_btn_spec">View System Spec</span><i class="fa-solid fa-chevron-right text-[10px]"></i>
+                  </button>
+                  <a href="https://github.com/tersiqo/DW_Kelompok_3" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-[var(--text-secondary)] hover:text-[var(--text-main)] flex items-center gap-1.5">
+                    <i class="fa-brands fa-github text-sm"></i><span data-i18n="proj_btn_repo">Source Code</span>
+                  </a>
                 </div>
               </div>
             </div>
@@ -1732,6 +1841,6 @@
     </div>
   </div>
 
-  <script src="script.js?v=20261217-2"></script>
+  <script src="script.js?v=20261219-3"></script>
 </body>
 </html>
