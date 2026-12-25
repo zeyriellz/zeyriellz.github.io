@@ -1596,13 +1596,254 @@ document.addEventListener('DOMContentLoaded', () => {
   const closeModalBtn = document.getElementById('close-modal-btn');
   const openModalBtns = document.querySelectorAll('.open-modal-btn');
 
+  let storyAutoTimer = null;
+  const stopStoryAuto = () => {
+    if (storyAutoTimer) {
+      clearInterval(storyAutoTimer);
+      storyAutoTimer = null;
+    }
+  };
+
+  const getStoryVisualSvg = (projectId, stepIdx, lang) => {
+    const isId = lang === 'id';
+    const box = (x, y, w, h, label, sub, stroke = '#A1C4FD', fill = '#FFFFFF', float = false) => `
+      <g class="${float ? 'story-svg-float' : ''}">
+        <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="${fill}" stroke="${stroke}" stroke-width="1.8"/>
+        <text x="${x + w / 2}" y="${sub ? y + h / 2 - 2 : y + h / 2 + 3.5}" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1E293B" font-family="ui-monospace, monospace">${label}</text>
+        ${sub ? `<text x="${x + w / 2}" y="${y + h / 2 + 9}" text-anchor="middle" font-size="6.4" font-weight="600" fill="#475569" font-family="ui-sans-serif, sans-serif">${sub}</text>` : ''}
+      </g>`;
+    const arrow = (d, color = '#FF6F61') => `<path d="${d}" fill="none" stroke="${color}" stroke-width="2" class="story-svg-dash" stroke-linecap="round"/>`;
+    const highlight = (idx) => stepIdx === idx ? '#FF6F61' : '#A1C4FD';
+    const tint = (idx) => stepIdx === idx ? '#FFF1EE' : '#FFFFFF';
+
+    const diagrams = {
+      evento: `
+        <svg viewBox="0 0 320 112" class="w-full h-28" aria-hidden="true">
+          ${box(8, 30, 62, 52, isId ? 'Peserta' : 'Attendee', isId ? 'Daftar & Tiket' : 'Ticket & Reg', highlight(0), tint(0), stepIdx === 0)}
+          ${box(90, 30, 64, 52, 'React UI', isId ? 'Unggah Bukti' : 'Receipt Upload', highlight(1), tint(1), stepIdx === 1)}
+          ${box(174, 22, 62, 34, 'Laravel', 'REST API', highlight(2), tint(2), stepIdx === 2)}
+          ${box(174, 62, 62, 32, 'MySQL / PG', isId ? 'Skema ERD' : 'ERD Schema', highlight(2), tint(2), false)}
+          ${box(254, 30, 58, 52, isId ? 'Terverifikasi' : 'Verified', 'Dashboard', highlight(3), tint(3), stepIdx === 3)}
+          ${arrow('M70 56 H90', '#FF6F61')}
+          ${arrow('M154 44 L174 39', '#A1C4FD')}
+          ${arrow('M205 56 V62', '#FF9A8B')}
+          ${arrow('M236 39 L254 52', '#FF6F61')}
+        </svg>`,
+      bca_audit: `
+        <svg viewBox="0 0 320 112" class="w-full h-28" aria-hidden="true">
+          ${box(8, 30, 62, 52, isId ? 'Ruang Lingkup' : 'Scope', 'BCA IS Audit', highlight(0), tint(0), stepIdx === 0)}
+          ${box(90, 14, 58, 36, 'EDM / APO', 'COBIT 2019', highlight(1), tint(1), stepIdx === 1)}
+          ${box(90, 62, 58, 36, 'BAI / DSS', isId ? 'Kontrol TI' : 'IT Controls', highlight(1), tint(1), false)}
+          ${box(168, 30, 64, 52, isId ? 'Matriks' : 'Risk Matrix', 'Gap Analysis', highlight(2), tint(2), stepIdx === 2)}
+          ${box(252, 30, 60, 52, isId ? 'Laporan' : 'Report', isId ? 'Temuan & Rek.' : 'Findings', highlight(3), tint(3), stepIdx === 3)}
+          ${arrow('M70 46 L90 32', '#FF6F61')}
+          ${arrow('M70 66 L90 80', '#A1C4FD')}
+          ${arrow('M148 32 L168 48', '#FF9A8B')}
+          ${arrow('M148 80 L168 64', '#A1C4FD')}
+          ${arrow('M232 56 H252', '#FF6F61')}
+        </svg>`,
+      reworth: `
+        <svg viewBox="0 0 320 112" class="w-full h-28" aria-hidden="true">
+          ${box(8, 30, 62, 52, isId ? 'Setoran' : 'Deposit', isId ? 'Pilah Sampah' : 'Waste Sort', highlight(0), tint(0), stepIdx === 0)}
+          ${box(90, 16, 62, 34, 'Flutter', 'Mobile App', highlight(1), tint(1), stepIdx === 1)}
+          ${box(90, 62, 62, 34, 'PHP Web', isId ? 'Portal Jual' : 'Seller Portal', highlight(1), tint(1), false)}
+          ${box(172, 30, 64, 52, isId ? 'Buku Besar' : 'Ledger DB', 'MySQL / PG', highlight(2), tint(2), stepIdx === 2)}
+          ${box(256, 30, 56, 52, isId ? 'Poin' : 'Points', isId ? 'Saldo Digital' : 'Balance', highlight(3), tint(3), stepIdx === 3)}
+          ${arrow('M70 46 L90 33', '#FF6F61')}
+          ${arrow('M70 66 L90 79', '#A1C4FD')}
+          ${arrow('M152 33 L172 48', '#FF9A8B')}
+          ${arrow('M152 79 L172 64', '#A1C4FD')}
+          ${arrow('M236 56 H256', '#FF6F61')}
+        </svg>`,
+      datalab: `
+        <svg viewBox="0 0 320 112" class="w-full h-28" aria-hidden="true">
+          ${box(8, 30, 60, 52, isId ? 'Dosen/Mhs' : 'Lab Users', 'RBAC Access', highlight(0), tint(0), stepIdx === 0)}
+          ${box(88, 30, 66, 52, 'PHP Native', 'MVC Pattern', highlight(1), tint(1), stepIdx === 1)}
+          ${box(174, 30, 66, 52, 'MySQL / PG', 'SP & Views', highlight(2), tint(2), stepIdx === 2)}
+          ${box(258, 14, 54, 24, isId ? 'Anggota' : 'Members', '', highlight(3), tint(3), stepIdx === 3)}
+          ${box(258, 44, 54, 24, isId ? 'Fasilitas' : 'Facilities', '', highlight(3), tint(3), false)}
+          ${box(258, 74, 54, 24, isId ? 'Publikasi' : 'Pubs/Media', '', highlight(3), tint(3), false)}
+          ${arrow('M68 56 H88', '#FF6F61')}
+          ${arrow('M154 56 H174', '#A1C4FD')}
+          ${arrow('M240 42 L258 26', '#FF9A8B')}
+          ${arrow('M240 56 H258', '#FF6F61')}
+          ${arrow('M240 70 L258 86', '#A1C4FD')}
+        </svg>`,
+      k3_powergrid: `
+        <svg viewBox="0 0 320 112" class="w-full h-28" aria-hidden="true">
+          ${box(8, 30, 64, 52, isId ? 'Studi Kasus' : 'Case Study', isId ? 'Listrik (PLN)' : 'Power Utility', highlight(0), tint(0), stepIdx === 0)}
+          ${box(92, 30, 62, 52, isId ? 'Identifikasi' : 'Hazard ID', isId ? 'Prosedur K3' : 'OHS SOPs', highlight(1), tint(1), stepIdx === 1)}
+          ${box(174, 30, 64, 52, 'HTML/CSS', 'JS Portal', highlight(2), tint(2), stepIdx === 2)}
+          ${box(256, 30, 56, 52, 'GitHub', isId ? 'Akses Publik' : 'Live Web', highlight(3), tint(3), stepIdx === 3)}
+          ${arrow('M72 56 H92', '#FF6F61')}
+          ${arrow('M154 56 H174', '#A1C4FD')}
+          ${arrow('M238 56 H256', '#FF6F61')}
+          <circle cx="40" cy="20" r="5" fill="#F2C811" class="story-svg-float"/>
+          <path d="M38 18 h4 l-2 4 h3 l-5 5 1.5 -4 h-2.5 z" fill="#1E293B"/>
+        </svg>`,
+      navtour: `
+        <svg viewBox="0 0 320 112" class="w-full h-28" aria-hidden="true">
+          ${box(8, 30, 58, 52, 'GPS', 'Canopy/NLOS', highlight(0), tint(0), stepIdx === 0)}
+          ${box(84, 16, 66, 36, 'HCTA + VIO', 'APR Pose', highlight(1), tint(1), stepIdx === 1)}
+          ${box(84, 62, 66, 34, 'Drift Corr.', isId ? 'Probabilistik' : 'Stability', highlight(1), tint(1), false)}
+          ${box(168, 30, 68, 52, 'Semantic', '3D AR Assets', highlight(2), tint(2), stepIdx === 2)}
+          ${box(254, 30, 58, 52, 'AR View', isId ? 'Rute Virtual' : 'Path Overlay', highlight(3), tint(3), stepIdx === 3)}
+          ${arrow('M66 44 L84 34', '#FF6F61')}
+          ${arrow('M66 68 L84 79', '#A1C4FD')}
+          ${arrow('M150 34 L168 48', '#FF9A8B')}
+          ${arrow('M150 79 L168 64', '#A1C4FD')}
+          ${arrow('M236 56 H254', '#FF6F61')}
+        </svg>`,
+      thelook_bi: `
+        <svg viewBox="0 0 320 112" class="w-full h-28" aria-hidden="true">
+          ${box(8, 30, 60, 52, '5 CSVs', '700K+ rows', highlight(0), tint(0), stepIdx === 0)}
+          ${box(86, 30, 64, 52, 'PowerQuery', 'ETL & Key -1', highlight(1), tint(1), stepIdx === 1)}
+          ${box(168, 16, 68, 36, 'Galaxy', '2 Fact Tables', highlight(2), tint(2), stepIdx === 2)}
+          ${box(168, 62, 68, 34, '3 Conformed', 'Dimensions', highlight(2), tint(2), false)}
+          ${box(254, 30, 58, 52, 'Power BI', 'DAX • 3 Page', highlight(3), tint(3), stepIdx === 3)}
+          ${arrow('M68 56 H86', '#FF6F61')}
+          ${arrow('M150 44 L168 34', '#A1C4FD')}
+          ${arrow('M150 68 L168 79', '#FF9A8B')}
+          ${arrow('M236 34 L254 48', '#FF6F61')}
+          ${arrow('M236 79 L254 64', '#A1C4FD')}
+        </svg>`,
+      dw_kelompok3: `
+        <svg viewBox="0 0 320 112" class="w-full h-28" aria-hidden="true">
+          ${box(8, 30, 58, 52, 'Raw CSV', 'Orders/Items', highlight(0), tint(0), stepIdx === 0)}
+          ${box(84, 16, 68, 34, 'StreamLookup', 'dim_produk', highlight(1), tint(1), stepIdx === 1)}
+          ${box(84, 62, 68, 34, 'Calc/Unique', 'dim_waktu/pel', highlight(1), tint(1), false)}
+          ${box(170, 30, 64, 52, 'MergeJoin', 'GroupBy (.ktr)', highlight(2), tint(2), stepIdx === 2)}
+          ${box(252, 30, 60, 52, 'Star Schema', 'fact_penjualan', highlight(3), tint(3), stepIdx === 3)}
+          ${arrow('M66 44 L84 33', '#FF6F61')}
+          ${arrow('M66 68 L84 79', '#A1C4FD')}
+          ${arrow('M152 33 L170 48', '#FF9A8B')}
+          ${arrow('M152 79 L170 64', '#A1C4FD')}
+          ${arrow('M234 56 H252', '#FF6F61')}
+        </svg>`,
+      cosmetic_jar_3d: `
+        <svg viewBox="0 0 320 112" class="w-full h-28" aria-hidden="true">
+          <g class="${stepIdx === 0 ? 'story-svg-float' : ''}">
+            <ellipse cx="42" cy="40" rx="22" ry="8" fill="${tint(0)}" stroke="${highlight(0)}" stroke-width="1.8"/>
+            <path d="M20 40 v30 c0 5 10 8 22 8 s22 -3 22 -8 v-30" fill="${tint(0)}" stroke="${highlight(0)}" stroke-width="1.8"/>
+            <text x="42" y="96" text-anchor="middle" font-size="6.8" font-weight="700" fill="#1E293B" font-family="ui-monospace, monospace">7.5×3.73 cm</text>
+          </g>
+          ${arrow('M68 56 H90', '#FF6F61')}
+          ${box(90, 30, 62, 52, isId ? 'Rongga' : 'Hollow', 'Tubular Jar', highlight(1), tint(1), stepIdx === 1)}
+          ${arrow('M152 56 H172', '#A1C4FD')}
+          ${box(172, 30, 66, 52, 'Subsurf', 'Catmull-Clark', highlight(2), tint(2), stepIdx === 2)}
+          ${arrow('M238 56 H256', '#FF6F61')}
+          <g class="${stepIdx === 3 ? 'story-svg-float' : ''}">
+            <rect x="256" y="30" width="56" height="52" rx="8" fill="${tint(3)}" stroke="${highlight(3)}" stroke-width="1.8"/>
+            <path d="M268 42 c10 -5, 22 -5, 32 0 c-10 5, -22 5, -32 10 c10 5, 22 5, 32 10" fill="none" stroke="#FF6F61" stroke-width="2" class="story-svg-dash"/>
+            <text x="284" y="75" text-anchor="middle" font-size="6.5" font-weight="700" fill="#1E293B" font-family="ui-monospace, monospace">Spiral</text>
+          </g>
+        </svg>`,
+      flutter_fundamental: `
+        <svg viewBox="0 0 320 112" class="w-full h-28" aria-hidden="true">
+          ${box(8, 30, 62, 52, 'pubspec', isId ? 'Aset Lokal' : 'Local Assets', highlight(0), tint(0), stepIdx === 0)}
+          ${box(88, 14, 66, 36, 'Text / Img', 'basic_widgets', highlight(1), tint(1), stepIdx === 1)}
+          ${box(88, 62, 66, 36, 'FAB / iOS', 'Cupertino', highlight(1), tint(1), false)}
+          ${box(172, 30, 64, 52, 'main.dart', 'Date Picker', highlight(2), tint(2), stepIdx === 2)}
+          ${box(254, 30, 58, 52, 'Multi-OS', 'Android/Web', highlight(3), tint(3), stepIdx === 3)}
+          ${arrow('M70 44 L88 32', '#FF6F61')}
+          ${arrow('M70 68 L88 80', '#A1C4FD')}
+          ${arrow('M154 32 L172 48', '#FF9A8B')}
+          ${arrow('M154 80 L172 64', '#A1C4FD')}
+          ${arrow('M236 56 H254', '#FF6F61')}
+        </svg>`
+    };
+
+    return diagrams[projectId] || diagrams.evento;
+  };
+
+  const buildProjectStory = (data, lang) => {
+    const isId = lang === 'id';
+    return [
+      {
+        num: '01',
+        label: isId ? 'Masalah' : 'Problem',
+        title: isId ? 'Memahami Konteks & Tantangan' : 'Understanding Context & Challenge',
+        narrative: data.problem,
+        hotspots: [
+          {
+            title: isId ? 'Peran & Periode Pengerjaan' : 'Role & Timeline',
+            detail: `${data.role} — ${data.period}`
+          },
+          {
+            title: isId ? 'Fokus Masalah Utama' : 'Primary Focus Area',
+            detail: isId
+              ? 'Tahap ini memetakan kebutuhan pengguna, kendala proses sebelumnya, dan ruang lingkup solusi agar setiap keputusan teknis punya alasan jelas.'
+              : 'This stage maps user needs, existing bottlenecks, and solution boundaries so every technical decision is anchored in real requirements.'
+          }
+        ]
+      },
+      {
+        num: '02',
+        label: isId ? 'Proses' : 'Process',
+        title: isId ? 'Strategi & Rancangan Solusi' : 'Strategy & Solution Architecture',
+        narrative: data.solution,
+        hotspots: [
+          {
+            title: isId ? 'Stack & Pendekatan Teknis' : 'Technical Stack & Approach',
+            detail: data.stack.join(' • ')
+          },
+          {
+            title: isId ? 'Alasan Pemilihan Arsitektur' : 'Why This Architecture',
+            detail: isId
+              ? 'Pendekatan dipilih agar struktur sistem mudah dirawat, terukur, serta sesuai dengan kebutuhan fungsional proyek.'
+              : 'The approach was chosen to keep the system maintainable, measurable, and aligned with the project goals.'
+          }
+        ]
+      },
+      {
+        num: '03',
+        label: isId ? 'Eksekusi' : 'Execution',
+        title: isId ? 'Poin Fitur & Detail Implementasi' : 'Key Features & Implementation',
+        narrative: isId
+          ? 'Klik setiap poin di bawah ini untuk melihat ringkasan kontribusi dan komponen yang dikerjakan:'
+          : 'Click any point below to explore the key deliverables and components built:',
+        hotspots: data.features.map((feat, idx) => ({
+          title: isId ? `Poin #${idx + 1}: ${feat.split(':')[0].slice(0, 48)}${feat.split(':')[0].length > 48 ? '…' : ''}` : `Point #${idx + 1}: ${feat.split(':')[0].slice(0, 48)}${feat.split(':')[0].length > 48 ? '…' : ''}`,
+          detail: feat
+        }))
+      },
+      {
+        num: '04',
+        label: isId ? 'Hasil' : 'Outcome',
+        title: isId ? 'Hasil Akhir & Ruang Demo' : 'Deliverables & Demo Space',
+        narrative: isId
+          ? `${data.features.length} komponen utama telah dirangkum dengan ${data.stack.length} teknologi/metodologi pendukung. ${data.githubUrl ? 'Kode sumber tersedia untuk ditinjau langsung di GitHub.' : 'Dokumentasi lengkap tersedia sebagai arsip proyek internal/pribadi.'}`
+          : `${data.features.length} core deliverables completed using ${data.stack.length} supporting technologies/methods. ${data.githubUrl ? 'Source code is publicly available to explore on GitHub.' : 'Full documentation is kept as an internal/personal project archive.'}`,
+        hotspots: [
+          {
+            title: isId ? 'Slot Video / Demo Interaktif' : 'Interactive Video / Demo Slot',
+            detail: data.videoUrl
+              ? data.videoUrl
+              : (isId
+                ? 'Ruang ini siap diisi tautan video demo (.mp4 / YouTube) atau rekaman layar saat tersedia — saat ini menampilkan visualisasi animasi alur proyek.'
+                : 'This slot is ready for a demo video (.mp4 / YouTube) or screen recording when available — currently displaying an animated process visual.')
+          },
+          {
+            title: isId ? 'Ringkasan Teknologi' : 'Tech Snapshot',
+            detail: data.stack.join(' • ')
+          }
+        ]
+      }
+    ];
+  };
+
   const openModal = (projectId) => {
     const project = projectDetails[projectId];
     if (!project || !modal || !modalContent) return;
+    stopStoryAuto();
     const lang = getCurrentLang();
+    const isId = lang === 'id';
     const data = project[lang] || project.en;
     const dict = translations[lang];
     const hasGithub = !!(data.githubUrl);
+    const chapters = buildProjectStory(data, lang);
+    let currentStep = 0;
+    let isPlaying = false;
 
     modalContent.innerHTML = `
       <div class="space-y-4 text-left">
@@ -1614,36 +1855,95 @@ document.addEventListener('DOMContentLoaded', () => {
           <p class="text-xs font-mono text-[var(--accent-berry)] mt-1 font-semibold">${data.role} ${dict.modal_role_sep} ${data.period}</p>
         </div>
 
-        <div class="space-y-1.5">
-          <h4 class="text-xs font-mono uppercase tracking-wider text-[var(--accent-berry)] font-bold">${dict.modal_problem}</h4>
-          <p class="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed bg-[var(--bg-surface)] p-4 rounded-xl border border-[var(--border-subtle)]">
-            ${data.problem}
-          </p>
+        <!-- Mode Switcher Tabs -->
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="modal-tab-bar" role="tablist">
+            <button type="button" class="modal-tab-btn active" data-modal-tab="spec">
+              <i class="fa-solid fa-file-lines text-[11px]"></i>
+              <span>${isId ? 'Ringkasan Spesifikasi' : 'System Spec'}</span>
+            </button>
+            <button type="button" class="modal-tab-btn" data-modal-tab="story">
+              <i class="fa-solid fa-play-circle text-[11px]"></i>
+              <span>${isId ? 'Kisah Interaktif' : 'Interactive Story'}</span>
+            </button>
+          </div>
+          <span class="text-[10px] font-mono text-[var(--text-secondary)]">
+            ${isId ? 'Klik tab untuk melihat alur cerita' : 'Switch tab to explore the story'}
+          </span>
         </div>
 
-        <div class="space-y-1.5">
-          <h4 class="text-xs font-mono uppercase tracking-wider text-[var(--accent-berry)] font-bold">${dict.modal_solution}</h4>
-          <p class="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed bg-[var(--bg-surface)] p-4 rounded-xl border border-[var(--border-subtle)]">
-            ${data.solution}
-          </p>
+        <!-- TAB 1: SYSTEM SPEC -->
+        <div id="modal-panel-spec" class="space-y-4">
+          <div class="space-y-1.5">
+            <h4 class="text-xs font-mono uppercase tracking-wider text-[var(--accent-berry)] font-bold">${dict.modal_problem}</h4>
+            <p class="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed bg-[var(--bg-surface)] p-4 rounded-xl border border-[var(--border-subtle)]">
+              ${data.problem}
+            </p>
+          </div>
+
+          <div class="space-y-1.5">
+            <h4 class="text-xs font-mono uppercase tracking-wider text-[var(--accent-berry)] font-bold">${dict.modal_solution}</h4>
+            <p class="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed bg-[var(--bg-surface)] p-4 rounded-xl border border-[var(--border-subtle)]">
+              ${data.solution}
+            </p>
+          </div>
+
+          <div class="space-y-1.5">
+            <h4 class="text-xs font-mono uppercase tracking-wider text-[var(--accent-berry)] font-bold">${dict.modal_features}</h4>
+            <ul class="text-xs sm:text-sm text-[var(--text-secondary)] space-y-2">
+              ${data.features.map(f => `
+                <li class="flex items-start gap-2.5">
+                  <i class="fa-solid fa-circle-check text-[var(--accent-berry)] mt-1 text-xs"></i>
+                  <span>${f}</span>
+                </li>
+              `).join('')}
+            </ul>
+          </div>
+
+          <div class="space-y-1.5 pt-2 border-t border-[var(--border-subtle)]">
+            <h4 class="text-xs font-mono uppercase tracking-wider text-[var(--accent-berry)] font-bold">${dict.modal_stack}</h4>
+            <div class="flex flex-wrap gap-2">
+              ${data.stack.map(t => `<span class="tech-tag">${t}</span>`).join('')}
+            </div>
+          </div>
         </div>
 
-        <div class="space-y-1.5">
-          <h4 class="text-xs font-mono uppercase tracking-wider text-[var(--accent-berry)] font-bold">${dict.modal_features}</h4>
-          <ul class="text-xs sm:text-sm text-[var(--text-secondary)] space-y-2">
-            ${data.features.map(f => `
-              <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-circle-check text-[var(--accent-berry)] mt-1 text-xs"></i>
-                <span>${f}</span>
-              </li>
+        <!-- TAB 2: INTERACTIVE STORY -->
+        <div id="modal-panel-story" class="hidden space-y-3.5">
+          <div class="flex items-center justify-between gap-2">
+            <span id="story-step-indicator" class="text-[11px] font-mono font-bold text-[var(--accent-berry)]">
+              ${isId ? 'Bab 1 dari 4' : 'Chapter 1 of 4'}
+            </span>
+            <button type="button" id="story-autoplay-btn" class="px-3 py-1 rounded-lg text-[11px] font-mono font-semibold border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-main)] hover:border-[var(--accent-berry)] cursor-pointer flex items-center gap-1.5 transition-colors">
+              <i class="fa-solid fa-play text-[9px] text-[var(--accent-berry)]"></i>
+              <span>${isId ? 'Putar Otomatis' : 'Auto-Play'}</span>
+            </button>
+          </div>
+
+          <div class="story-progress-track">
+            <div id="story-progress-fill" class="story-progress-fill" style="width: 25%;"></div>
+          </div>
+
+          <div class="grid grid-cols-4 gap-2">
+            ${chapters.map((ch, i) => `
+              <button type="button" class="story-step-btn ${i === 0 ? 'active' : ''}" data-story-step="${i}">
+                <span class="story-step-num">${ch.num}</span>
+                <span>${ch.label}</span>
+              </button>
             `).join('')}
-          </ul>
-        </div>
+          </div>
 
-        <div class="space-y-1.5 pt-2 border-t border-[var(--border-subtle)]">
-          <h4 class="text-xs font-mono uppercase tracking-wider text-[var(--accent-berry)] font-bold">${dict.modal_stack}</h4>
-          <div class="flex flex-wrap gap-2">
-            ${data.stack.map(t => `<span class="tech-tag">${t}</span>`).join('')}
+          <div id="story-stage-container" class="story-stage space-y-3"></div>
+
+          <div class="flex items-center justify-between pt-2">
+            <button type="button" id="story-prev-btn" class="btn-outline-berry px-3.5 py-1.5 rounded-xl text-[11px] font-mono cursor-pointer flex items-center gap-1.5 disabled:opacity-40 disabled:cursor-not-allowed">
+              <i class="fa-solid fa-arrow-left text-[10px]"></i>
+              <span>${isId ? 'Sebelumnya' : 'Previous'}</span>
+            </button>
+            <button type="button" id="story-next-btn" class="btn-primary-berry px-3.5 py-1.5 rounded-xl text-[11px] font-mono font-bold cursor-pointer flex items-center gap-1.5">
+              <span>${isId ? 'Selanjutnya' : 'Next'}</span>
+              <i class="fa-solid fa-arrow-right text-[10px]"></i>
+            </button>
           </div>
         </div>
 
@@ -1664,6 +1964,134 @@ document.addEventListener('DOMContentLoaded', () => {
       </div>
     `;
 
+    const stageContainer = document.getElementById('story-stage-container');
+    const progressFill = document.getElementById('story-progress-fill');
+    const stepIndicator = document.getElementById('story-step-indicator');
+    const prevBtn = document.getElementById('story-prev-btn');
+    const nextBtn = document.getElementById('story-next-btn');
+    const autoplayBtn = document.getElementById('story-autoplay-btn');
+    const stepBtns = modalContent.querySelectorAll('[data-story-step]');
+
+    const renderStoryStep = (idx) => {
+      currentStep = idx;
+      const ch = chapters[idx];
+      stepBtns.forEach((b, bi) => b.classList.toggle('active', bi === idx));
+      if (progressFill) progressFill.style.width = `${((idx + 1) / chapters.length) * 100}%`;
+      if (stepIndicator) stepIndicator.textContent = isId ? `Bab ${idx + 1} dari ${chapters.length}` : `Chapter ${idx + 1} of ${chapters.length}`;
+      if (prevBtn) prevBtn.disabled = idx === 0;
+      if (nextBtn) {
+        const isLast = idx === chapters.length - 1;
+        nextBtn.querySelector('span').textContent = isLast ? (isId ? 'Ulangi' : 'Replay') : (isId ? 'Selanjutnya' : 'Next');
+      }
+
+      if (stageContainer) {
+        stageContainer.classList.remove('story-stage');
+        void stageContainer.offsetWidth;
+        stageContainer.classList.add('story-stage');
+        stageContainer.innerHTML = `
+          <div class="story-visual-box p-3">
+            ${getStoryVisualSvg(projectId, idx, lang)}
+            <span class="absolute top-2.5 right-3 text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-[var(--bg-card)]/90 text-[var(--accent-berry)] border border-[var(--border-subtle)]">
+              ${ch.num} • ${ch.label}
+            </span>
+          </div>
+          <div class="space-y-1">
+            <h4 class="text-sm sm:text-base font-extrabold text-[var(--text-main)]">${ch.title}</h4>
+            <p class="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">${ch.narrative}</p>
+          </div>
+          <div class="space-y-2">
+            <div class="text-[10px] font-mono uppercase tracking-wider text-[var(--accent-berry)] font-bold">
+              ${isId ? 'Poin Interaktif (Klik untuk Detail):' : 'Interactive Points (Click for Details):'}
+            </div>
+            ${ch.hotspots.map((hs, hi) => `
+              <div class="story-hotspot ${hi === 0 ? 'open' : ''}">
+                <button type="button" class="story-hotspot-trigger">
+                  <span class="flex items-center gap-2.5 min-w-0">
+                    <span class="story-hotspot-dot"></span>
+                    <span class="truncate">${hs.title}</span>
+                  </span>
+                  <i class="fa-solid fa-chevron-down story-hotspot-chevron"></i>
+                </button>
+                <div class="story-hotspot-body">${hs.detail}</div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+
+        stageContainer.querySelectorAll('.story-hotspot-trigger').forEach(btn => {
+          btn.addEventListener('click', () => {
+            btn.parentElement.classList.toggle('open');
+          });
+        });
+      }
+    };
+
+    const updateAutoplayUI = () => {
+      if (!autoplayBtn) return;
+      const icon = autoplayBtn.querySelector('i');
+      const label = autoplayBtn.querySelector('span');
+      if (isPlaying) {
+        icon.className = 'fa-solid fa-pause text-[9px] text-[var(--accent-berry)]';
+        label.textContent = isId ? 'Jeda' : 'Pause';
+      } else {
+        icon.className = 'fa-solid fa-play text-[9px] text-[var(--accent-berry)]';
+        label.textContent = isId ? 'Putar Otomatis' : 'Auto-Play';
+      }
+    };
+
+    stepBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        isPlaying = false;
+        stopStoryAuto();
+        updateAutoplayUI();
+        renderStoryStep(Number(btn.getAttribute('data-story-step')));
+      });
+    });
+
+    if (prevBtn) {
+      prevBtn.addEventListener('click', () => {
+        if (currentStep > 0) renderStoryStep(currentStep - 1);
+      });
+    }
+    if (nextBtn) {
+      nextBtn.addEventListener('click', () => {
+        renderStoryStep((currentStep + 1) % chapters.length);
+      });
+    }
+    if (autoplayBtn) {
+      autoplayBtn.addEventListener('click', () => {
+        isPlaying = !isPlaying;
+        updateAutoplayUI();
+        stopStoryAuto();
+        if (isPlaying) {
+          storyAutoTimer = setInterval(() => {
+            renderStoryStep((currentStep + 1) % chapters.length);
+          }, 4500);
+        }
+      });
+    }
+
+    const tabBtns = modalContent.querySelectorAll('[data-modal-tab]');
+    const specPanel = document.getElementById('modal-panel-spec');
+    const storyPanel = document.getElementById('modal-panel-story');
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-modal-tab');
+        tabBtns.forEach(b => b.classList.toggle('active', b === btn));
+        if (target === 'story') {
+          specPanel.classList.add('hidden');
+          storyPanel.classList.remove('hidden');
+          renderStoryStep(currentStep);
+        } else {
+          isPlaying = false;
+          stopStoryAuto();
+          updateAutoplayUI();
+          storyPanel.classList.add('hidden');
+          specPanel.classList.remove('hidden');
+        }
+      });
+    });
+
     modalBox.scrollTop = 0;
     modal.classList.remove('hidden');
     setTimeout(() => {
@@ -1677,6 +2105,7 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   const closeModal = () => {
+    stopStoryAuto();
     if (!modal || !modalBox) return;
     modalBox.classList.remove('scale-100');
     modalBox.classList.add('scale-95');
