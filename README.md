@@ -36,7 +36,7 @@ Agar teks tetap tajam dan tidak pernah tenggelam pada latar belakang pastel maup
 * **Dukungan Dual Bahasa (`ID | EN`):** Default Bahasa Indonesia, dapat diubah langsung ke Bahasa Inggris di seluruh halaman portofolio maupun halaman CV.
 * **Halaman Preview CV A4 ([`cv/index.html`](cv/index.html)):**
   * Menampilkan pratinjau CV format A4 ATS-friendly secara langsung dalam Bahasa Indonesia maupun Bahasa Inggris.
-  * Tombol **Unduh PDF** otomatis menyesuaikan bahasa aktif ([`CV_NETY_SULISTYORINI_Widatra_ID.pdf`](assets/cv/CV_NETY_SULISTYORINI_Widatra_ID.pdf) atau [`CV_NETY_SULISTYORINI_EN.pdf`](assets/cv/CV_NETY_SULISTYORINI_EN.pdf)).
+  * Tombol **Unduh PDF** otomatis menyesuaikan bahasa aktif ([`CV_Nety_Sulistyorini_ID.pdf`](assets/cv/CV_Nety_Sulistyorini_ID.pdf) atau [`CV_Nety_Sulistyorini_EN.pdf`](assets/cv/CV_Nety_Sulistyorini_EN.pdf)).
   * Tombol **Cetak / Print** dengan stylesheet `@media print` rapi berukuran A4.
 * **Sorotan Proyek & Modal Spesifikasi:** **Evento**, **Simulasi Audit TI Bank BCA (COBIT 2019)**, **ReWorth**, **Sistem Informasi Lab Teknologi Data**, **K3-PowerGrid**, **NavTour (Smart Tourism AR & GPS)**, **TheLook E-Commerce (Business Intelligence & Power BI)**, **Data Warehouse Penjualan E-Commerce (Pentaho ETL)**, dan **Latihan Modeling 3D — Jar Kosmetik (Blender 5.3)**.
 * **Galeri Bento Organisasi & Kepemimpinan:** Tata letak grid responsif tanpa caption bertumpuk, dilengkapi **Lightbox** layar penuh saat foto diklik.
@@ -57,8 +57,8 @@ zeyriellz.github.io/
 │   ├── logo-n.png                              # Logo monogram N transparan
 │   ├── profile-nety.jpg                        # Foto potret kartu profil
 │   ├── cv/
-│   │   ├── CV_NETY_SULISTYORINI_Widatra_ID.pdf # File CV PDF Bahasa Indonesia
-│   │   └── CV_NETY_SULISTYORINI_EN.pdf         # File CV PDF Bahasa Inggris
+│   │   ├── CV_Nety_Sulistyorini_ID.pdf # File CV PDF Bahasa Indonesia
+│   │   └── CV_Nety_Sulistyorini_EN.pdf # File CV PDF Bahasa Inggris
 │   └── photo/                                  # Koleksi foto organisasi & kepemimpinan
 ├── CNAME                                       # Konfigurasi custom domain (nesslty.my.id)
 └── README.md                                   # Dokumentasi proyek & panduan palet warna
