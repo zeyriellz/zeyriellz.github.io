@@ -105,10 +105,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
       pillar1_badge: 'PILLAR 01',
       pillar1_title: 'Business & System Analysis',
-      pillar1_desc: 'Synthesizing enterprise requirements, modeling workflows with BPMN/UML/ERD, authoring SRS documents, designing UI/UX concepts in Figma/Miro, and translating operational challenges into structured system solutions.',
+      pillar1_desc: 'Synthesizing enterprise requirements, modeling workflows with BPMN/UML/ERD, authoring SRS documents, designing UI/UX concepts in Figma, and translating operational challenges into structured system solutions.',
       pillar1_b1: 'BPMN 2.0, UML, ERD & DFD Modeling',
       pillar1_b2: 'SRS Authoring, Gap Analysis & UAT Sign-off',
-      pillar1_b3: 'UI/UX Prototyping (Figma / Miro) & Smart Tourism Flows',
+      pillar1_b3: 'UI/UX Prototyping (Figma) & Smart Tourism Flows',
 
       pillar2_badge: 'PILLAR 02',
       pillar2_title: 'Data Warehouse, BI & Analytics',
@@ -125,10 +125,10 @@ document.addEventListener('DOMContentLoaded', () => {
       pillar3_b3: 'OHS / K3 Utility Procedures & Formal Documentation',
 
       pillar4_badge: 'PILLAR 04',
-      pillar4_title: 'Development, AR, IoT & 3D Modelling',
-      pillar4_desc: 'Building full-stack web and mobile apps with Laravel, React.js, PHP Native, Flutter/Dart, Tailwind CSS, and REST APIs. Complemented by basic Arduino Uno IoT, Markerless AR/GPS concepts (NavTour), and foundational 3D product modeling in Blender 5.3.',
+      pillar4_title: 'Development, AR & 3D Modelling',
+      pillar4_desc: 'Building full-stack web and mobile apps with Laravel, React.js, PHP Native, Flutter/Dart, Tailwind CSS, and REST APIs. Complemented by Markerless AR/GPS concepts (NavTour) and foundational 3D product modeling in Blender 5.3.',
       pillar4_b1: 'Full-Stack Web & Mobile (Laravel, React, Flutter)',
-      pillar4_b2: 'Markerless AR, GPS/VIO Architecture & Arduino IoT',
+      pillar4_b2: 'Markerless AR & GPS/VIO Architecture',
       pillar4_b3: 'Basic 3D Modelling in Blender 5.3 (Subdivision & Curves)',
 
       // Skills
@@ -154,7 +154,7 @@ document.addEventListener('DOMContentLoaded', () => {
       skill_cat5: '3D Modelling, AR & Emerging Tech',
       skill_3d_1: 'Basic 3D Modelling (Blender 5.3)',
       skill_3d_2: 'AR / GPS System Concept & UI/UX',
-      skill_3d_3: 'Basic IoT Prototyping (Arduino Uno)',
+      skill_3d_3: 'Subdivision Surface & Curve Spiral',
       skill_soft_title: 'Soft Skills & Professional Strengths',
       skill_soft_sub: 'Interpersonal & analytical work ethic across team environments',
       skill_soft_1: 'Leadership & Cross-Team Coordination',
@@ -170,10 +170,10 @@ document.addEventListener('DOMContentLoaded', () => {
       tools_tag: 'TOOLS & APPLICATIONS',
       tools_title: 'Tools & Software Ecosystem',
       tools_desc: 'A curated overview of applications, frameworks, databases, and platforms used across academic projects, data analytics, system design, and 3D modeling practice.',
-      tools_cat1: 'Data, BI & Database',
+      tools_cat1: 'Data, BI, ERP & Database',
       tools_cat2: 'Web & Mobile Development',
-      tools_cat3: 'Design, 3D & IoT',
-      tools_cat4: 'Workflow, API & Docs',
+      tools_cat3: 'Design & 3D Modelling',
+      tools_cat4: 'Workflow, Dev Env & Docs',
 
       // Projects
       projects_tag: 'PORTFOLIO HIGHLIGHTS',
@@ -237,9 +237,15 @@ document.addEventListener('DOMContentLoaded', () => {
       proj9_badge: '3D Modelling Practice',
       proj9_title: 'Cosmetic Jar 3D',
       proj9_sub: 'Basic Blender 5.3 Exercise',
-      proj9_desc: 'Self-paced foundational 3D modeling exercise in Blender 5.3 preparing for a product visualization internship. Focused on crafting a cosmetic cream jar with realistic scale (7.5 × 7.5 × 3.73 cm) and smooth surfaces.',
+      proj9_desc: 'Self-paced foundational 3D modeling exercise in Blender 5.3 exploring product visualization. Focused on crafting a cosmetic cream jar with realistic scale (7.5 × 7.5 × 3.73 cm) and smooth surfaces.',
       proj9_contrib1: 'Modeled cylindrical hollow jar & applied Catmull-Clark Subdivision',
       proj9_contrib2: 'Explored Curve Spiral threading & realistic scene setup',
+      proj10_badge: 'Mobile Practice',
+      proj10_title: 'Flutter Fundamental',
+      proj10_sub: 'Basic Widgets & Assets (Part 1)',
+      proj10_desc: 'Foundational Flutter & Dart mobile development repository exploring modular Material and Cupertino widgets, local asset configuration, and multi-platform project structure.',
+      proj10_contrib1: 'Built modular widgets: Text, Image, FAB & Cupertino Loading',
+      proj10_contrib2: 'Configured assets & multi-platform Flutter structure (pubspec.yaml)',
 
       // Education
       edu_tag: 'ACADEMIC FOUNDATION',
@@ -267,7 +273,7 @@ document.addEventListener('DOMContentLoaded', () => {
       edu_hs_degree: 'Mathematics & Natural Sciences (MIPA)',
       edu_hs_institution: 'MAN 1 Kota Kediri',
       edu_hs_score: 'Final Graduation Score:',
-      edu_hs_desc: 'Strong foundation in Mathematics, Physics, and Chemistry. Awarded Gold Medal in the 2023 English Olympiad (LKI), introduced to IoT with Arduino Uno for a car parking sensor prototype, and active in student leadership.',
+      edu_hs_desc: 'Strong foundation in Mathematics, Physics, and Chemistry. Awarded Gold Medal in the 2023 English Olympiad (LKI) and active in student leadership.',
 
       // Experience
       exp_tag: 'LEADERSHIP & COLLABORATION',
@@ -439,10 +445,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
       pillar1_badge: 'PILAR 01',
       pillar1_title: 'Analisis Bisnis & Sistem',
-      pillar1_desc: 'Menganalisis kebutuhan enterprise, memodelkan alur kerja dengan BPMN/UML/ERD, menyusun dokumen SRS, merancang konsep UI/UX di Figma/Miro, serta menerjemahkan kendala operasional menjadi solusi sistem yang terstruktur.',
+      pillar1_desc: 'Menganalisis kebutuhan enterprise, memodelkan alur kerja dengan BPMN/UML/ERD, menyusun dokumen SRS, merancang konsep UI/UX di Figma, serta menerjemahkan kendala operasional menjadi solusi sistem yang terstruktur.',
       pillar1_b1: 'Pemodelan BPMN 2.0, UML, ERD & DFD',
       pillar1_b2: 'Penyusunan SRS, Gap Analysis & UAT Sign-off',
-      pillar1_b3: 'Prototipe UI/UX (Figma / Miro) & Alur Smart Tourism',
+      pillar1_b3: 'Prototipe UI/UX (Figma) & Alur Smart Tourism',
 
       pillar2_badge: 'PILAR 02',
       pillar2_title: 'Data Warehouse, BI & Analitik',
@@ -459,10 +465,10 @@ document.addEventListener('DOMContentLoaded', () => {
       pillar3_b3: 'Prosedur K3 Perusahaan Listrik & Dokumentasi Formal',
 
       pillar4_badge: 'PILAR 04',
-      pillar4_title: 'Pengembangan, AR, IoT & 3D Modelling',
-      pillar4_desc: 'Membangun aplikasi web dan mobile menggunakan Laravel, React.js, PHP Native, Flutter/Dart, Tailwind CSS, dan REST API. Dilengkapi dasar IoT Arduino Uno, konsep Markerless AR/GPS (NavTour), serta latihan dasar 3D modeling di Blender 5.3.',
+      pillar4_title: 'Pengembangan, AR & 3D Modelling',
+      pillar4_desc: 'Membangun aplikasi web dan mobile menggunakan Laravel, React.js, PHP Native, Flutter/Dart, Tailwind CSS, dan REST API. Dilengkapi konsep Markerless AR/GPS (NavTour) serta latihan dasar 3D modeling di Blender 5.3.',
       pillar4_b1: 'Web & Mobile Full-Stack (Laravel, React, Flutter)',
-      pillar4_b2: 'Arsitektur Markerless AR, GPS/VIO & IoT Arduino',
+      pillar4_b2: 'Arsitektur Markerless AR & GPS/VIO',
       pillar4_b3: 'Dasar 3D Modelling Blender 5.3 (Subdivision & Curve)',
 
       // Skills
@@ -488,7 +494,7 @@ document.addEventListener('DOMContentLoaded', () => {
       skill_cat5: '3D Modelling, AR & Teknologi Baru',
       skill_3d_1: 'Dasar 3D Modelling (Blender 5.3)',
       skill_3d_2: 'Konsep Sistem AR / GPS & Desain UI/UX',
-      skill_3d_3: 'Dasar Prototipe IoT (Arduino Uno)',
+      skill_3d_3: 'Subdivision Surface & Curve Spiral',
       skill_soft_title: 'Keahlian Non-Teknis & Kepemimpinan',
       skill_soft_sub: 'Etos kerja analitis & kolaborasi lintas tim',
       skill_soft_1: 'Kepemimpinan & Koordinasi Lintas Tim',
@@ -504,10 +510,10 @@ document.addEventListener('DOMContentLoaded', () => {
       tools_tag: 'ALAT & APLIKASI',
       tools_title: 'Ekosistem Tools & Aplikasi',
       tools_desc: 'Ringkasan seluruh aplikasi, framework, basis data, dan platform yang pernah digunakan pada proyek akademik, analitik data, perancangan sistem, hingga latihan modeling 3D.',
-      tools_cat1: 'Data, BI & Basis Data',
+      tools_cat1: 'Data, BI, ERP & Basis Data',
       tools_cat2: 'Pengembangan Web & Mobile',
-      tools_cat3: 'Desain, 3D & IoT',
-      tools_cat4: 'Workflow, API & Dokumen',
+      tools_cat3: 'Desain & 3D Modelling',
+      tools_cat4: 'Workflow, Dev Env & Dokumen',
 
       // Projects
       projects_tag: 'PROYEK UNGGULAN',
@@ -571,9 +577,15 @@ document.addEventListener('DOMContentLoaded', () => {
       proj9_badge: 'Latihan 3D Modelling',
       proj9_title: 'Jar Kosmetik 3D',
       proj9_sub: 'Dasar Blender 5.3',
-      proj9_desc: 'Latihan mandiri awal dalam modeling 3D menggunakan Blender 5.3 sebagai persiapan magang di bidang visualisasi produk. Berfokus membangun bentuk dasar kemasan kosmetik (jar) dengan skala realistis (7.5 × 7.5 × 3.73 cm) dan permukaan halus.',
+      proj9_desc: 'Latihan mandiri awal dalam modeling 3D menggunakan Blender 5.3 untuk mengeksplorasi visualisasi produk. Berfokus membangun bentuk dasar kemasan kosmetik (jar) dengan skala realistis (7.5 × 7.5 × 3.73 cm) dan permukaan halus.',
       proj9_contrib1: 'Membuat silinder berongga & menghaluskan bentuk dengan Catmull-Clark',
       proj9_contrib2: 'Eksplorasi ulir Curve Spiral & penataan scene realistis',
+      proj10_badge: 'Latihan Mobile',
+      proj10_title: 'Flutter Fundamental',
+      proj10_sub: 'Widget Dasar & Aset (Part 1)',
+      proj10_desc: 'Repositori latihan dasar pengembangan aplikasi mobile dengan Flutter & Dart yang mengeksplorasi widget modular Material dan Cupertino, konfigurasi aset lokal, serta struktur proyek lintas platform.',
+      proj10_contrib1: 'Membangun widget modular: Text, Image, FAB & Cupertino Loading',
+      proj10_contrib2: 'Mengonfigurasi aset & struktur proyek Flutter (pubspec.yaml)',
 
       // Education
       edu_tag: 'FONDASI AKADEMIK',
@@ -601,7 +613,7 @@ document.addEventListener('DOMContentLoaded', () => {
       edu_hs_degree: 'Matematika dan Ilmu Pengetahuan Alam (MIPA)',
       edu_hs_institution: 'MAN 1 Kota Kediri',
       edu_hs_score: 'Nilai Rata-rata Akhir:',
-      edu_hs_desc: 'Berfokus pada Matematika, Fisika, dan Kimia. Meraih Medali Emas Olimpiade Bahasa Inggris LKI 2023, mengenal dasar IoT dengan Arduino Uno pada alat sensor peringatan parkir mobil, serta aktif berorganisasi.',
+      edu_hs_desc: 'Berfokus pada Matematika, Fisika, dan Kimia. Meraih Medali Emas Olimpiade Bahasa Inggris LKI 2023 serta aktif berorganisasi.',
 
       // Experience
       exp_tag: 'PENGALAMAN & KEPEMIMPINAN',
@@ -1510,7 +1522,7 @@ document.addEventListener('DOMContentLoaded', () => {
         badge: 'Self-Paced Practice • Basic 3D Modelling',
         role: '3D Modelling Learner (Individual Exercise)',
         period: '2026 • Basic Learning Stage',
-        problem: 'To prepare for a product visualization internship, foundational hands-on practice in Blender 5.3 was needed to understand real-world object scaling, clean tubular geometry, and smooth surface modeling for product packaging.',
+        problem: 'To build foundational skills in 3D product visualization, hands-on practice in Blender 5.3 was needed to understand real-world object scaling, clean tubular geometry, and smooth surface modeling for product packaging.',
         solution: 'Modeled a base cosmetic cream jar in Blender 5.3 using cylindrical geometry with a hollow interior, realistic physical dimensions (7.5 cm × 7.5 cm × 3.73 cm), and Catmull-Clark Subdivision Surface smoothing. Current status: basic learning stage — main form is complete, not yet textured/shaded or exported to VR formats.',
         features: [
           'Built base cylindrical geometry and shaped the hollow interior (tubular shape) resembling a cosmetic cream jar',
@@ -1527,7 +1539,7 @@ document.addEventListener('DOMContentLoaded', () => {
         badge: 'Latihan Mandiri • Dasar 3D Modelling',
         role: 'Pembelajar 3D Modelling (Latihan Mandiri)',
         period: '2026 • Tahap Belajar Dasar',
-        problem: 'Sebagai persiapan magang di bidang visualisasi produk, diperlukan latihan mandiri awal menggunakan Blender 5.3 untuk memahami skala objek dunia nyata, geometri tubular berongga, serta penghalusan permukaan kemasan produk.',
+        problem: 'Untuk membangun pemahaman dasar visualisasi produk 3D, diperlukan latihan mandiri awal menggunakan Blender 5.3 guna mempelajari skala objek dunia nyata, geometri tubular berongga, serta penghalusan permukaan kemasan produk.',
         solution: 'Membangun bentuk dasar jar krim kosmetik di Blender 5.3 dengan geometri silinder berongga, skala realistis (7.5 cm × 7.5 cm × 3.73 cm), dan penghalusan Subdivision Surface (Catmull-Clark). Status saat ini: tahap belajar dasar — bentuk utama sudah jadi, belum diberi material/tekstur dan belum diekspor ke format VR.',
         features: [
           'Membuat geometri dasar silinder dan membentuk rongga dalam (tubular shape) menyerupai jar krim kosmetik',
@@ -1538,6 +1550,42 @@ document.addEventListener('DOMContentLoaded', () => {
         ],
         stack: ['Blender 5.3', '3D Modelling', 'Subdivision Surface (Catmull-Clark)', 'Curve Spiral', 'Extra Curve Objects'],
         githubUrl: null
+      }
+    },
+    flutter_fundamental: {
+      en: {
+        title: 'Flutter Fundamental (Part 1) — Basic Widgets',
+        badge: 'Mobile Development Practice • Flutter & Dart',
+        role: 'Mobile Developer Learner (Individual Repository)',
+        period: '2026 • Personal Practice',
+        problem: 'To build a solid foundation in cross-platform mobile development before tackling full applications, structured practice with core Flutter widgets, local assets, and modular Dart file organization was required.',
+        solution: 'Created the flutter-fundamental-part1 repository organizing essential Material and Cupertino UI components into dedicated modules inside lib/basic_widgets/, configured with pubspec.yaml and ready across Android, iOS, Web, and Desktop targets.',
+        features: [
+          'text_widget.dart: Reusable custom Text widget practice and typography styling',
+          'image_widget.dart: Rendering images and managing local project assets via pubspec.yaml',
+          'loading_cupertino.dart: Implementing iOS-style Cupertino loading indicator widget',
+          'fab_widget.dart: Building an interactive Material FloatingActionButton widget',
+          'main.dart: Interactive Date Picker using StatefulWidget, showDatePicker, and ElevatedButton'
+        ],
+        stack: ['Flutter', 'Dart', 'Material Widgets', 'Cupertino Widgets', 'pubspec.yaml', 'VS Code'],
+        githubUrl: 'https://github.com/zeyriellz/flutter-fundamental-part1'
+      },
+      id: {
+        title: 'Flutter Fundamental (Part 1) — Widget Dasar',
+        badge: 'Latihan Pengembangan Mobile • Flutter & Dart',
+        role: 'Pembelajar Mobile Developer (Repositori Pribadi)',
+        period: '2026 • Latihan Mandiri',
+        problem: 'Untuk membangun fondasi pengembangan aplikasi mobile lintas platform sebelum mengerjakan aplikasi penuh, dibutuhkan latihan terstruktur terkait widget inti Flutter, aset lokal, dan organisasi file Dart secara modular.',
+        solution: 'Membuat repositori flutter-fundamental-part1 yang memisahkan komponen UI Material dan Cupertino ke dalam modul khusus di folder lib/basic_widgets/, terkonfigurasi melalui pubspec.yaml untuk target Android, iOS, Web, dan Desktop.',
+        features: [
+          'text_widget.dart: Latihan komponen Text reusable dan pengaturan tipografi',
+          'image_widget.dart: Menampilkan gambar dan mengelola aset lokal melalui pubspec.yaml',
+          'loading_cupertino.dart: Implementasi indikator loading bergaya iOS (Cupertino)',
+          'fab_widget.dart: Pembuatan komponen tombol interaktif FloatingActionButton (Material)',
+          'main.dart: Contoh Date Picker interaktif menggunakan StatefulWidget, showDatePicker, dan ElevatedButton'
+        ],
+        stack: ['Flutter', 'Dart', 'Material Widgets', 'Cupertino Widgets', 'pubspec.yaml', 'VS Code'],
+        githubUrl: 'https://github.com/zeyriellz/flutter-fundamental-part1'
       }
     }
   };

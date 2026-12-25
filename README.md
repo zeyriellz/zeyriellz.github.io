@@ -38,7 +38,7 @@ Agar teks tetap tajam dan tidak pernah tenggelam pada latar belakang pastel maup
   * Menampilkan pratinjau CV format A4 ATS-friendly secara langsung dalam Bahasa Indonesia maupun Bahasa Inggris.
   * Tombol **Unduh PDF** otomatis menyesuaikan bahasa aktif ([`CV_Nety_Sulistyorini_ID.pdf`](assets/cv/CV_Nety_Sulistyorini_ID.pdf) atau [`CV_Nety_Sulistyorini_EN.pdf`](assets/cv/CV_Nety_Sulistyorini_EN.pdf)).
   * Tombol **Cetak / Print** dengan stylesheet `@media print` rapi berukuran A4.
-* **Sorotan Proyek & Modal Spesifikasi:** **Evento**, **Simulasi Audit TI Bank BCA (COBIT 2019)**, **ReWorth**, **Sistem Informasi Lab Teknologi Data**, **K3-PowerGrid**, **NavTour (Smart Tourism AR & GPS)**, **TheLook E-Commerce (Business Intelligence & Power BI)**, **Data Warehouse Penjualan E-Commerce (Pentaho ETL)**, dan **Latihan Modeling 3D — Jar Kosmetik (Blender 5.3)**.
+* **Sorotan Proyek & Modal Spesifikasi:** **Evento**, **Simulasi Audit TI Bank BCA (COBIT 2019)**, **ReWorth**, **Sistem Informasi Lab Teknologi Data**, **K3-PowerGrid**, **NavTour (Smart Tourism AR & GPS)**, **TheLook E-Commerce (Business Intelligence & Power BI)**, **Data Warehouse Penjualan E-Commerce (Pentaho ETL)**, **Latihan Modeling 3D — Jar Kosmetik (Blender 5.3)**, dan **Flutter Fundamental (Part 1)**.
 * **Galeri Bento Organisasi & Kepemimpinan:** Tata letak grid responsif tanpa caption bertumpuk, dilengkapi **Lightbox** layar penuh saat foto diklik.
 * **Formulir Kontak Anti-Spam:** Validasi input *real-time*, verifikasi matematika, dan pengiriman draf pesan langsung ke Gmail.
 
