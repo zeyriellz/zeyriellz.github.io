@@ -211,6 +211,12 @@ document.addEventListener('DOMContentLoaded', () => {
       proj8_desc: 'Collaborative Data Warehouse course project implementing an end-to-end Star Schema and Pentaho Data Integration (Kettle) ETL pipeline for e-commerce sales analytics across customer, product, and time dimensions.',
       proj8_contrib1: 'Built Pentaho ETL (.ktr) for dim_pelanggan, dim_produk & dim_waktu',
       proj8_contrib2: 'Engineered fact_penjualan pipeline with MergeJoin & GroupBy',
+      proj9_badge: '3D Modelling Practice',
+      proj9_title: 'Cosmetic Jar 3D',
+      proj9_sub: 'Basic Blender 5.3 Exercise',
+      proj9_desc: 'Self-paced foundational 3D modeling exercise in Blender 5.3 preparing for a product visualization internship. Focused on crafting a cosmetic cream jar with realistic scale (7.5 × 7.5 × 3.73 cm) and smooth surfaces.',
+      proj9_contrib1: 'Modeled cylindrical hollow jar & applied Catmull-Clark Subdivision',
+      proj9_contrib2: 'Explored Curve Spiral threading & realistic scene setup',
 
       // Education
       edu_tag: 'ACADEMIC FOUNDATION',
@@ -516,6 +522,12 @@ document.addEventListener('DOMContentLoaded', () => {
       proj8_desc: 'Proyek kelompok mata kuliah Data Warehouse yang mengimplementasikan Star Schema serta pipeline ETL Pentaho Data Integration (Kettle) untuk analitik penjualan e-commerce lintas dimensi pelanggan, produk, dan waktu.',
       proj8_contrib1: 'Membangun ETL Pentaho (.ktr) untuk dim_pelanggan, dim_produk & dim_waktu',
       proj8_contrib2: 'Merancang pipeline fact_penjualan dengan MergeJoin & GroupBy',
+      proj9_badge: 'Latihan 3D Modelling',
+      proj9_title: 'Jar Kosmetik 3D',
+      proj9_sub: 'Dasar Blender 5.3',
+      proj9_desc: 'Latihan mandiri awal dalam modeling 3D menggunakan Blender 5.3 sebagai persiapan magang di bidang visualisasi produk. Berfokus membangun bentuk dasar kemasan kosmetik (jar) dengan skala realistis (7.5 × 7.5 × 3.73 cm) dan permukaan halus.',
+      proj9_contrib1: 'Membuat silinder berongga & menghaluskan bentuk dengan Catmull-Clark',
+      proj9_contrib2: 'Eksplorasi ulir Curve Spiral & penataan scene realistis',
 
       // Education
       edu_tag: 'FONDASI AKADEMIK',
@@ -1444,6 +1456,42 @@ document.addEventListener('DOMContentLoaded', () => {
         ],
         stack: ['Pentaho Data Integration (Kettle)', 'ETL (.ktr)', 'Star Schema', 'Data Warehouse', 'Pemrosesan CSV'],
         githubUrl: 'https://github.com/tersiqo/DW_Kelompok_3'
+      }
+    },
+    cosmetic_jar_3d: {
+      en: {
+        title: '3D Modeling Exercise — Cosmetic Jar (Blender Basics)',
+        badge: 'Self-Paced Practice • Basic 3D Modelling',
+        role: '3D Modelling Learner (Individual Exercise)',
+        period: '2026 • Basic Learning Stage',
+        problem: 'To prepare for a product visualization internship, foundational hands-on practice in Blender 5.3 was needed to understand real-world object scaling, clean tubular geometry, and smooth surface modeling for product packaging.',
+        solution: 'Modeled a base cosmetic cream jar in Blender 5.3 using cylindrical geometry with a hollow interior, realistic physical dimensions (7.5 cm × 7.5 cm × 3.73 cm), and Catmull-Clark Subdivision Surface smoothing. Current status: basic learning stage — main form is complete, not yet textured/shaded or exported to VR formats.',
+        features: [
+          'Built base cylindrical geometry and shaped the hollow interior (tubular shape) resembling a cosmetic cream jar',
+          'Set realistic real-world object scale: 7.5 cm × 7.5 cm × 3.73 cm',
+          'Applied Subdivision Surface (Catmull-Clark) modifier for smooth curvature and clean surfaces',
+          'Explored screw/thread modeling using Curve Spiral (exploratory stage; not final)',
+          'Organized the scene, enabled supporting add-on (Extra Curve Objects), and inspected geometry via perspective/orthographic views'
+        ],
+        stack: ['Blender 5.3', '3D Modelling', 'Subdivision Surface (Catmull-Clark)', 'Curve Spiral', 'Extra Curve Objects'],
+        githubUrl: null
+      },
+      id: {
+        title: 'Latihan Modeling 3D — Jar Kosmetik (Dasar Blender)',
+        badge: 'Latihan Mandiri • Dasar 3D Modelling',
+        role: 'Pembelajar 3D Modelling (Latihan Mandiri)',
+        period: '2026 • Tahap Belajar Dasar',
+        problem: 'Sebagai persiapan magang di bidang visualisasi produk, diperlukan latihan mandiri awal menggunakan Blender 5.3 untuk memahami skala objek dunia nyata, geometri tubular berongga, serta penghalusan permukaan kemasan produk.',
+        solution: 'Membangun bentuk dasar jar krim kosmetik di Blender 5.3 dengan geometri silinder berongga, skala realistis (7.5 cm × 7.5 cm × 3.73 cm), dan penghalusan Subdivision Surface (Catmull-Clark). Status saat ini: tahap belajar dasar — bentuk utama sudah jadi, belum diberi material/tekstur dan belum diekspor ke format VR.',
+        features: [
+          'Membuat geometri dasar silinder dan membentuk rongga dalam (tubular shape) menyerupai jar krim kosmetik',
+          'Mengatur skala objek secara realistis: 7.5 cm × 7.5 cm × 3.73 cm',
+          'Menerapkan Subdivision Surface (Catmull-Clark) untuk menghaluskan bentuk',
+          'Berlatih membuat ulir/drat menggunakan Curve Spiral (tahap eksplorasi; belum final)',
+          'Menata scene, mengaktifkan add-on pendukung (Extra Curve Objects), serta meninjau objek dari sudut perspective/orthographic'
+        ],
+        stack: ['Blender 5.3', '3D Modelling', 'Subdivision Surface (Catmull-Clark)', 'Curve Spiral', 'Extra Curve Objects'],
+        githubUrl: null
       }
     }
   };

@@ -42,7 +42,7 @@
     }
   </script>
 
-  <link rel="stylesheet" href="style.css?v=20261219-3">
+  <link rel="stylesheet" href="style.css?v=20261225">
 </head>
 <body class="font-sans antialiased min-h-screen relative overflow-x-hidden selection:bg-[#FFC3A0] selection:text-[#1E293B]">
 
@@ -215,7 +215,7 @@
                 <div class="text-xs text-[var(--text-secondary)] font-semibold mt-1" data-i18n="hero_stat_gpa">Cumulative GPA</div>
               </div>
               <div class="glass-card card-reveal p-4 text-center">
-                <div class="text-2xl sm:text-3xl font-extrabold font-mono text-[var(--text-main)]">8+</div>
+                <div class="text-2xl sm:text-3xl font-extrabold font-mono text-[var(--text-main)]">9+</div>
                 <div class="text-xs text-[var(--text-secondary)] font-semibold mt-1" data-i18n="hero_stat_projects">Core Projects</div>
               </div>
               <div class="glass-card card-reveal p-4 text-center">
@@ -1080,6 +1080,58 @@
             </div>
           </div>
 
+          <!-- Project 9: Cosmetic Jar 3D Modeling -->
+          <div class="project-card glass-card card-reveal flex flex-col justify-between" data-category="system">
+            <div class="p-6 border-b border-[var(--border-subtle)] bg-[var(--bg-card-subtle)]">
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-[var(--accent-berry-light)] text-[var(--accent-berry)] border border-[var(--accent-berry-border)]" data-i18n="proj9_badge">
+                  3D Modelling Practice
+                </span>
+                <span class="text-xs font-mono font-bold text-[var(--text-secondary)]">2026</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-[var(--accent-berry-light)] text-[var(--accent-berry)] flex items-center justify-center text-lg">
+                  <i class="fa-solid fa-cube"></i>
+                </div>
+                <div>
+                  <h3 class="text-xl font-bold text-[var(--text-main)]" data-i18n="proj9_title">Cosmetic Jar 3D</h3>
+                  <p class="text-xs font-mono text-[var(--accent-berry)]" data-i18n="proj9_sub">Basic Blender 5.3 Exercise</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-6 flex-1 flex flex-col justify-between space-y-6">
+              <div>
+                <p class="text-sm text-[var(--text-secondary)] leading-relaxed text-justify" data-i18n="proj9_desc">
+                  Self-paced foundational 3D modeling exercise in Blender 5.3 preparing for a product visualization internship. Focused on crafting a cosmetic cream jar with realistic scale (7.5 × 7.5 × 3.73 cm) and smooth surfaces.
+                </p>
+                <div class="mt-4 pt-3 border-t border-[var(--border-subtle)] space-y-2">
+                  <div class="text-xs text-[var(--accent-berry)] font-mono uppercase font-bold tracking-wider" data-i18n="proj_key_contrib">Key Contributions:</div>
+                  <ul class="text-xs text-[var(--text-secondary)] space-y-1.5">
+                    <li class="flex items-center gap-2">
+                      <i class="fa-solid fa-circle-check text-[var(--accent-berry)] text-xs"></i>
+                      <span data-i18n="proj9_contrib1">Modeled cylindrical hollow jar &amp; applied Catmull-Clark Subdivision</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <i class="fa-solid fa-circle-check text-[var(--accent-berry)] text-xs"></i>
+                      <span data-i18n="proj9_contrib2">Explored Curve Spiral threading &amp; realistic scene setup</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="space-y-4">
+                <div class="flex flex-wrap gap-2">
+                  <span class="tech-tag">Blender 5.3</span><span class="tech-tag">3D Modelling</span><span class="tech-tag">Subdivision Surface</span><span class="tech-tag">Curve Spiral</span>
+                </div>
+                <div class="flex items-center justify-between pt-3 border-t border-[var(--border-subtle)]">
+                  <button class="open-modal-btn text-xs font-bold text-[var(--accent-berry)] hover:underline flex items-center gap-1.5 cursor-pointer" data-project="cosmetic_jar_3d">
+                    <span data-i18n="proj_btn_spec">View System Spec</span><i class="fa-solid fa-chevron-right text-[10px]"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
@@ -1841,6 +1893,6 @@
     </div>
   </div>
 
-  <script src="script.js?v=20261219-3"></script>
+  <script src="script.js?v=20261225"></script>
 </body>
 </html>
